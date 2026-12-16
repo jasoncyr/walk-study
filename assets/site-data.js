@@ -21,6 +21,29 @@ window.SITE_CONFIG = {
 
 window.SITE_SERIES = [
   {
+    id: "nangang-sanchongpu-pond",
+    d: "2026-10-24",
+    wd: "六",
+    title: "翻過中南山，找回三重埔埤：南港水田、黑鄉與軍事山谷走讀",
+    short: "三重埔埤與中南山走讀",
+    org: "南港社區大學導覽社・李麗玲老師",
+    meta: "單集・49:04",
+    thumb: "thumbs/nangang-sanchongpu-pond.jpg",
+    summary: "從南興公園的五庄埤水利談起，走訪葫蘆洲吊橋、瓶蓋工廠的防空洞與碉堡、黑鄉工廠群和南興煤礦，再登上中南山看 202 兵工廠槍孔圍牆與三重埔埤山谷，最後抵達國家生技研究園區。",
+    c: ["water", "craft", "heri", "street"],
+    versions: [
+      {
+        k: "nangang-sanchongpu-pond",
+        type: "narrative",
+        badge: "敘事筆記版",
+        title: "八站敘事筆記、時間索引與補註",
+        desc: "含分水嶺互動剖面圖、路線示意圖、可搜尋的時間索引與勘誤表，適合行前通讀與帶團備課。",
+        n: 8,
+        p: 3
+      }
+    ]
+  },
+  {
     id: "nangang-east-rail",
     d: "2022-12-03",
     wd: "六",
