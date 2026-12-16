@@ -1,8 +1,9 @@
 // 全站走讀目錄資料（首頁與各分頁側欄共用同一份資料）
-// 日後新增走讀筆記時，只需在 WALKS 陣列最上方新增一筆即可自動同步首頁與全站側欄！
+// 以「一組影片（系列）」為單位，內含該組影片的不同閱讀版本（如敘事筆記版、完整逐字檢索版）。
+// 日後新增走讀筆記時，只需在 SITE_SERIES 陣列最上方新增一筆即可自動同步首頁與全站側欄！
 window.SITE_CONFIG = {
   title: "走讀導覽備課筆記",
-  subtitle: "整理線上走讀影片與實地踏查紀錄，將老師的口述脈絡、老照片、歷史地圖與文史補註收進同一本線上冊子，作為日後走讀導覽的參考資料庫。點封面就能翻開那一場。",
+  subtitle: "整理線上走讀影片與實地踏查紀錄，將老師的口述脈絡、老照片、歷史地圖與文史補註收進同一本線上冊子，作為日後走讀導覽的參考資料庫。每組影片提供不同閱讀版本，點選右側版本條即可開啟。",
   footerNote: "走讀導覽備課筆記・供個人走讀導覽備課與查詢使用",
   categories: [
     ["infra", "鐵道與基礎建設"],
@@ -18,53 +19,88 @@ window.SITE_CONFIG = {
   ]
 };
 
-window.SITE_WALKS = [
+window.SITE_SERIES = [
   {
-    k: "dadaocheng-lihua",
-    d: "2021-04-05",
-    wd: "一",
-    t: "大稻埕百年街屋與民主記憶：李麗華老師古蹟走讀（敘事筆記與點評）",
-    short: "大稻埕百年街屋與民主記憶：李麗華老師古蹟走讀",
-    o: "Taiwan 趴趴 Go・李麗華老師（敘事版筆記）",
-    n: 7,
-    p: 24,
-    s: "串聯全系列 7 支影片（02:06:19），從延平教會謝牧師口述民主先輩與二二八義舉、迪化街屈臣氏小藝埕與霞海城隍廟、1915 大稻埕禮拜堂、泰芳商會、北警署與波麗路，走到貴德街陳天來洋樓、大稻埕軼事座談與德利泰中藥鋪，附逐站文史核對與帶團點評。",
-    c: ["heri", "street", "arch", "rel", "rights", "stage"]
-  },
-  {
-    k: "dadaocheng-lihua-archive",
-    d: "2021-04-05",
-    wd: "一",
-    t: "李麗華老師・大稻埕古蹟導覽全系列：22 站完整逐字檢索資料庫",
-    short: "李麗華老師大稻埕古蹟導覽：22 站完整逐字資料庫",
-    o: "Taiwan 趴趴 Go・李麗華老師（完整逐字檢索版）",
-    n: 22,
-    p: 45,
-    s: "完整聽打並校訂全 7 支影片 22 站、238 段逐字紀錄（含謝牧師專講、德利泰導覽員與學員互動），支援即時全文關鍵字檢索、主題分類篩選、每段 YouTube 秒數直連與 45 張高畫質截圖燈箱。",
-    c: ["heri", "street", "arch", "rel", "rights", "stage"]
-  },
-  {
-    k: "nangang-east-rail",
+    id: "nangang-east-rail",
     d: "2022-12-03",
     wd: "六",
-    t: "黑鄉鐵道的最後餘溫：南港縱貫鐵路全線走讀（西側＋東側敘事筆記）",
-    short: "南港縱貫鐵路全線走讀（西側＋東側筆記）",
-    o: "南港地方學・王祖修老師（上下兩集 90:29 敘事版）",
-    n: 12,
-    p: 41,
-    s: "完整整合西側篇（松山站行包、新新公園客車調車場、北流原貨運站與水泥月台、省糧食局）與東側篇（台肥側線、中南老街、啟業化工運煤軌、僑泰興 1067mm 實軌與調度場彩蛋），附逐站補註與口誤勘誤。",
-    c: ["infra", "craft", "street", "heri", "home", "water"]
+    title: "黑鄉鐵道的最後餘溫：南港縱貫鐵路全線走讀",
+    short: "南港縱貫鐵路全線走讀",
+    org: "南港地方學・王祖修老師",
+    meta: "上下兩集・共 90:29",
+    thumb: "thumbs/nangang-east-rail.jpg",
+    summary: "完整涵蓋西側篇（松山站行包、新新公園客車調車場、北流原貨運站與水泥月台、省糧食局）與東側篇（台肥側線、中南老街、啟業化工運煤軌、僑泰興 1067mm 實軌與調度場彩蛋）。",
+    c: ["infra", "craft", "street", "heri", "home", "water"],
+    versions: [
+      {
+        k: "nangang-east-rail",
+        type: "narrative",
+        badge: "敘事筆記版",
+        title: "西側＋東側敘事筆記與補註",
+        desc: "整理路線脈絡、逐站文史補註與口誤勘誤，適合行前通讀與帶團備課。",
+        n: 12,
+        p: 41
+      },
+      {
+        k: "nangang-east-rail-archive",
+        type: "archive",
+        badge: "逐字資料庫",
+        title: "25 站完整逐字檢索資料庫",
+        desc: "收錄西側 W01–W10 與東側 E01–E15 完整聽打逐字、關鍵字檢索與 YouTube 秒數直連。",
+        n: 25,
+        p: 63
+      }
+    ]
   },
   {
-    k: "nangang-east-rail-archive",
-    d: "2022-12-03",
-    wd: "六",
-    t: "南港區縱貫鐵路全線遺址紀錄：25 站完整逐字檢索資料庫",
-    short: "南港縱貫鐵路全線：25 站完整逐字資料庫",
-    o: "南港地方學・王祖修老師（上下兩集 90:29 檢索版）",
-    n: 25,
-    p: 63,
-    s: "收錄西側篇（W01–W10）與東側篇（E01–E15）共 25 站完整逐字紀錄、導覽重點、即時全文關鍵字檢索、分集標籤篩選與 63 張高畫質截圖燈箱，每段皆可直連對應影片秒數。",
-    c: ["infra", "craft", "street", "heri", "home", "water"]
+    id: "dadaocheng-lihua",
+    d: "2021-04-05",
+    wd: "一",
+    title: "大稻埕百年街屋與民主記憶：李麗華老師古蹟走讀",
+    short: "大稻埕百年街屋與民主記憶",
+    org: "Taiwan 趴趴 Go・李麗華老師",
+    meta: "全系列 7 支影片・02:06:19",
+    thumb: "thumbs/dadaocheng-lihua.jpg",
+    summary: "串聯全系列 7 支影片，從延平教會謝牧師口述民主先輩與二二八義舉、迪化街屈臣氏小藝埕與霞海城隍廟、1915 大稻埕禮拜堂、泰芳商會、北警署與波麗路，走到貴德街陳天來洋樓、大稻埕軼事座談與德利泰中藥鋪。",
+    c: ["heri", "street", "arch", "rel", "rights", "stage"],
+    versions: [
+      {
+        k: "dadaocheng-lihua",
+        type: "narrative",
+        badge: "敘事筆記版",
+        title: "敘事筆記與帶團點評",
+        desc: "串聯 7 支影片主題脈絡，附逐站文史核對與實地帶團切入點評。",
+        n: 7,
+        p: 24
+      },
+      {
+        k: "dadaocheng-lihua-archive",
+        type: "archive",
+        badge: "逐字資料庫",
+        title: "22 站完整逐字檢索資料庫",
+        desc: "完整聽打校訂 22 站、238 段逐字紀錄，支援即時關鍵字檢索與 YouTube 秒數直連。",
+        n: 22,
+        p: 45
+      }
+    ]
   }
 ];
+
+// 相容舊版平面陣列（自動由 SITE_SERIES 展開）
+window.SITE_WALKS = window.SITE_SERIES.flatMap((series) =>
+  series.versions.map((v) => ({
+    k: v.k,
+    seriesId: series.id,
+    type: v.type,
+    badge: v.badge,
+    d: series.d,
+    wd: series.wd,
+    t: `${series.title}（${v.badge}）`,
+    short: `${series.short}・${v.badge}`,
+    o: `${series.org}（${v.badge}）`,
+    n: v.n,
+    p: v.p,
+    s: v.desc,
+    c: series.c
+  }))
+);

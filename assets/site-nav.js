@@ -1,6 +1,7 @@
-// walk-study 專屬側欄索引與分頁導覽（獨立原創設計：藍圖檔案櫃風格）
+// walk-study 專屬側欄索引與分頁導覽（獨立原創設計：藍圖檔案櫃風格・同組影片版本分組）
 (function () {
   const cfg = window.SITE_CONFIG;
+  const seriesList = window.SITE_SERIES || [];
   const walks = window.SITE_WALKS || [];
   const currentKey = document.documentElement.dataset.walkKey || "";
   const rootPath = document.documentElement.dataset.rootPath || "../../";
@@ -11,7 +12,9 @@
       --ws-blue: #1b365d;
       --ws-blue-soft: #eaf0f8;
       --ws-vermilion: #c84b31;
+      --ws-vermilion-soft: #faeae6;
       --ws-side-bg: #ffffff;
+      --ws-side-sub: #f8fafc;
       --ws-side-ink: #1e293b;
       --ws-side-mute: #64748b;
       --ws-side-border: #dce2ec;
@@ -20,7 +23,10 @@
       :root:not([data-theme="light"]) {
         --ws-blue: #7aa7e0;
         --ws-blue-soft: #1b2838;
+        --ws-vermilion: #e87a61;
+        --ws-vermilion-soft: #2e1d19;
         --ws-side-bg: #131a22;
+        --ws-side-sub: #17202b;
         --ws-side-ink: #e2e8f0;
         --ws-side-mute: #94a3b8;
         --ws-side-border: #253040;
@@ -29,7 +35,10 @@
     :root[data-theme="dark"] {
       --ws-blue: #7aa7e0;
       --ws-blue-soft: #1b2838;
+      --ws-vermilion: #e87a61;
+      --ws-vermilion-soft: #2e1d19;
       --ws-side-bg: #131a22;
+      --ws-side-sub: #17202b;
       --ws-side-ink: #e2e8f0;
       --ws-side-mute: #94a3b8;
       --ws-side-border: #253040;
@@ -67,7 +76,7 @@
       left: 0;
       top: 0;
       bottom: 0;
-      width: 272px;
+      width: 280px;
       background: var(--ws-side-bg);
       color: var(--ws-side-ink);
       border-right: 1px solid var(--ws-side-border);
@@ -144,43 +153,90 @@
       font-weight: 700;
       letter-spacing: 0.08em;
       color: var(--ws-side-mute);
-      padding: 10px 8px 4px;
+      padding: 10px 8px 6px;
       text-transform: uppercase;
     }
-    .ws-side-item a {
-      display: block;
-      padding: 9px 10px 9px 12px;
-      margin-bottom: 4px;
-      border-radius: 7px;
-      border-left: 3px solid transparent;
-      color: var(--ws-side-ink);
-      text-decoration: none;
-      font-size: 13.8px;
-      line-height: 1.45;
-      transition: background 0.14s, border-color 0.14s;
+    .ws-series-group {
+      margin-bottom: 10px;
+      padding: 9px 10px 10px;
+      border: 1px solid var(--ws-side-border);
+      border-radius: 9px;
+      background: var(--ws-side-sub);
     }
-    .ws-side-item a:hover {
-      background: var(--ws-blue-soft);
+    .ws-series-group.is-active {
+      border-color: var(--ws-blue);
     }
-    .ws-side-item a[aria-current="page"] {
-      background: var(--ws-blue-soft);
-      border-left-color: var(--ws-vermilion);
-      font-weight: 700;
-      color: var(--ws-blue);
+    .ws-series-head {
+      margin-bottom: 7px;
     }
     .ws-side-meta {
       display: flex;
       justify-content: space-between;
-      font-size: 11.5px;
+      font-size: 11px;
       color: var(--ws-side-mute);
       margin-bottom: 2px;
       font-family: ui-monospace, Consolas, monospace;
+    }
+    .ws-series-name {
+      font-size: 13.5px;
+      font-weight: 700;
+      line-height: 1.4;
+      color: var(--ws-side-ink);
+    }
+    .ws-side-versions {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .ws-side-ver {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      padding: 6px 8px 6px 9px;
+      border-radius: 6px;
+      border: 1px solid var(--ws-side-border);
+      border-left: 3px solid var(--ws-blue);
+      background: var(--ws-side-bg);
+      color: var(--ws-side-ink);
+      text-decoration: none;
+      font-size: 12.5px;
+      line-height: 1.35;
+      transition: background 0.14s, border-color 0.14s;
+    }
+    .ws-side-ver--archive {
+      border-left-color: var(--ws-vermilion);
+    }
+    .ws-side-ver:hover {
+      background: var(--ws-blue-soft);
+      border-color: var(--ws-blue);
+    }
+    .ws-side-ver--archive:hover {
+      background: var(--ws-vermilion-soft);
+      border-color: var(--ws-vermilion);
+    }
+    .ws-side-ver[aria-current="page"] {
+      background: var(--ws-blue-soft);
+      border-color: var(--ws-blue);
+      font-weight: 700;
+      color: var(--ws-blue);
+    }
+    .ws-side-ver--archive[aria-current="page"] {
+      background: var(--ws-vermilion-soft);
+      border-color: var(--ws-vermilion);
+      color: var(--ws-vermilion);
+    }
+    .ws-side-ver-count {
+      font-size: 11px;
+      color: var(--ws-side-mute);
+      font-family: ui-monospace, Consolas, monospace;
+      flex-shrink: 0;
     }
 
     @media (min-width: 1180px) {
       .ws-mobile-bar, .ws-side-close, .ws-backdrop { display: none !important; }
       .ws-sidebar { transform: translateX(0); box-shadow: none; }
-      body { margin-left: 272px !important; }
+      body { margin-left: 280px !important; }
     }
 
     /* Footer Pager */
@@ -202,11 +258,19 @@
       color: var(--ws-side-ink);
       text-decoration: none;
       font-size: 14.5px;
-      transition: border-color 0.15s, transform 0.15s;
+      transition: border-color 0.15s, transform 0.15s, background 0.15s;
     }
     .ws-pager a:hover { border-color: var(--ws-vermilion); transform: translateY(-1px); }
     .ws-pager small { display: block; font-size: 12px; color: var(--ws-side-mute); margin-bottom: 3px; }
     .ws-pager .ws-next { text-align: right; }
+    .ws-pager .ws-sibling-link {
+      grid-column: 1 / -1;
+      border-left: 4px solid var(--ws-vermilion);
+      background: var(--ws-side-sub);
+    }
+    .ws-pager .ws-sibling-link strong {
+      color: var(--ws-vermilion);
+    }
     .ws-pager .ws-home-link { grid-column: 1 / -1; text-align: center; font-weight: 700; color: var(--ws-blue); }
     @media (max-width: 640px) {
       .ws-pager { grid-template-columns: 1fr; }
@@ -221,11 +285,11 @@
 
   const homeUrl = `${rootPath}index.html`;
 
-  // Group by Year
+  // Group series by Year
   const byYear = {};
-  walks.forEach((w) => {
-    const yr = w.d.slice(0, 4);
-    (byYear[yr] = byYear[yr] || []).push(w);
+  seriesList.forEach((s) => {
+    const yr = s.d.slice(0, 4);
+    (byYear[yr] = byYear[yr] || []).push(s);
   });
   const years = Object.keys(byYear).sort().reverse();
 
@@ -233,13 +297,30 @@
     const q = (filterText || "").trim().toLowerCase();
     let html = "";
     years.forEach((yr) => {
-      const matched = byYear[yr].filter((w) => !q || (w.t + w.o + w.d).toLowerCase().includes(q));
+      const matched = byYear[yr].filter((s) => {
+        if (!q) return true;
+        const verText = (s.versions || []).map((v) => `${v.badge} ${v.title}`).join(" ");
+        return `${s.title} ${s.short} ${s.org} ${s.d} ${verText}`.toLowerCase().includes(q);
+      });
       if (!matched.length) return;
-      html += `<li class="ws-year-group">${yr} 年紀錄（${matched.length}）</li>`;
-      matched.forEach((w) => {
-        const href = `${rootPath}walks/${w.k}/index.html`;
-        const cur = w.k === currentKey ? ' aria-current="page"' : "";
-        html += `<li class="ws-side-item"><a href="${href}"${cur}><span class="ws-side-meta"><span>${w.d}</span><span>${w.n}站</span></span>${w.short || w.t}</a></li>`;
+      html += `<li class="ws-year-group">${yr} 年紀錄（${matched.length} 組）</li>`;
+      matched.forEach((s) => {
+        const hasCurrent = s.versions.some((v) => v.k === currentKey);
+        html += `
+          <li class="ws-series-group${hasCurrent ? " is-active" : ""}">
+            <div class="ws-series-head">
+              <div class="ws-side-meta"><span>${s.d}</span><span>${s.versions.length} 版本</span></div>
+              <div class="ws-series-name">${s.short || s.title}</div>
+            </div>
+            <div class="ws-side-versions">
+              ${s.versions.map((v) => {
+                const href = `${rootPath}walks/${v.k}/index.html`;
+                const cur = v.k === currentKey ? ' aria-current="page"' : "";
+                return `<a class="ws-side-ver ws-side-ver--${v.type || "narrative"}" href="${href}"${cur}><span>${v.badge}</span><span class="ws-side-ver-count">${v.n} 站</span></a>`;
+              }).join("")}
+            </div>
+          </li>
+        `;
       });
     });
     return html || `<li style="padding:14px 10px;font-size:13px;color:var(--ws-side-mute);">查無符合篇目</li>`;
@@ -248,7 +329,7 @@
   // Mobile bar
   const mBar = document.createElement("div");
   mBar.className = "ws-mobile-bar";
-  mBar.innerHTML = `<a href="${homeUrl}">← ${cfg.title}</a><button type="button" class="ws-drawer-btn" id="wsOpenDrawer">☰ 篇目索引 (${walks.length})</button>`;
+  mBar.innerHTML = `<a href="${homeUrl}">← ${cfg.title}</a><button type="button" class="ws-drawer-btn" id="wsOpenDrawer">☰ 篇目索引 (${seriesList.length} 組)</button>`;
 
   // Backdrop
   const backdrop = document.createElement("div");
@@ -264,7 +345,7 @@
         <a href="${homeUrl}">← ${cfg.title}</a>
         <button type="button" class="ws-side-close" id="wsCloseDrawer" aria-label="關閉索引">✕</button>
       </div>
-      <div class="ws-side-sub">共收錄 ${walks.length} 篇導覽備課資料</div>
+      <div class="ws-side-sub">共收錄 ${seriesList.length} 組走讀影片（${walks.length} 份版本）</div>
       <input type="search" class="ws-side-filter" id="wsSideFilter" placeholder="快速篩選側欄篇目..." aria-label="篩選側欄篇目">
     </div>
     <ul class="ws-side-list" id="wsSideList">${renderSideItems("")}</ul>
@@ -288,19 +369,30 @@
     sideList.innerHTML = renderSideItems(filterInput.value);
   });
 
-  // Footer Pager
-  const idx = walks.findIndex((w) => w.k === currentKey);
-  if (idx !== -1) {
-    const prev = idx > 0 ? walks[idx - 1] : null;
-    const next = idx < walks.length - 1 ? walks[idx + 1] : null;
+  // Footer Pager (sibling version switcher + prev/next series)
+  const sIdx = seriesList.findIndex((s) => s.versions.some((v) => v.k === currentKey));
+  if (sIdx !== -1) {
+    const curSeries = seriesList[sIdx];
+    const siblings = curSeries.versions.filter((v) => v.k !== currentKey);
+    const prevSeries = sIdx > 0 ? seriesList[sIdx - 1] : null;
+    const nextSeries = sIdx < seriesList.length - 1 ? seriesList[sIdx + 1] : null;
+
     const nav = document.createElement("nav");
     nav.className = "ws-pager";
-    nav.setAttribute("aria-label", "篇目切換");
-    let html = prev
-      ? `<a href="${rootPath}walks/${prev.k}/index.html"><small>← 上一篇・${prev.d}</small>${prev.short || prev.t}</a>`
-      : `<span></span>`;
-    if (next) {
-      html += `<a class="ws-next" href="${rootPath}walks/${next.k}/index.html"><small>下一篇・${next.d} →</small>${next.short || next.t}</a>`;
+    nav.setAttribute("aria-label", "版本與篇目切換");
+    let html = "";
+    siblings.forEach((sib) => {
+      html += `<a class="ws-sibling-link" href="${rootPath}walks/${sib.k}/index.html"><small>同組影片另一版本・${curSeries.short}</small>切換至「<strong>${sib.badge}</strong>」：${sib.title}（${sib.n} 站・${sib.p} 張圖）→</a>`;
+    });
+    if (prevSeries) {
+      const pTarget = prevSeries.versions[0];
+      html += `<a href="${rootPath}walks/${pTarget.k}/index.html"><small>← 上一組影片・${prevSeries.d}</small>${prevSeries.short || prevSeries.title}</a>`;
+    } else if (nextSeries) {
+      html += `<span></span>`;
+    }
+    if (nextSeries) {
+      const nTarget = nextSeries.versions[0];
+      html += `<a class="ws-next" href="${rootPath}walks/${nTarget.k}/index.html"><small>下一組影片・${nextSeries.d} →</small>${nextSeries.short || nextSeries.title}</a>`;
     }
     html += `<a class="ws-home-link" href="${homeUrl}">返回「${cfg.title}」首頁目錄</a>`;
     nav.innerHTML = html;
