@@ -21,6 +21,38 @@ window.SITE_CONFIG = {
 
 window.SITE_SERIES = [
   {
+    id: "songshan-nangang-pan-wenbin",
+    d: "2023-05-26",
+    wd: "五",
+    title: "從錫口走進南港：跟著潘文彬老師，沿水圳找到最後一支磚廠煙囪",
+    short: "潘文彬老師松山南港歷史足跡",
+    org: "散步走街路・潘文彬老師",
+    meta: "單集・58:30",
+    thumb: "thumbs/songshan-nangang-pan-wenbin.jpg",
+    summary: "從捷運松山站的祈福機械鐘與慈祐宮出發，走過草店尾老街、中坡北路下的三張犁截水圳與慈福宮，跨過長壽橋進入南港玉成里，在堤防上聽黑鄉由來，最後找到八卦窯遺跡與雜貨店裡的小學作業。",
+    c: ["water", "craft", "rel", "street", "heri", "home"],
+    versions: [
+      {
+        k: "songshan-nangang-pan-wenbin",
+        type: "narrative",
+        badge: "敘事筆記版",
+        title: "13 站敘事筆記與文史點評",
+        desc: "逐站附走讀補註、口誤更正與帶團建議，文末有口述與史實對照表，適合行前通讀。",
+        n: 13,
+        p: 68
+      },
+      {
+        k: "songshan-nangang-pan-wenbin-archive",
+        type: "archive",
+        badge: "逐字資料庫",
+        title: "29 站完整逐字檢索資料庫",
+        desc: "松山段 S01–S19、南港段 N01–N10，音訊聽打並依畫面字幕校訂，支援關鍵字檢索與 YouTube 秒數直連。",
+        n: 29,
+        p: 93
+      }
+    ]
+  },
+  {
     id: "dadaocheng-yeh-lunhui",
     d: "2023-05-12",
     wd: "五",
