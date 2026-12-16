@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>南港區縱貫鐵路東側遺址紀錄－走讀導覽參考資料庫</title>
+  <title>南港區縱貫鐵路全線遺址紀錄（西側＋東側）－走讀導覽參考資料庫</title>
   <style>
     :root {
       --bg: #f4f6f9;
@@ -630,10 +630,10 @@
 </head>
 <body>
   <nav style="display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:10px 1.5rem;background:#ffffff;color:#1a2433;font-size:13.5px;border-bottom:1px solid #dce2ec;" aria-label="頁面切換">
-    <strong style="letter-spacing:.02em;color:#1b365d;">南港縱貫鐵路東側・走讀資料庫</strong>
+    <strong style="letter-spacing:.02em;color:#1b365d;">南港縱貫鐵路全線（西側＋東側）・走讀資料庫</strong>
     <div style="margin-left:auto;display:flex;flex-wrap:wrap;gap:8px;">
-      <a href="index.html" aria-current="page" style="padding:4px 12px;border-radius:6px;font-size:13px;text-decoration:none;background:#1b365d;color:#fff;font-weight:700;">檢索版・15 站完整逐字資料庫</a>
-      <a href="../nangang-east-rail/index.html" style="padding:4px 12px;border-radius:6px;font-size:13px;text-decoration:none;color:#58667a;border:1px solid #dce2ec;background:#f4f6f9;">敘事版・走讀筆記與文史點評 →</a>
+      <a href="index.html" aria-current="page" style="padding:4px 12px;border-radius:6px;font-size:13px;text-decoration:none;background:#1b365d;color:#fff;font-weight:700;">檢索版・25 站完整逐字資料庫</a>
+      <a href="../nangang-east-rail/index.html" style="padding:4px 12px;border-radius:6px;font-size:13px;text-decoration:none;color:#58667a;border:1px solid #dce2ec;background:#f4f6f9;">敘事版・全線走讀筆記與點評 →</a>
     </div>
   </nav>
   <header class="hero">
@@ -672,7 +672,7 @@
 
   <div class="layout">
     <aside class="sidebar">
-      <h2>依時序走訪站點（00:00 – 48:53）</h2>
+      <h2>依時序走訪站點（西側 W01–W10 ＋ 東側 E01–E15）</h2>
       <ul class="nav-list" id="navList"></ul>
     </aside>
 
@@ -849,14 +849,15 @@
         }
 
         containerEl.innerHTML = filtered.map((s) => {
-          const ytJump = `${meta.videoUrl}&t=${s.startSec}s`;
+          const baseYt = s.videoUrl || meta.videoUrl;
+          const ytJump = `${baseYt}&t=${s.startSec}s`;
           const tagsHtml = s.tags.map((t) => `<span class="stop-tag">${escapeHtml(t)}</span>`).join("");
           const hlHtml = s.highlights.map((h) => `<li>${highlight(h, state.query)}</li>`).join("");
           const trHtml = s.transcript.map((u) => {
             const uSec = toSeconds(u.time);
             return `
               <div class="utterance">
-                <a class="u-time" href="${meta.videoUrl}&t=${uSec}s" target="_blank" rel="noopener" title="從 ${u.time} 觀看影片">${u.time}</a>
+                <a class="u-time" href="${baseYt}&t=${uSec}s" target="_blank" rel="noopener" title="從 ${u.time} 觀看影片">${u.time}</a>
                 <div><span class="u-speaker">${escapeHtml(u.speaker)}：</span>${highlight(u.text, state.query)}</div>
               </div>
             `;
