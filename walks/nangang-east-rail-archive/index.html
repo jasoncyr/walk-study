@@ -1,0 +1,960 @@
+﻿<!DOCTYPE html>
+<html lang="zh-Hant" data-walk-key="nangang-east-rail-archive" data-root-path="../../">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>南港區縱貫鐵路東側遺址紀錄－走讀導覽參考資料庫</title>
+  <style>
+    :root {
+      --bg: #f6f4ef;
+      --surface: #ffffff;
+      --surface-alt: #f0ece3;
+      --ink: #1f2933;
+      --ink-muted: #52606d;
+      --border: #ddd6c7;
+      --accent: #9b3b2e;
+      --accent-soft: #f6e7e4;
+      --green: #2f5d50;
+      --green-soft: #e6f0ec;
+      --gold: #b87d2e;
+      --mark: #fff0a6;
+      --shadow: 0 2px 10px rgba(31, 41, 51, 0.06);
+      --radius: 12px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.75;
+    }
+
+    /* Header */
+    .hero {
+      background: linear-gradient(135deg, #24303c 0%, #31424e 60%, #4b3832 100%);
+      color: #f8f6f1;
+      padding: 2rem 1.5rem 1.75rem;
+      border-bottom: 4px solid var(--accent);
+    }
+    .hero-inner {
+      max-width: 1320px;
+      margin: 0 auto;
+    }
+    .hero-badge {
+      display: inline-block;
+      font-size: 0.78rem;
+      letter-spacing: 0.08em;
+      background: rgba(255, 255, 255, 0.14);
+      padding: 0.25rem 0.7rem;
+      border-radius: 999px;
+      margin-bottom: 0.65rem;
+    }
+    .hero h1 {
+      margin: 0 0 0.4rem;
+      font-size: clamp(1.45rem, 2.6vw, 2.05rem);
+      line-height: 1.3;
+      font-weight: 700;
+    }
+    .hero-sub {
+      margin: 0 0 1rem;
+      color: #d8dee4;
+      font-size: 0.96rem;
+    }
+    .meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem 1.25rem;
+      align-items: center;
+      font-size: 0.88rem;
+      color: #e4e8ec;
+    }
+    .meta-row a {
+      color: #ffd399;
+      text-decoration: none;
+      font-weight: 600;
+      border-bottom: 1px dashed rgba(255, 211, 153, 0.6);
+    }
+    .meta-row a:hover { color: #fff; border-bottom-color: #fff; }
+    .route-box {
+      margin-top: 1rem;
+      padding: 0.8rem 1rem;
+      background: rgba(255, 255, 255, 0.08);
+      border-left: 3px solid #e0a96d;
+      border-radius: 6px;
+      font-size: 0.86rem;
+      color: #edf1f5;
+    }
+    .route-box strong { color: #ffd399; }
+
+    /* Sticky Toolbar */
+    .toolbar-wrap {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(246, 244, 239, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      padding: 0.8rem 1.5rem;
+    }
+    .toolbar {
+      max-width: 1320px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+    .toolbar-top {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      align-items: center;
+    }
+    .search-box {
+      flex: 1 1 280px;
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+    .search-box input {
+      width: 100%;
+      padding: 0.58rem 2.3rem 0.58rem 0.95rem;
+      border: 1.5px solid #c9c1b2;
+      border-radius: 8px;
+      font-size: 0.95rem;
+      background: #fff;
+      color: var(--ink);
+      outline: none;
+      transition: border-color 0.15s;
+    }
+    .search-box input:focus { border-color: var(--accent); }
+    .search-clear {
+      position: absolute;
+      right: 0.5rem;
+      background: none;
+      border: none;
+      color: var(--ink-muted);
+      cursor: pointer;
+      font-size: 1.1rem;
+      padding: 0.2rem 0.4rem;
+      display: none;
+    }
+    .search-clear.visible { display: block; }
+
+    .btn {
+      padding: 0.52rem 0.9rem;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      border-radius: 8px;
+      font-size: 0.86rem;
+      cursor: pointer;
+      font-weight: 500;
+      transition: all 0.15s;
+    }
+    .btn:hover { background: var(--surface-alt); border-color: #b8ae9c; }
+    .btn-accent {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+    .btn-accent:hover { background: #812f24; }
+
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      align-items: center;
+    }
+    .tag-btn {
+      padding: 0.28rem 0.72rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink-muted);
+      font-size: 0.8rem;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .tag-btn:hover { border-color: var(--green); color: var(--green); }
+    .tag-btn.active {
+      background: var(--green);
+      color: #fff;
+      border-color: var(--green);
+    }
+    .result-count {
+      margin-left: auto;
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+    }
+
+    /* Layout */
+    .layout {
+      max-width: 1320px;
+      margin: 1.5rem auto 3rem;
+      padding: 0 1.5rem;
+      display: grid;
+      grid-template-columns: 280px minmax(0, 1fr);
+      gap: 1.75rem;
+      align-items: start;
+    }
+
+    /* Sidebar Timeline */
+    .sidebar {
+      position: sticky;
+      top: 122px;
+      max-height: calc(100vh - 140px);
+      overflow-y: auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1rem;
+      box-shadow: var(--shadow);
+    }
+    .sidebar h2 {
+      margin: 0 0 0.75rem;
+      font-size: 0.92rem;
+      color: var(--accent);
+      letter-spacing: 0.04em;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.5rem;
+    }
+    .nav-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+    }
+    .nav-item a {
+      display: grid;
+      grid-template-columns: 26px 1fr;
+      gap: 0.45rem;
+      padding: 0.42rem 0.5rem;
+      border-radius: 7px;
+      text-decoration: none;
+      color: var(--ink);
+      font-size: 0.83rem;
+      line-height: 1.35;
+      transition: background 0.15s;
+    }
+    .nav-item a:hover { background: var(--surface-alt); }
+    .nav-item a.active {
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 600;
+    }
+    .nav-num {
+      font-family: ui-monospace, Consolas, monospace;
+      font-size: 0.76rem;
+      color: var(--ink-muted);
+      padding-top: 0.1rem;
+    }
+    .nav-time {
+      display: block;
+      font-size: 0.72rem;
+      color: var(--ink-muted);
+      font-family: ui-monospace, Consolas, monospace;
+    }
+
+    /* Quick Keywords */
+    .keywords-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 0.9rem 1.15rem;
+      margin-bottom: 1.25rem;
+      box-shadow: var(--shadow);
+    }
+    .keywords-title {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--ink-muted);
+      margin-bottom: 0.5rem;
+    }
+    .chip-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+    .kw-chip {
+      font-size: 0.78rem;
+      padding: 0.2rem 0.6rem;
+      border-radius: 6px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      color: var(--ink);
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .kw-chip:hover {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    /* Recording Note */
+    .note-banner {
+      background: #fdfaf2;
+      border: 1px solid #e7d8b5;
+      border-left: 4px solid var(--gold);
+      border-radius: 8px;
+      padding: 0.75rem 1rem;
+      margin-bottom: 1.25rem;
+      font-size: 0.86rem;
+      color: #4f4330;
+    }
+
+    /* Stop Card */
+    .stop-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.4rem 1.5rem;
+      margin-bottom: 1.5rem;
+      box-shadow: var(--shadow);
+      scroll-margin-top: 132px;
+    }
+    .stop-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 0.75rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.9rem;
+      margin-bottom: 1rem;
+    }
+    .stop-title-group {
+      display: flex;
+      gap: 0.85rem;
+      align-items: flex-start;
+    }
+    .stop-badge {
+      flex-shrink: 0;
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 700;
+      font-size: 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: ui-monospace, Consolas, monospace;
+    }
+    .stop-card h3 {
+      margin: 0;
+      font-size: 1.22rem;
+      line-height: 1.35;
+    }
+    .stop-subtitle {
+      margin: 0.2rem 0 0;
+      font-size: 0.9rem;
+      color: var(--ink-muted);
+    }
+    .stop-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .yt-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.35rem 0.75rem;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid rgba(155, 59, 46, 0.25);
+      border-radius: 999px;
+      text-decoration: none;
+      font-size: 0.82rem;
+      font-weight: 600;
+      font-family: ui-monospace, Consolas, monospace;
+      transition: all 0.15s;
+    }
+    .yt-link:hover {
+      background: var(--accent);
+      color: #fff;
+    }
+    .stop-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+      margin-bottom: 1rem;
+    }
+    .stop-tag {
+      font-size: 0.75rem;
+      padding: 0.16rem 0.55rem;
+      border-radius: 999px;
+      background: var(--green-soft);
+      color: var(--green);
+      font-weight: 500;
+    }
+
+    /* Highlights */
+    .section-label {
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--green);
+      margin: 0 0 0.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+    .highlights-box {
+      background: #f8faf9;
+      border: 1px solid #d5e5df;
+      border-radius: 8px;
+      padding: 0.85rem 1.1rem;
+      margin-bottom: 1.1rem;
+    }
+    .highlights-box ul {
+      margin: 0;
+      padding-left: 1.2rem;
+    }
+    .highlights-box li {
+      margin-bottom: 0.35rem;
+      font-size: 0.93rem;
+    }
+    .highlights-box li:last-child { margin-bottom: 0; }
+
+    /* Transcript */
+    .transcript-details {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: #fcfbf9;
+      margin-bottom: 1.15rem;
+    }
+    .transcript-details summary {
+      cursor: pointer;
+      padding: 0.7rem 1rem;
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--ink);
+      user-select: none;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .transcript-details summary::-webkit-details-marker { display: none; }
+    .transcript-details summary::after {
+      content: "▾ 收合";
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+      font-weight: 500;
+    }
+    .transcript-details:not([open]) summary::after { content: "▸ 展開完整逐字紀錄"; }
+    .transcript-body {
+      border-top: 1px solid var(--border);
+      padding: 0.9rem 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.8rem;
+    }
+    .utterance {
+      display: grid;
+      grid-template-columns: 58px 1fr;
+      gap: 0.65rem;
+      font-size: 0.94rem;
+    }
+    .u-time {
+      font-family: ui-monospace, Consolas, monospace;
+      font-size: 0.78rem;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 0.15rem 0.4rem;
+      border-radius: 5px;
+      text-align: center;
+      height: fit-content;
+      margin-top: 0.2rem;
+      text-decoration: none;
+    }
+    .u-time:hover { background: var(--accent); color: #fff; }
+    .u-speaker {
+      font-weight: 700;
+      color: var(--ink);
+      margin-right: 0.35rem;
+    }
+
+    /* Screenshots Gallery */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 0.9rem;
+    }
+    .shot-card {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+      background: #fff;
+      cursor: pointer;
+      transition: transform 0.15s, box-shadow 0.15s;
+    }
+    .shot-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 16px rgba(31, 41, 51, 0.12);
+    }
+    .shot-thumb-wrap {
+      position: relative;
+      aspect-ratio: 16 / 9;
+      background: #1a1f24;
+      overflow: hidden;
+    }
+    .shot-thumb-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .shot-time-pill {
+      position: absolute;
+      bottom: 6px;
+      right: 6px;
+      background: rgba(18, 24, 30, 0.82);
+      color: #fff;
+      font-family: ui-monospace, Consolas, monospace;
+      font-size: 0.72rem;
+      padding: 0.15rem 0.45rem;
+      border-radius: 4px;
+    }
+    .shot-caption {
+      padding: 0.55rem 0.7rem;
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+      line-height: 1.45;
+    }
+
+    mark {
+      background: var(--mark);
+      color: #111;
+      padding: 0 2px;
+      border-radius: 3px;
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 3rem 1rem;
+      background: var(--surface);
+      border: 1px dashed var(--border);
+      border-radius: var(--radius);
+      color: var(--ink-muted);
+    }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(12, 16, 20, 0.92);
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 1.25rem;
+    }
+    .lightbox.open { display: flex; }
+    .lb-img-wrap {
+      position: relative;
+      max-width: 92vw;
+      max-height: 78vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .lb-img-wrap img {
+      max-width: 100%;
+      max-height: 78vh;
+      border-radius: 8px;
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5);
+    }
+    .lb-caption {
+      margin-top: 0.9rem;
+      color: #f0f4f8;
+      max-width: 820px;
+      text-align: center;
+      font-size: 0.95rem;
+    }
+    .lb-meta {
+      font-family: ui-monospace, Consolas, monospace;
+      color: #ffd399;
+      margin-right: 0.5rem;
+    }
+    .lb-close, .lb-prev, .lb-next {
+      position: fixed;
+      background: rgba(255, 255, 255, 0.14);
+      color: #fff;
+      border: none;
+      cursor: pointer;
+      border-radius: 50%;
+      width: 44px;
+      height: 44px;
+      font-size: 1.35rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.15s;
+    }
+    .lb-close:hover, .lb-prev:hover, .lb-next:hover { background: rgba(255, 255, 255, 0.28); }
+    .lb-close { top: 18px; right: 20px; }
+    .lb-prev { left: 20px; top: 50%; transform: translateY(-50%); }
+    .lb-next { right: 20px; top: 50%; transform: translateY(-50%); }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+      border-top: 1px solid var(--border);
+    }
+
+    @media (max-width: 920px) {
+      .layout { grid-template-columns: 1fr; }
+      .sidebar { position: static; max-height: none; }
+      .nav-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); }
+    }
+
+    @media print {
+      .toolbar-wrap, .sidebar, .keywords-card, .lightbox, .yt-link { display: none !important; }
+      .layout { display: block; margin: 0; padding: 0; }
+      .stop-card { box-shadow: none; break-inside: avoid; border: 1px solid #ccc; }
+      body { background: #fff; }
+    }
+  </style>
+</head>
+<body>
+  <nav style="display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:9px 1.5rem;background:#172327;color:#e9efec;font-size:14px;border-bottom:1px solid rgba(255,255,255,.1);" aria-label="頁面切換">
+    <strong style="letter-spacing:.03em;color:#fff;">南港縱貫鐵路東側・走讀資料庫</strong>
+    <div style="margin-left:auto;display:flex;flex-wrap:wrap;gap:8px;">
+      <a href="index.html" aria-current="page" style="padding:4px 12px;border-radius:999px;font-size:13px;text-decoration:none;background:#9b3b2e;color:#fff;font-weight:700;">檢索版・15 站完整逐字資料庫</a>
+      <a href="../nangang-east-rail/index.html" style="padding:4px 12px;border-radius:999px;font-size:13px;text-decoration:none;color:#dfe7e4;border:1px solid rgba(255,255,255,.28);">敘事版・走讀筆記與文史點評 →</a>
+    </div>
+  </nav>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="hero-badge">走讀導覽參考資料庫・依時序與地點整理</div>
+      <h1 id="pageTitle">南港區縱貫鐵路東側遺址紀錄－走讀導覽參考資料庫</h1>
+      <p class="hero-sub" id="pageSubtitle"></p>
+      <div class="meta-row">
+        <span>主講人：<strong id="speakerName"></strong></span>
+        <span>影片全長：<strong id="videoDuration"></strong></span>
+        <span>上傳日期：<strong id="uploadDate"></strong></span>
+        <span>共 <strong id="stopCount"></strong> 站・<strong id="imageCount"></strong> 張關鍵截圖</span>
+        <a id="videoLink" href="#" target="_blank" rel="noopener">▶ 前往 YouTube 原影片</a>
+      </div>
+      <div class="route-box">
+        <strong>走讀時序路線：</strong><span id="routeSummary"></span>
+      </div>
+    </div>
+  </header>
+
+  <div class="toolbar-wrap">
+    <div class="toolbar">
+      <div class="toolbar-top">
+        <div class="search-box">
+          <input type="text" id="searchInput" placeholder="搜尋地點、路名、工廠、鐵道名詞或老師解說內容（例如：台肥、1067mm、洗石子、象神颱風）..." />
+          <button class="search-clear" id="clearSearch" title="清除搜尋">✕</button>
+        </div>
+        <button class="btn" id="toggleAllBtn">全部收合逐字稿</button>
+        <button class="btn btn-accent" onclick="window.print()">列印／存成 PDF</button>
+      </div>
+      <div class="filter-row" id="tagFilters">
+        <span class="result-count" id="resultCount"></span>
+      </div>
+    </div>
+  </div>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <h2>依時序走訪站點（00:00 – 48:53）</h2>
+      <ul class="nav-list" id="navList"></ul>
+    </aside>
+
+    <main>
+      <div class="note-banner" id="recordingNote"></div>
+      <div class="keywords-card">
+        <div class="keywords-title">導覽常用關鍵字速查（點擊即可篩選並標亮）：</div>
+        <div class="chip-wrap" id="keywordChips"></div>
+      </div>
+      <div id="stopsContainer"></div>
+    </main>
+  </div>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
+    <button class="lb-close" id="lbClose" title="關閉 (Esc)">✕</button>
+    <button class="lb-prev" id="lbPrev" title="上一張 (←)">‹</button>
+    <div class="lb-img-wrap">
+      <img id="lbImg" src="" alt="" />
+    </div>
+    <div class="lb-caption"><span class="lb-meta" id="lbMeta"></span><span id="lbText"></span></div>
+    <button class="lb-next" id="lbNext" title="下一張 (→)">›</button>
+  </div>
+
+  <footer>
+    整理自王祖修老師《南港區縱貫鐵路東側遺址紀錄-走讀記錄》・供個人走讀導覽備課與查詢使用
+  </footer>
+
+  <script src="data.js"></script>
+  <script>
+    (function () {
+      const meta = window.TOUR_META;
+      const stops = window.TOUR_STOPS;
+
+      // Populate Header
+      document.getElementById("pageTitle").textContent = meta.title;
+      document.getElementById("pageSubtitle").textContent = meta.subtitle;
+      document.getElementById("speakerName").textContent = meta.speaker;
+      document.getElementById("videoDuration").textContent = meta.duration;
+      document.getElementById("uploadDate").textContent = meta.uploadDate;
+      document.getElementById("routeSummary").textContent = meta.routeSummary;
+      document.getElementById("recordingNote").innerHTML = "<strong>紀錄說明：</strong>" + meta.recordingNote;
+      document.getElementById("videoLink").href = meta.videoUrl;
+      document.getElementById("stopCount").textContent = stops.length;
+
+      const allImages = [];
+      stops.forEach((s) => {
+        s.images.forEach((img) => {
+          allImages.push({ ...img, stopNumber: s.number, stopTitle: s.title });
+        });
+      });
+      document.getElementById("imageCount").textContent = allImages.length;
+
+      // Quick Keywords
+      const kwContainer = document.getElementById("keywordChips");
+      meta.quickKeywords.forEach((kw) => {
+        const btn = document.createElement("button");
+        btn.className = "kw-chip";
+        btn.textContent = kw;
+        btn.addEventListener("click", () => {
+          searchInput.value = kw;
+          state.query = kw;
+          clearSearchBtn.classList.add("visible");
+          render();
+        });
+        kwContainer.appendChild(btn);
+      });
+
+      // Tags
+      const allTags = ["全部站點"];
+      stops.forEach((s) => s.tags.forEach((t) => { if (!allTags.includes(t)) allTags.push(t); }));
+
+      const state = {
+        query: "",
+        activeTag: "全部站點",
+        allExpanded: true
+      };
+
+      const tagFiltersEl = document.getElementById("tagFilters");
+      const resultCountEl = document.getElementById("resultCount");
+      allTags.forEach((tag) => {
+        const btn = document.createElement("button");
+        btn.className = "tag-btn" + (tag === state.activeTag ? " active" : "");
+        btn.textContent = tag;
+        btn.addEventListener("click", () => {
+          state.activeTag = tag;
+          tagFiltersEl.querySelectorAll(".tag-btn").forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          render();
+        });
+        tagFiltersEl.insertBefore(btn, resultCountEl);
+      });
+
+      const searchInput = document.getElementById("searchInput");
+      const clearSearchBtn = document.getElementById("clearSearch");
+      searchInput.addEventListener("input", () => {
+        state.query = searchInput.value.trim();
+        clearSearchBtn.classList.toggle("visible", state.query.length > 0);
+        render();
+      });
+      clearSearchBtn.addEventListener("click", () => {
+        searchInput.value = "";
+        state.query = "";
+        clearSearchBtn.classList.remove("visible");
+        render();
+      });
+
+      const toggleAllBtn = document.getElementById("toggleAllBtn");
+      toggleAllBtn.addEventListener("click", () => {
+        state.allExpanded = !state.allExpanded;
+        toggleAllBtn.textContent = state.allExpanded ? "全部收合逐字稿" : "全部展開逐字稿";
+        document.querySelectorAll(".transcript-details").forEach((d) => {
+          d.open = state.allExpanded;
+        });
+      });
+
+      function escapeHtml(str) {
+        return str.replace(/[&<>"']/g, (m) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[m]));
+      }
+
+      function highlight(text, query) {
+        const safe = escapeHtml(text);
+        if (!query) return safe;
+        const escaped = query.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+        return safe.replace(new RegExp("(" + escaped + ")", "gi"), "<mark>$1</mark>");
+      }
+
+      function toSeconds(mmss) {
+        const parts = mmss.split(":").map(Number);
+        return parts.length === 2 ? parts[0] * 60 + parts[1] : 0;
+      }
+
+      function matchesStop(stop, q) {
+        if (!q) return true;
+        const low = q.toLowerCase();
+        const hay = [
+          stop.title,
+          stop.subtitle,
+          stop.timeRange,
+          ...stop.tags,
+          ...stop.highlights,
+          ...stop.transcript.map((u) => u.speaker + " " + u.text),
+          ...stop.images.map((i) => i.caption + " " + i.time)
+        ].join(" ").toLowerCase();
+        return hay.includes(low);
+      }
+
+      const navListEl = document.getElementById("navList");
+      const containerEl = document.getElementById("stopsContainer");
+
+      function render() {
+        const filtered = stops.filter((s) => {
+          const tagOk = state.activeTag === "全部站點" || s.tags.includes(state.activeTag);
+          return tagOk && matchesStop(s, state.query);
+        });
+
+        resultCountEl.textContent = `顯示 ${filtered.length} / ${stops.length} 站`;
+
+        // Sidebar
+        navListEl.innerHTML = filtered.map((s) => `
+          <li class="nav-item">
+            <a href="#${s.id}" data-id="${s.id}">
+              <span class="nav-num">${s.number}</span>
+              <span>
+                ${escapeHtml(s.title)}
+                <span class="nav-time">${s.timeRange}</span>
+              </span>
+            </a>
+          </li>
+        `).join("");
+
+        if (filtered.length === 0) {
+          containerEl.innerHTML = `<div class="empty-state">找不到符合「<strong>${escapeHtml(state.query)}</strong>」的走讀紀錄，請嘗試其他關鍵字或切換主題分類。</div>`;
+          return;
+        }
+
+        containerEl.innerHTML = filtered.map((s) => {
+          const ytJump = `${meta.videoUrl}&t=${s.startSec}s`;
+          const tagsHtml = s.tags.map((t) => `<span class="stop-tag">${escapeHtml(t)}</span>`).join("");
+          const hlHtml = s.highlights.map((h) => `<li>${highlight(h, state.query)}</li>`).join("");
+          const trHtml = s.transcript.map((u) => {
+            const uSec = toSeconds(u.time);
+            return `
+              <div class="utterance">
+                <a class="u-time" href="${meta.videoUrl}&t=${uSec}s" target="_blank" rel="noopener" title="從 ${u.time} 觀看影片">${u.time}</a>
+                <div><span class="u-speaker">${escapeHtml(u.speaker)}：</span>${highlight(u.text, state.query)}</div>
+              </div>
+            `;
+          }).join("");
+
+          const imgsHtml = s.images.map((img) => {
+            const globalIdx = allImages.findIndex((x) => x.src === img.src);
+            return `
+              <div class="shot-card" data-lb-idx="${globalIdx}">
+                <div class="shot-thumb-wrap">
+                  <img src="${img.src}" alt="${escapeHtml(img.caption)}" loading="lazy" />
+                  <span class="shot-time-pill">${img.time}</span>
+                </div>
+                <div class="shot-caption">${highlight(img.caption, state.query)}</div>
+              </div>
+            `;
+          }).join("");
+
+          return `
+            <article class="stop-card" id="${s.id}">
+              <div class="stop-header">
+                <div class="stop-title-group">
+                  <div class="stop-badge">${s.number}</div>
+                  <div>
+                    <h3>${highlight(s.title, state.query)}</h3>
+                    <p class="stop-subtitle">${highlight(s.subtitle, state.query)}</p>
+                  </div>
+                </div>
+                <div class="stop-actions">
+                  <a class="yt-link" href="${ytJump}" target="_blank" rel="noopener">▶ ${s.timeRange}</a>
+                </div>
+              </div>
+              <div class="stop-tags">${tagsHtml}</div>
+              <div class="highlights-box">
+                <div class="section-label">導覽重點摘要</div>
+                <ul>${hlHtml}</ul>
+              </div>
+              <details class="transcript-details" ${state.allExpanded ? "open" : ""}>
+                <summary>老師解說完整文字紀錄（${s.transcript.length} 段）</summary>
+                <div class="transcript-body">${trHtml}</div>
+              </details>
+              <div class="section-label">現場截圖與歷史圖資（點擊可放大瀏覽）</div>
+              <div class="gallery-grid">${imgsHtml}</div>
+            </article>
+          `;
+        }).join("");
+
+        // Bind Lightbox clicks
+        containerEl.querySelectorAll(".shot-card").forEach((card) => {
+          card.addEventListener("click", () => openLightbox(Number(card.dataset.lbIdx)));
+        });
+      }
+
+      // Lightbox logic
+      const lb = document.getElementById("lightbox");
+      const lbImg = document.getElementById("lbImg");
+      const lbMeta = document.getElementById("lbMeta");
+      const lbText = document.getElementById("lbText");
+      let currentLbIdx = 0;
+
+      function openLightbox(idx) {
+        currentLbIdx = (idx + allImages.length) % allImages.length;
+        const item = allImages[currentLbIdx];
+        lbImg.src = item.src;
+        lbMeta.textContent = `[站點 ${item.stopNumber}・${item.time}]`;
+        lbText.textContent = item.caption;
+        lb.classList.add("open");
+      }
+      function closeLightbox() { lb.classList.remove("open"); }
+
+      document.getElementById("lbClose").addEventListener("click", closeLightbox);
+      document.getElementById("lbPrev").addEventListener("click", () => openLightbox(currentLbIdx - 1));
+      document.getElementById("lbNext").addEventListener("click", () => openLightbox(currentLbIdx + 1));
+      lb.addEventListener("click", (e) => { if (e.target === lb) closeLightbox(); });
+      document.addEventListener("keydown", (e) => {
+        if (!lb.classList.contains("open")) return;
+        if (e.key === "Escape") closeLightbox();
+        if (e.key === "ArrowLeft") openLightbox(currentLbIdx - 1);
+        if (e.key === "ArrowRight") openLightbox(currentLbIdx + 1);
+      });
+
+      // Scroll Spy for Sidebar
+      window.addEventListener("scroll", () => {
+        const cards = document.querySelectorAll(".stop-card");
+        let activeId = null;
+        cards.forEach((c) => {
+          const rect = c.getBoundingClientRect();
+          if (rect.top <= 180) activeId = c.id;
+        });
+        navListEl.querySelectorAll("a").forEach((a) => {
+          a.classList.toggle("active", a.dataset.id === activeId);
+        });
+      }, { passive: true });
+
+      render();
+    })();
+  </script>
+<script src="../../assets/site-data.js"></script>
+<script src="../../assets/site-nav.js"></script>
+</body>
+</html>

@@ -1,0 +1,844 @@
+﻿<!DOCTYPE html>
+<html lang="zh-Hant" data-walk-key="nangang-east-rail" data-root-path="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黑鄉鐵道的最後餘溫：南港縱貫鐵路東側產業側線走讀筆記</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;800&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 循著王祖修老師 48 分 53 秒的實地鏡頭，從捷運南港展覽館站 5、6 號出口出發，穿過中南老街、三重綠地、南軟園區街與東南街，舉起自拍棒探看圍籬內碩果僅存的 1067mm 實體鐵軌，最後收在第四代車站與潤泰調度場空地；彷彿親身走讀一般，一邊記錄老師的在地記憶與觀察，一邊逐站補充南港產業史、鐵道演變與導覽實務點評。
+   IDEA: 鐵道紅磚 × 黑鄉地景手冊（Rail Brick & Black-Town Field Ledger）——以宣紙暖白為底、鐵鏽磚紅為主色、縱貫線深青為輔色、煤灰琥珀金標記文史補註與點評，搭配全幅首圖、三聯現場剪報、昔日側線 vs 今日街景對照、黏貼式鐵道站點導覽列、多變奏版型站點模組、以及文終導覽總評與文史補充速查表。 */
+:root{
+  color-scheme:light dark;
+  --bg:light-dark(#f6f2e9,#141210);
+  --paper:light-dark(#fcfaf4,#1d1a16);
+  --panel:light-dark(#ece5d5,#26221c);
+  --ink:light-dark(#1e1b18,#ede8df);
+  --mute:light-dark(#5f5850,#a8a095);
+  --accent:light-dark(#9b3622,#e6846a);
+  --rail:light-dark(#24544e,#7fc0b5);
+  --amber:light-dark(#96661a,#e2b45d);
+  --tint-rail:light-dark(#e5efed,#172724);
+  --tint-amber:light-dark(#f7efe0,#282115);
+  --tint-red:light-dark(#f8eae6,#2b1b17);
+  --line:light-dark(#d8cfbe,#342e26);
+}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.85 "Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:"Noto Serif TC","PMingLiU",serif;text-wrap:balance;margin:0}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+p b,p strong,li b,li strong,.prose b,.prose strong,.clip b,.compare-col b,.fact-box b,.note-card b{color:var(--accent);font-weight:700}
+
+/* Top Switcher Bar */
+.top-bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:9px max(5vw,16px);background:#172327;color:#e9efec;font-size:14px;border-bottom:1px solid rgba(255,255,255,.1)}
+.top-bar .brand{font-family:"Noto Serif TC",serif;font-weight:800;letter-spacing:.03em;color:#fff;text-decoration:none}
+.top-bar .nav-pills{margin-left:auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.top-bar .pill{display:inline-flex;align-items:center;gap:5px;padding:4px 12px;border-radius:999px;font-size:13px;text-decoration:none;color:#dfe7e4;border:1px solid rgba(255,255,255,.24);transition:all .15s;background:transparent;cursor:pointer;font-family:inherit}
+.top-bar .pill:hover{background:rgba(255,255,255,.12);color:#fff}
+.top-bar .pill.active{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:700}
+
+/* Hero */
+.hero{background:#1b1613;color:#f6f2e9}
+.hero .ph{position:relative;height:clamp(300px,52vh,520px);overflow:hidden}
+.hero .ph img{width:100%;height:100%;object-fit:cover;object-position:center 45%;display:block}
+.hero .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,14,12,.15) 15%,rgba(18,14,12,.92) 95%)}
+.hero .tx{position:absolute;left:max(5vw,16px);right:max(5vw,16px);bottom:28px;z-index:1;max-width:1120px;margin:0 auto}
+.hero .kick{font-size:14px;letter-spacing:.08em;color:#f3d2bc;margin:0 0 8px;font-weight:700}
+.hero h1{font-size:clamp(28px,5vw,48px);line-height:1.15;font-weight:800}
+.hero p{margin:.55em 0 0;font-size:16.5px;max-width:68ch;opacity:.94}
+.meta{display:flex;flex-wrap:wrap;gap:8px 22px;padding:15px max(5vw,16px);font-size:14px;background:#2c241f;color:#ebe5db;border-bottom:3px solid var(--accent)}
+.meta span{display:inline-flex;flex-wrap:wrap;gap:5px}
+.meta b{color:#fff;font-weight:700}
+.meta a{color:#f7d4bc;text-decoration:underline;text-underline-offset:3px}
+
+/* Wrap */
+.wrap{max-width:1120px;margin:0 auto;padding:0 max(4vw,18px)}
+
+/* Opening Intro */
+.intro-band{padding:30px 0 24px;border-bottom:1px solid var(--line)}
+.intro-band p{margin:0 0 1em;font-size:16.5px;line-height:1.86;max-width:76ch}
+.intro-band p:last-child{margin-bottom:0}
+
+/* Section Headings */
+.sec-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 20px;margin-bottom:18px}
+.sec-head h2{font-size:clamp(22px,3vw,29px)}
+.sec-head p{margin:0;color:var(--mute);font-size:15px}
+
+/* Fleeting Clippings */
+.fleeting{padding:34px 0 26px;border-bottom:1px solid var(--line)}
+.clip-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.clip{background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--amber);border-radius:10px;padding:18px 18px 16px}
+.clip.r{border-top-color:var(--accent)}
+.clip.g{border-top-color:var(--rail)}
+.clip-tag{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.08em;padding:2px 8px;border-radius:4px;background:var(--tint-amber);color:var(--amber);margin-bottom:8px}
+.clip.r .clip-tag{background:var(--tint-red);color:var(--accent)}
+.clip.g .clip-tag{background:var(--tint-rail);color:var(--rail)}
+.clip h3{font-size:18px;line-height:1.38;margin-bottom:8px}
+.clip p{margin:0;font-size:14.5px;line-height:1.74;color:var(--mute)}
+
+/* Route Comparison */
+.route-cmp{padding:32px 0 22px}
+.cmp-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.compare-col{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 22px}
+.compare-col.actual{border-left:5px solid var(--accent)}
+.compare-col.planned{border-left:5px solid var(--rail)}
+.compare-col h3{font-size:18px;margin-bottom:10px;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.compare-col h3 small{font:700 12px "Noto Sans TC",sans-serif;color:var(--mute)}
+.route-flow{display:flex;flex-wrap:wrap;gap:6px 8px;margin-top:8px}
+.rf-node{font-size:13.5px;padding:4px 10px;border-radius:6px;background:var(--bg);border:1px solid var(--line)}
+.rf-node.hit{border-color:var(--accent);font-weight:500}
+.rf-node.rail{border-color:var(--rail);font-weight:500}
+.cmp-note{margin:12px 0 0;font-size:14px;color:var(--mute);line-height:1.68}
+
+/* Sticky Rail Nav */
+.rail-nav{position:sticky;top:8px;z-index:10;margin:14px 0 28px;padding:10px 14px;background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(8px);border:1px solid var(--line);border-left:4px solid var(--rail);border-radius:10px;box-shadow:0 8px 20px rgba(0,0,0,.06);display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.rn-lbl{font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--rail);margin-right:4px}
+.rail-nav a{display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);text-decoration:none;font-size:13px;transition:border-color .15s}
+.rail-nav a:hover{border-color:var(--accent)}
+.rail-nav a span{color:var(--accent);font-weight:700;font-size:12px}
+
+/* Figures */
+.fig{margin:0}
+.fig button{all:unset;cursor:pointer;display:block;width:100%;border-radius:8px;overflow:hidden;background:var(--panel);box-shadow:0 6px 20px rgba(0,0,0,.07)}
+.fig img{width:100%;display:block;object-fit:cover;transition:transform .35s ease}
+.fig button:hover img{transform:scale(1.02)}
+.fig figcaption{margin-top:8px;font-size:13.8px;line-height:1.62;color:var(--mute)}
+.fig figcaption b{color:var(--ink);font-weight:700}
+
+/* Station Modules */
+.station{padding:38px 0;border-bottom:1px solid var(--line)}
+.st-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-bottom:14px}
+.st-num{font-family:"Noto Serif TC",serif;font-weight:800;font-size:14px;padding:2px 10px;border-radius:4px;background:var(--ink);color:var(--bg)}
+.st-time{font-size:13.5px;font-weight:700;color:var(--rail)}
+.st-yt{font-size:12px;font-weight:700;padding:2px 9px;border-radius:999px;background:var(--tint-red);color:var(--accent);text-decoration:none;border:1px solid rgba(155,54,34,.22)}
+.st-yt:hover{background:var(--accent);color:#fff}
+.st-tag{font-size:12px;font-weight:700;padding:2px 8px;border-radius:4px;background:var(--tint-red);color:var(--accent)}
+.st-tag.riv{background:var(--tint-rail);color:var(--rail)}
+.st-tag.amb{background:var(--tint-amber);color:var(--amber)}
+.station h3{font-size:clamp(22px,2.9vw,29px);line-height:1.3;margin-bottom:14px}
+.prose p{margin:.78em 0}
+
+/* Layout Variants */
+.split-lr{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:start}
+.split-rl{display:grid;grid-template-columns:.95fr 1.05fr;gap:30px;align-items:start}
+.split-lr .fig img,.split-rl .fig img{aspect-ratio:16/10}
+
+.pano-fig{margin:18px 0 20px}
+.pano-fig img{aspect-ratio:16/9;max-height:560px;object-fit:cover}
+
+.tri-notes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:16px}
+.note-card{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:15px 16px}
+.note-card h4{font-size:16.5px;color:var(--rail);margin-bottom:6px}
+.note-card p{margin:0;font-size:14.5px;line-height:1.72}
+
+.faction-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0}
+.faction{background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:8px;padding:14px 16px}
+.faction.b{border-top-color:var(--rail)}
+.faction.g{border-top-color:var(--amber)}
+.faction h4{font-size:16px;margin-bottom:5px}
+.faction p{margin:0;font-size:14px;line-height:1.68;color:var(--mute)}
+
+.diptych{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px}
+.diptych .fig img{aspect-ratio:16/9}
+.triptych{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:20px}
+.triptych .fig img{aspect-ratio:16/9}
+
+.era-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:18px 0}
+.era-card{background:var(--paper);border:1px solid var(--line);border-bottom:4px solid var(--accent);border-radius:8px;padding:14px 15px}
+.era-card.g{border-bottom-color:var(--rail)}
+.era-card span{font-size:11.5px;font-weight:700;letter-spacing:.08em;color:var(--accent)}
+.era-card.g span{color:var(--rail)}
+.era-card h4{font-size:16.5px;margin:3px 0 6px}
+.era-card p{margin:0;font-size:13.8px;line-height:1.66;color:var(--mute)}
+
+/* Quote Ribbon */
+.quote-box{margin:18px 0;padding:15px 20px;background:var(--paper);border-left:4px solid var(--rail);border-radius:0 10px 10px 0;font-size:15.2px;color:var(--ink);font-style:normal}
+.quote-box cite{display:block;margin-top:6px;font-style:normal;font-size:13px;color:var(--mute)}
+
+/* Fact Check / Supplement & Commentary Callout */
+.fact-box{margin-top:20px;padding:16px 20px;background:var(--tint-amber);border-left:4px solid var(--amber);border-radius:0 10px 10px 0;font-size:14.8px;line-height:1.76}
+.fact-box .fb-head{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;letter-spacing:.08em;color:var(--amber);margin-bottom:6px}
+.fact-box p{margin:4px 0}
+.fact-box ul{margin:6px 0 0;padding-left:1.25em}
+.fact-box li{margin:5px 0}
+
+/* Final Assessment & Supplement Table */
+.review-sec{margin:40px 0 24px;padding:28px;background:var(--paper);border:1px solid var(--line);border-top:5px solid var(--accent);border-radius:12px}
+.review-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:18px 0 24px}
+.rev-card{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:16px}
+.rev-card h3{font-size:17px;color:var(--accent);margin-bottom:7px}
+.rev-card p{margin:0;font-size:14.5px;line-height:1.72}
+
+.errata-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--bg)}
+.errata-tbl{width:100%;border-collapse:collapse;font-size:14px;line-height:1.68;min-width:680px}
+.errata-tbl th{background:var(--panel);text-align:left;padding:10px 14px;font-family:"Noto Serif TC",serif;font-size:14.5px;border-bottom:2px solid var(--line)}
+.errata-tbl td{padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+.errata-tbl tr:last-child td{border-bottom:none}
+.errata-tbl td:first-child{font-weight:700;color:var(--rail);white-space:nowrap}
+.errata-tbl td:nth-child(2){color:var(--mute)}
+.errata-tbl td:nth-child(3) b{color:var(--accent)}
+
+footer{max-width:1120px;margin:20px auto 36px;padding:18px max(4vw,18px) 10px;border-top:1px solid var(--line);color:var(--mute);font-size:14px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 18px}
+
+/* Lightbox */
+#lb{position:fixed;inset:0;z-index:40;background:rgba(12,10,8,.94);display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px}
+#lb.on{display:flex}
+#lb img{max-width:100%;max-height:calc(100vh - 110px);object-fit:contain;border-radius:6px}
+#lb .bar{display:flex;gap:12px;align-items:center;color:#eee;margin-top:12px;font-size:15px;max-width:920px;text-align:center}
+#lb button{min-width:44px;min-height:44px;border-radius:22px;border:1px solid #555;background:#222;color:#fff;font-size:18px;cursor:pointer;flex:none}
+#lb button:hover{background:#333}
+
+@media(max-width:880px){
+  .clip-grid,.cmp-grid,.split-lr,.split-rl,.tri-notes,.faction-grid,.diptych,.triptych,.era-grid,.review-grid{grid-template-columns:1fr;gap:18px}
+}
+@media print{
+  .top-bar,.rail-nav,#lb,.st-yt{display:none!important}
+  body{background:#fff;color:#111}
+  .station{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<nav class="top-bar" aria-label="頁面切換">
+  <a class="brand" href="index.html">南港縱貫鐵路東側・走讀資料庫</a>
+  <div class="nav-pills">
+    <a class="pill" href="../nangang-east-rail-archive/index.html">檢索版・15 站完整逐字資料庫</a>
+    <a class="pill active" href="index.html" aria-current="page">敘事版・走讀筆記與文史點評</a>
+    <button class="pill" id="themeBtn" type="button" title="切換淺色／深色閱讀模式">☀／☾ 主題</button>
+    <button class="pill" type="button" onclick="window.print()">列印筆記</button>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="ph">
+    <img src="images/shot_36_46m00s.jpg" alt="昔日南港貨車調度場廣闊股道全景老照片">
+    <div class="tx">
+      <p class="kick">南港地方學影像走讀筆記｜原片 48:53・王祖修老師領路</p>
+      <h1>黑鄉鐵道的最後餘溫：南港縱貫線東側走讀</h1>
+      <p>從捷運南港展覽館站 5、6 號出口出發，循著台肥側線、中南老街、啟業化工運煤軌與麵粉廠 1067mm 實體鐵軌，一路走到南港三四代車站與貨車調度場空地——記下老南港人的身體記憶，也逐站補註產業史與導覽實務點評。</p>
+    </div>
+  </div>
+</header>
+
+<div class="meta">
+  <span><b>影像來源</b> <a href="https://www.youtube.com/watch?v=pkQTd8fMrV8" target="_blank" rel="noopener">王祖修《南港區縱貫鐵路東側遺址紀錄-走讀記錄》</a>（2022/12/03 上傳・48:53）</span>
+  <span><b>主講</b> 王祖修老師（在地視角單人實地錄影）</span>
+  <span><b>起訖</b> <a href="https://www.google.com/maps/search/%E6%8D%B7%E9%81%8B%E5%8D%97%E6%B8%AF%E5%B1%95%E8%A6%BD%E9%A4%A8%E7%AB%995%E8%99%9F%E5%87%BA%E5%8F%A3" target="_blank" rel="noopener">捷運南港展覽館站 5、6 號出口</a> → 中南街 → 三重綠地 → 園區街 → 東南街 → 興中路 → <a href="https://www.google.com/maps/search/%E5%8D%97%E6%B8%AF%E8%BB%8A%E7%AB%99" target="_blank" rel="noopener">南港車站東側原調度場</a></span>
+</div>
+
+<main class="wrap">
+  <section class="intro-band">
+    <p>南港曾是臺北盆地東緣著名的「<b>黑鄉</b>」——肥料廠、化工廠、麵粉廠與磚瓦窯沿著縱貫鐵路排開，支線與側線像血管一樣伸進工廠與街廓之間。然而，因為南港是臺北市最後一塊低度開發的平地，這十多年來天際線劇烈翻轉，老屋、老樹與鐵道遺構正以驚人速度消失。</p>
+    <p>受限於現行戶外帶團的保險規範，加上南港一年幾乎有半年多雨潮濕、並不適合隨機揪團，<b>王祖修老師</b>決定自備器材，在飄雨又放晴的街頭親自走完全程，把這條從<b>台肥側線</b>到<b>啟業化工側線</b>、再到<b>聯華與僑泰興穀物側線</b>與<b>貨車調度場</b>的東側產業路線拍成 48 分鐘的紀錄。這份筆記將鏡頭化作腳步，依時序還原「彷彿跟著老師上街走讀」的現場感，並在每一站附上<b>文史補註、史實核對與未來帶團導覽的點評建議</b>。</p>
+  </section>
+
+  <!-- FLEETING MOMENTS -->
+  <section class="fleeting" id="fleeting">
+    <div class="sec-head">
+      <h2>跟著鏡頭走上街，最令人難忘的三個現場瞬間</h2>
+      <p>有些地景明年也許就拆了，有些細節則非得靠在地人的角度才看得出來</p>
+    </div>
+    <div class="clip-grid">
+      <article class="clip r">
+        <span class="clip-tag">實拍彩蛋 · 非帶自拍棒不可</span>
+        <h3>舉過圍籬，看見南港最後的 1067mm 實體鐵軌</h3>
+        <p>南港各處公園裡看得到的軌道多半只是「鐵道意象」，唯有<b>聯華與僑泰興麵粉廠</b>之間的圍籬內，還留著中華民國拆鐵路時沒拆乾淨的<b>真實 1067mm 軌距鋼軌</b>。老師特地把相機架在自拍棒上拉到最長、越過圍籬俯拍，拍下當年穀物車廂直接開進麵粉廠卸貨的分岔軌跡。</p>
+      </article>
+      <article class="clip">
+        <span class="clip-tag">地景張力 · 飛機聲與十年圍籬</span>
+        <h3>頭頂掠過的松山機場班機，與停擺十年的都更街區</h3>
+        <p>沿著南港路與園區街前行，頭頂兩度傳來轟隆隆的飛機起降聲——正因位處<b>松山機場航道</b>，想拍老屋也無法空拍；而轉進<b>東南街</b>，整排綠色都更圍籬一圍就是十年以上，磚瓦剝落的老百貨行旁卻仍有住戶守著洗石子鐵窗過日子，與一街之隔的南軟玻璃帷幕形成強烈反差。</p>
+      </article>
+      <article class="clip g">
+        <span class="clip-tag">孤獨遺構 · 一面牆兩種身世</span>
+        <h3>「生命至上、安全第一」的剝落調度場外牆</h3>
+        <p>走到現今南港車站旁停車場角落，一面看似平凡的水泥牆竟同時承載兩個時代：一側是首代跨站式天橋的<b>第四代南港車站</b>，另一側寫著「<b>生命至上、安全第一</b>」的則是北臺灣昔日最大<b>貨車調度場</b>的尾端邊界。因未列歷史建物，牆面日漸剝落，路過的人幾乎無人知曉。</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ROUTE COMPARISON -->
+  <section class="route-cmp" id="route-compare">
+    <div class="sec-head">
+      <h2>昔日產業鐵道藍圖 vs. 今日街頭實走動線</h2>
+      <p>走在筆直的新興馬路與商辦大樓之間，其實腳下踩的正是半世紀前的運肥、運煤與運麥軌道</p>
+    </div>
+    <div class="cmp-grid">
+      <div class="compare-col planned">
+        <h3>消失的鐵道與產業脈絡 <small>1950s–1990s 地景</small></h3>
+        <div class="route-flow">
+          <span class="rf-node rail">縱貫鐵路（地面）</span>
+          <span class="rf-node rail">台肥側線 → 台肥六廠</span>
+          <span class="rf-node rail">第一代南港車站（中南街口）</span>
+          <span class="rf-node rail">啟業化工運煤側線（單線）</span>
+          <span class="rf-node rail">民國 60 年代園區煤堆</span>
+          <span class="rf-node rail">二代木造車站（東南街口）</span>
+          <span class="rf-node rail">聯華／僑泰興穀物側線</span>
+          <span class="rf-node rail">三代車站與進站地下道</span>
+          <span class="rf-node rail">四代跨站車站與貨車調度場</span>
+        </div>
+        <p class="cmp-note">早期南港以「貨運」為核心：美援小麥、內湖煤炭、台肥原料與省糧食局物資全靠縱貫線與各廠側線串聯。</p>
+      </div>
+      <div class="compare-col actual">
+        <h3>今日步行踏查地標 <small>48:53 實走順序</small></h3>
+        <div class="route-flow">
+          <span class="rf-node hit">01 南港展覽館 5、6 號出口</span>
+          <span class="rf-node hit">02 市民大道八段</span>
+          <span class="rf-node hit">03 中南老街北側</span>
+          <span class="rf-node hit">04 南港路／三重路口</span>
+          <span class="rf-node hit">05 三重綠地（舊南港國小）</span>
+          <span class="rf-node hit">06 南軟園區與富華商旅</span>
+          <span class="rf-node hit">07 園區街弧形步道</span>
+          <span class="rf-node hit">08 新南港國小後門／興東小地方</span>
+          <span class="rf-node hit">09 東南街老街區</span>
+          <span class="rf-node hit">10 麵粉廠圍籬實體鐵軌</span>
+          <span class="rf-node hit">11 舊南港圖書館與興中路</span>
+          <span class="rf-node hit">12 調度場外牆與潤泰空地彩蛋</span>
+        </div>
+        <p class="cmp-note">全程聚焦鐵路「北側」產業線，最後才切往南側與東側原貨車調度場，步行節奏緊湊、資訊密度極高。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- STICKY RAIL NAV -->
+  <nav class="rail-nav" aria-label="章節快速導覽">
+    <span class="rn-lbl">走讀站點</span>
+    <a href="#s1"><span>01</span>展覽館與台肥側線</a>
+    <a href="#s2"><span>02</span>中南老街與一代站</a>
+    <a href="#s3"><span>03</span>三重路都更與舊南港國小</a>
+    <a href="#s4"><span>04</span>南軟園區街與啟業化工</a>
+    <a href="#s5"><span>05</span>東南街與二代車站</a>
+    <a href="#s6"><span>06</span>穀物側線 1067mm 實軌</a>
+    <a href="#s7"><span>07</span>三四代車站與調度場彩蛋</a>
+    <a href="#review"><span>總評</span>導覽點評與補註表</a>
+  </nav>
+
+  <!-- STATION 01 -->
+  <section class="station" id="s1">
+    <div class="st-head">
+      <span class="st-num">01</span>
+      <span class="st-time">00:00–08:09 · 捷運南港展覽館站 5、6 號出口 ➔ 市民大道八段</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=pkQTd8fMrV8&t=0s" target="_blank" rel="noopener">▶ 原片 00:00</a>
+      <span class="st-tag">起點・台肥側線</span>
+    </div>
+    <h3>從捷運 6 號出口起行：消失的台肥側線、郵局天橋與研究院路一段六巷</h3>
+    <div class="split-lr">
+      <div class="prose">
+        <p>站在人來人往的<b>捷運南港展覽館站 5、6 號出口</b>之間，很難想像 1980 年代初以前，這裡竟有一條貨運鐵道緩緩轉彎、跨過馬路駛進工廠。王祖修老師把這裡選作第一站，正是因為這裡是「<b>台肥側線</b>」從縱貫鐵路分岔出來的起點——如果你是 1982 年以後才出生的世代，幾乎不會對這條鐵路有任何記憶；但在 1970 年代，它仍是活生生運轉著的產業動脈。</p>
+        <p>鏡頭轉向 6 號出口後方，露出一截現代化的<b>高鐵出土段</b>。老師語帶批評地指出，當年臺北市政府在橫向協調上出了差錯，沒有幫高鐵預留足夠淨空去順利跨越<b>大坑溪</b>。接著視線越過馬路望向<b>南港展覽館二館（TaiNEX 2）</b>，招牌成了一道無形的歷史分界線：往市區方向曾是老<b>南港國小</b>校地，往前延伸則是龐大的<b>台肥六廠</b>。當年台肥上下班時段人聲鼎沸，員工則住在分「一村、二村」的<b>台肥新村</b>（一村更偏，約在現今南港國中一帶）。</p>
+        <p>走回 5 號出口外的人行道，老師指著腳下說：這裡曾是南港<b>最早的一間郵局</b>，旁邊立著南港國小的陸橋，後來因應<b>經貿二路</b>開通才改建成罕見的「<b>四面型天橋</b>」。他也不忘吐槽道路命名：北邊叫經貿二路、南邊叫研究院路，明明是直通南湖大橋的同一條路，硬是被切成了兩個名字。再往前轉入寬敞的<b>市民大道八段</b>，這其實就是昔日縱貫鐵路的路廊——拓寬時北側徵收了一排屋舍，而在它還不叫市民大道的年代，這裡的舊路名叫做「<b>研究院路一段六巷</b>」。</p>
+      </div>
+      <figure class="fig">
+        <button data-ph="shot02" aria-label="放大照片：1953 年臺北市政府都市發展局航測圖">
+          <img src="images/shot_02_02m00s.jpg" alt="1953 臺北市政府都市發展局航測圖，呈現縱貫鐵路與台肥側線分岔地景">
+        </button>
+        <figcaption><b>02:00｜1953 年航測圖對照</b>：影片穿插臺北市都發局航測圖，能清楚看見縱貫線往北岔出、斜切進入台肥六廠的側線弧度。</figcaption>
+      </figure>
+    </div>
+    <div class="triptych">
+      <figure class="fig">
+        <button data-ph="shot03" aria-label="放大照片：捷運 6 號出口與高鐵出土段">
+          <img src="images/shot_03_03m00s.jpg" alt="捷運南港展覽館站 6 號出口圓弧外觀與後方高鐵出土段">
+        </button>
+        <figcaption><b>03:00｜6 號出口與高鐵出土段</b>：昔日台肥側線轉彎處，如今成了捷運出口與高鐵出土口交會的現代交通節點。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button data-ph="shot04" aria-label="放大照片：1970 年航測數值地形圖">
+          <img src="images/shot_04_04m00s.jpg" alt="1970 臺北市政府都市發展局航測數值地形圖">
+        </button>
+        <figcaption><b>04:00｜1970 年航測地形圖</b>：清楚標出當年南港國小、台肥六廠、郵局與周邊農田街廓的相對位置。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button data-ph="shot06" aria-label="放大照片：市民大道八段與研究院路一段六巷字幕">
+          <img src="images/shot_06_07m00s.jpg" alt="市民大道八段林蔭人行道，畫面標註昔日路名研究院路一段六巷">
+        </button>
+        <figcaption><b>07:00｜昔日「研究院路一段六巷」</b>：鐵路地下化並徵收北側一排建築拓寬後，才成為今日筆直的市民大道八段。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <span class="fb-head">走讀補註與點評・台肥六廠脈絡與鐵路立體化觀點</span>
+      <ul>
+        <li><b>台肥六廠（南港廠）背景補充</b>：前身為日治時期「臺灣肥料株式會社」相關廠區，戰後整編為台肥第六廠，主力生產氰氮化鈣、尿素等化學肥料，是南港「黑鄉」重工業核心之一。1990 年代末配合「南港經貿園區」都市計畫停產遷廠，現今南港展覽館、中信金融園區與周邊商辦群皆建於其舊址之上。</li>
+        <li><b>關於「鐵路立體化在日本被稱為笑話」的平衡觀點</b>：老師在 02:50 旁白帶過此句屬個人工程評論。實際上日本大都會區（如東京澀谷、下北澤、品川及連續立體交差事業）同樣大規模推動鐵路高架或地下化，以消除平交道阻隔；臺灣學界爭議的核心多在於「非都會區過度地下化造成龐大建設與維護財政黑洞」。日後帶團導覽時，建議以「都市縫合效益 vs. 財政與文資消失代價」雙向討論會更有深度。</li>
+        <li><b>高鐵越過大坑溪的淨空議題</b>：南港專案鐵路地下化於 2008 年通車、高鐵南港站於 2016 年啟用，汐止基地引道與未來高鐵延伸宜蘭的出土坡度，確實受限於大坑溪防洪計畫水位與既有高架橋梁結構，這是非常好的現場空間觀察教材。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- STATION 02 -->
+  <section class="station" id="s2">
+    <div class="st-head">
+      <span class="st-num">02</span>
+      <span class="st-time">08:10–12:10 · 中南街口 ➔ 中南老街北側</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=pkQTd8fMrV8&t=490s" target="_blank" rel="noopener">▶ 原片 08:10</a>
+      <span class="st-tag riv">老街與一代站</span>
+    </div>
+    <h3>走進半條中南老街：沒有售票亭的第一代車站，與洗石子街屋的去留</h3>
+    <div class="prose">
+      <p>順著市民大道八段走到<b>中南街口</b>，天空開始隱隱飄起細雨。因為今天專攻鐵路北側，老師決定只走這「半條老街」。路口這個不起眼的十字街角，曾被<b>南港社大</b>定義為「<b>第一代南港車站</b>」舊址。但老師特別破除大家對車站的浪漫想像：文獻顯示，第一代車站根本沒有售票亭或氣派站房，可能只有幾級簡陋階梯、甚至什麼都沒有，純粹因為當時中南街已經聚集人潮、形成市集，班次不多的客車便在此暫停供人上下車。</p>
+      <p>轉進中南街北側，兩排街屋像是一部立體的建築斷代史：有的還留著優雅的<b>拱形騎樓</b>與<b>門樓</b>，有的則因道路拓寬被削去半截。老師隨口點出在地人才懂的消失地標——大家最懷念的「<b>志忠行（音譯）</b>」如今已改成生技公司，老店主生病後仍住在裡頭；另一家專賣<b>冰磚</b>的老店則搬到了巷尾的 <b>166 巷</b>。他更推薦所有做地方田調的人善用「<b>臺北市都發局建築執照套繪圖</b>」，攤開圖面一看，日治時期建物、光復後民宅與無建照違建一目了然，簡直是挖不完的寶藏。</p>
+    </div>
+    <figure class="fig pano-fig">
+      <button data-ph="shot08" aria-label="放大照片：台北市南港區中南街建築執照套繪圖及現況地形圖">
+        <img src="images/shot_08_10m05s.jpg" alt="中南街騎樓與左上角插入的台北市南港區中南街建築執照套繪圖及現況地形圖">
+      </button>
+      <figcaption><b>10:05｜建築執照套繪圖對照現場</b>：影片貼心套疊都發局建照圖資，讓觀眾秒懂為何同一條中南老街會同時混雜日治、光復後與違建等不同年代結構。</figcaption>
+    </figure>
+    <div class="tri-notes">
+      <div class="note-card">
+        <h4>兩層樓磚造老雜貨店</h4>
+        <p>老師回憶小時候家裡買米、買日用雜貨全都在這間兩層樓磚造店面解決；往旁看去，有些老屋則因缺乏修繕，內部空間直接坍方荒廢，形成老街最無奈的日常。</p>
+      </div>
+      <div class="note-card">
+        <h4>商業區裡的年輕回流</h4>
+        <p>因為中南街屬南港商業區，近年也有年輕人回來承租老屋，改造成餐廳與早午餐咖啡廳，替原本沉寂的街廓注入一點新生活氣息。</p>
+      </div>
+      <div class="note-card">
+        <h4>光復前後洗石子連體老屋</h4>
+        <p>街上有一棟光復前後落成的<b>洗石子</b>建築，柱身與兩棟相連的結構保存極為完整，房東顯然投入不少經費維護且開放二樓——老師語重心長地說，談老街保存不能只留立面，更該思考如何留住這樣的整體結構。</p>
+      </div>
+    </div>
+    <div class="diptych">
+      <figure class="fig">
+        <button data-ph="shot07" aria-label="放大照片：中南老街拱形騎樓與老鐵門">
+          <img src="images/shot_07_09m00s.jpg" alt="中南老街北側拱形騎樓結構與老鐵門">
+        </button>
+        <figcaption><b>09:00｜拱形騎樓與老街尺度</b>：中南街仍保留早期亭仔腳的拱形結構與老門牌，是南港最早發展聚落的活見證。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button data-ph="shot10" aria-label="放大照片：光復前後洗石子老屋">
+          <img src="images/shot_10_11m30s.jpg" alt="中南老街保存完整的光復前後洗石子老屋立面與騎樓">
+        </button>
+        <figcaption><b>11:30｜保存完整的洗石子老屋</b>：兩棟連體結構與細緻洗石子柱列，是老師點名最值得思考保存策略的代表性街屋。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <span class="fb-head">走讀補註與點評・南港老街歷史與「第一代車站」年代</span>
+      <ul>
+        <li><b>第一代南港車站設站年代補充</b>：臺灣總督府鐵道部於 <b>1899 年（明治 32 年）7 月 20 日</b>設立「<b>南港乘降場</b>」（後升格南港驛），最初確為簡陋的臨時／簡易停靠站，設於中南街南港老街聚落附近，方便早年包種茶與地方物產轉運。</li>
+        <li><b>中南街舊稱「三重埔／南港仔街」</b>：中南街因早年有渡船頭通往基隆河，是清代至日治初期南港最繁華的商業核心（昔日戲院、茶行、旅社與雜貨行雲集）。導覽時很適合搭配「<b>臺北市歷史圖資展示系統</b>」或「<b>建照存根／套繪圖</b>」手機截圖，帶學員現場比對屋齡，互動感極佳。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- STATION 03 -->
+  <section class="station" id="s3">
+    <div class="st-head">
+      <span class="st-num">03</span>
+      <span class="st-time">12:11–17:42 · 南港路 ➔ 三重路 20 巷 ➔ 三重綠地</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=pkQTd8fMrV8&t=731s" target="_blank" rel="noopener">▶ 原片 12:11</a>
+      <span class="st-tag amb">都更與校園記憶</span>
+    </div>
+    <h3>穿越禁飛航道的都更角地，在三重綠地老樹下緬懷舊南港國小</h3>
+    <div class="split-rl">
+      <figure class="fig">
+        <button data-ph="shot11" aria-label="放大照片：南港路與三重路都更老屋與振興國術館">
+          <img src="images/shot_11_12m30s.jpg" alt="南港路與三重路一帶即將都更的老街屋與藍色招牌振興國術館">
+        </button>
+        <figcaption><b>12:30｜倒數計時的三角窗老屋</b>：民國 50、60 年代興建的商業區老店（可見懷舊「振興國術館」招牌），租約一到便陸續撤離拆除。</figcaption>
+      </figure>
+      <div class="prose">
+        <p>走出中南街，迎面是車水馬龍的<b>南港路</b>主幹道。老師無奈地提到，這裡有幾棟非常值得完整記錄的老屋，但因為南港剛好落在<b>松山機場飛機起降航道</b>內，依法全面禁止空拍，只能靠雙腳與手持鏡頭一格一格搶救影像。轉入<b>三重路</b>，大片商業區三角窗已被劃入都市更新單元——地主是陳姓在地大戶，民國 50、60 年代蓋的建物老了便不再整修，租約到期就收店拆除，速度極快。走到<b>三重路 20 巷</b>都更界線旁，一棟四通八達巷弄包圍的三角形建物，勾起老師小時候站<b>學生糾察隊</b>、得提防有人從背後巷子鑽出來的有趣回憶。</p>
+        <p>再往前走幾步，綠蔭豁然開朗——這裡是「<b>三重綠地</b>」，也是老南港人唯一還能憑弔<b>舊南港國小</b>的地方。老師指著步道旁高聳的老樹說：「如果你是 1980 年代之後在舊校舍畢業的，這裡剛好就是以前學校的<b>垃圾置放場跟游泳池</b>，圍牆拆了、路型改了，但這幾排樹全都還是當年的老樹！」</p>
+        <p>他更道出當年地方說明會上，在地居民強烈反對南港國小遷校的真正原因：舊校地雖然位在<b>三重里</b>，但正處於<b>三重里、南港里、中南里</b>三個里的地理正中心，離新富里與舊富康里也很近；最後卻配合政策被遷往偏遠的「啟業化工側線末端」。老師感嘆，當年校地大得驚人（涵蓋綠地、停車場與後方兩棟大樓後半段，前半段屬台肥），自己遇上<b>戰後嬰兒潮</b>高峰期，這麼大的校園竟還得實施<b>上下午班</b>；如今只剩上班族穿梭於此。</p>
+      </div>
+    </div>
+    <div class="pano-fig">
+      <figure class="fig">
+        <button data-ph="shot12" aria-label="放大照片：三重綠地步道與昔日南港國小老樹">
+          <img src="images/shot_12_14m40s.jpg" alt="三重綠地步道、告示牌與保留下來的昔日南港國小高大老樹群">
+        </button>
+        <figcaption><b>14:40｜三重綠地老樹群</b>：圍牆大約在如今路燈位置，拆牆闢為公園後，這排老樹成了舊南港國小留給街區最後的綠色座標。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <span class="fb-head">走讀補註與點評・南港國小百年身世與遷校對比</span>
+      <ul>
+        <li><b>百年老校遷校史補充</b>：南港國小創校於 <b>1914 年（大正 3 年）</b>（原錫口公學校南港分校），2000 年代配合南港經貿園區與展覽館二館開發計畫，於 <b>2009 年</b>正式遷至惠民街現址（即啟業化工側線末端附近）。</li>
+        <li><b>導覽帶入點評</b>：老師對比鄰近「<b>東新國小</b>」採取 A、B 區分區改建而成功留守原址，點出都市開發中「公共設施為重大建設讓路」的結構性課題。這段由「老樹、泳池、上下午班」切入「都市計畫與社區凝聚力」的敘事非常動人，極適合作為走讀中段的反思停靠點。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- STATION 04 -->
+  <section class="station" id="s4">
+    <div class="st-head">
+      <span class="st-num">04</span>
+      <span class="st-time">17:43–28:33 · 南港軟體園區 ➔ 園區街 ➔ 新南港國小後門 ➔ 興東小地方</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=pkQTd8fMrV8&t=1063s" target="_blank" rel="noopener">▶ 原片 17:43</a>
+      <span class="st-tag">核心・啟業化工運煤側線</span>
+    </div>
+    <h3>走進玻璃帷幕下的「啟業化工」：煤堆、纜車、高氮廢土與弧形鐵軌意象</h3>
+    <div class="prose">
+      <p>過了<b>三重路 66 號</b>（昔日南港國小校地最北界），眼前瞬間切換成玻璃帷幕林立的<b>南港軟體園區</b>。老師開了個耐人尋味的玩笑：「在軟體園區上班的工程師，如果知道自己每天打卡的地方曾經是<b>啟業化工</b>，不知道會作何感想？」轉進<b>園區街</b>口，對面的<b>富華商旅</b>是另一個在地地標——在聯醫忠孝院區成立之前，它是南港唯一的大型醫院「<b>南港綜合醫院</b>」，兒時同學受傷發燒全都往這裡送。</p>
+      <p>接下來這一段<b>園區街</b>，正是整趟走讀最精采的產業鐵道核心。老師實地比對指出，<b>啟業化工側線</b>是一條<b>單線鐵路</b>，位置並非在園區街馬路正中央，而是略微偏往一側、沿著今日林蔭步道一路延伸，最後直抵<b>新南港國小後校門</b>。途中兩度被頭頂呼嘯而過的飛機打斷，老師反而趁機拋出一個不被主流敘事簡化的觀點：大家總把啟業化工貼上污染與「黑鄉」的負面標籤，但早年臺灣紡織纖維與輕工業能起飛，正仰賴這類化工廠以<b>煤炭</b>提煉化學原料。</p>
+    </div>
+    <div class="faction-grid">
+      <div class="faction">
+        <h4>內湖運煤纜車 × 兩座高塔</h4>
+        <p>早年從<b>內湖</b>運來的煤炭，有一段時期不是靠五分車，而是直接架設「<b>纜車</b>」運來。工廠主體位在今日南軟大廳一帶（昔日矗立兩座高塔），民國 60 年代園區街左右兩側放眼望去全都是黑壓壓的<b>煤堆</b>。</p>
+      </div>
+      <div class="faction b">
+        <h4>只進不出 × 台鐵去煤化</h4>
+        <p>運進啟業化工的煤礦後來幾乎「<b>只進不出</b>」不再回到縱貫線上：一來這批煤礦品質不算頂尖，二來當時<b>台鐵</b>正推動「<b>去煤化</b>」，全面轉向柴電機車頭與電力機車頭，蒸汽時代已走入尾聲。</p>
+      </div>
+      <div class="faction g">
+        <h4>高氮廢土 × 未來重建隱憂</h4>
+        <p>停工時雖曾中和土壤污染，但老師舉南港展覽館一館旁<b>漢來飯店</b>動工時曾挖出「<b>高氮廢土</b>」（鄰近台肥舊廠）的新聞為鑑，提醒未來當南軟老舊需要都更重建時，地底殘留物仍可能重見天日。</p>
+      </div>
+    </div>
+    <div class="prose">
+      <p>穿過園區街中庭（昔日<b>三重路</b>口曾設有一座小平交道），步道開始劃出一道優雅的圓弧——因為火車不像汽車可以轉 90 度直角，必須留出足夠的「<b>轉彎半徑</b>」，而步道地面至今仍嵌著弧形的<b>鐵軌意象</b>。走到終點<b>新南港國小後校門</b>，老師笑著點出「在地人視角」與「純看地圖」的差別：外地人看地圖只看到鐵軌與煤堆，卻不曉得啟業化工旁既沒有中鋼那樣的煉鋼廠、也沒有火力發電廠，就算燒出焦煤也得長途運往高雄。轉出校門來到<b>興東（音近新東）小地方</b>，他順口補上一則奇聞（親眼見過機車拖著拖車直接開上二樓）與昔日南港最大公有批發市場「<b>興東市場</b>」（約在今經貿社宅旁）在全聯興起後的消長。</p>
+    </div>
+    <div class="triptych">
+      <figure class="fig">
+        <button data-ph="shot14" aria-label="放大照片：富華商旅（昔日南港綜合醫院）">
+          <img src="images/shot_14_19m08s.jpg" alt="園區街對面富華商旅，昔日南港綜合醫院舊址">
+        </button>
+        <figcaption><b>19:08｜富華商旅（原南港綜合醫院）</b>：忠孝醫院啟用前，承載整個南港區急診與就醫記憶的老地標。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button data-ph="shot18" aria-label="放大照片：園區街後方弧形林蔭步道">
+          <img src="images/shot_18_24m00s.jpg" alt="園區街後方弧形林蔭步道，展現鐵軌轉彎半徑的空間紋理">
+        </button>
+        <figcaption><b>24:00｜鐵軌轉彎半徑的空間線索</b>：走在筆直棋盤格園區裡突然出現的圓弧步道，正是昔日運煤側線留下的幾何密碼。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button data-ph="shot19" aria-label="放大照片：步道地面弧形鐵軌意象">
+          <img src="images/shot_19_25m00s.jpg" alt="步道地面保留之弧形鐵軌意象與左側混凝土高牆">
+        </button>
+        <figcaption><b>25:00｜地面鐵軌意象與高牆</b>：當年步道兩側堆滿煤炭，如今以景觀鋪面低調致敬這段工業記憶。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <span class="fb-head">走讀補註與點評・啟業化工史實與台灣化工原料三階段</span>
+      <ul>
+        <li><b>啟業化工（1960s–1987）補充</b>：啟業化工以煤乾餾製程生產焦炭、煤氣、煤焦油與苯類等基礎化工原料，全盛時期曾供應大臺北部分民生煤氣，但也因煤煙、落塵與異味成為南港「黑鄉」最具代表性的污染源，居民抗爭不斷，最終於 1987 年前後停工，廠地經環境整治後轉型為今日的<b>南港軟體工業園區</b>。</li>
+        <li><b>化工原料演變脈絡（樟腦 → 煤炭 → 石油）</b>：老師在 25:00 隨口點出臺灣化學工業原料的三個時代——清末日治的<b>樟腦</b>、戰後初期的<b>煤炭</b>、乃至後來的<b>石油化學工業</b>——這個宏觀視角極具穿透力，建議帶團時直接做成一張小圖卡講解！</li>
+        <li><b>關於「內湖煤炭纜車」</b>：早年內湖山區煤礦（如康樂街、大湖一帶坑口）確曾架設高空架空索道（流籠）跨越基隆河運送煤炭至南港加工或裝車，可先於「<b>臺北市歷史地圖資訊平台</b>」截出 1950–60 年代地形圖上的索道虛線作為走讀佐證。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- STATION 05 -->
+  <section class="station" id="s5">
+    <div class="st-head">
+      <span class="st-num">05</span>
+      <span class="st-time">28:33–33:16 · 東南街老街區 ➔ 東南街口</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=pkQTd8fMrV8&t=1713s" target="_blank" rel="noopener">▶ 原片 28:33</a>
+      <span class="st-tag riv">夜市記憶與二代站</span>
+    </div>
+    <h3>東南街的十年綠圍籬：翻鐵路逛夜市、看《桃太郎》與日治二代木造站</h3>
+    <div class="split-lr">
+      <div class="prose">
+        <p>從現代園區一拐彎，時間彷彿瞬間倒退四十年。街口一棟釘滿競選與廣告看板、上頭已有磚瓦剝落的老建物，是老師兒時眼裡的「<b>百貨行</b>」。這裡就是<b>東南街</b>——南港第二條重要的老街，如今卻被綠色都更圍籬鎖住了超過十年，始終不見動工。</p>
+        <p>但在老師出生的年代、南港車站還只是「<b>二等車站</b>」時，入夜後的東南街可是熱鬧非凡的<b>夜市</b>。因為自己家與東南街之間沒有平交道，走正路得繞一大圈，小時候的他晚上最愛直接翻過鐵路、闖進淨空區「切直線」溜來逛夜市。沿著老街往裡走，幾戶仍有人居住的<b>洗石子</b>老宅留著漂亮的窗框與鐵窗；昔日擁有兩個影廳的「<b>南港第一大戲院</b>」如今已拆除——老師笑說自己小時候《<b>桃太郎</b>》等電影都在這看，南港曾有多達三間戲院，如今連新影城算進去也只剩「<b>喜樂時代</b>」一間。</p>
+        <p>再往前是車站旁典型的「<b>新建發旅社</b>」，見證當年南港車站周邊完整的庶民機能——許多外地窮工人來到南港上工，晚上便投宿這類小旅社；這棟老建築歷經多次地震竟幾乎未受損。步出東南街口，老師遠指著今停車場與高樓說：那裡曾是「<b>省糧食局倉庫</b>」（後堆滿渣石）與「<b>石渣廠</b>」，而我們腳下正是日治時期<b>木造二代南港車站</b>的出口——二代站之所以設在這裡，只有一個關鍵理由：<b>貨運的需求</b>。馬路對面大片空地，則是後來從華山搬來的「<b>南港貨車調車場</b>」。</p>
+      </div>
+      <figure class="fig">
+        <button data-ph="shot25" aria-label="放大照片：日治時代南港車站二代木造站老照片">
+          <img src="images/shot_25_32m30s.jpg" alt="影片插入歷史老照片：南港車站二代站（日治時代）木造車站">
+        </button>
+        <figcaption><b>32:30｜南港車站二代站（日治時代）</b>：典雅的木造站房，見證南港從簡易乘降場正式步入貨運與聚落核心的年代。</figcaption>
+      </figure>
+    </div>
+    <div class="triptych">
+      <figure class="fig">
+        <button data-ph="shot21" aria-label="放大照片：東南街口釘滿看板的老百貨行">
+          <img src="images/shot_21_28m30s.jpg" alt="東南街口釘滿廣告與競選看板的老舊百貨行建築">
+        </button>
+        <figcaption><b>28:30｜昔日老百貨行</b>：斑駁外觀貼滿看板，屋頂已有磚瓦鬆落痕跡，守在東南街入口。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button data-ph="shot22" aria-label="放大照片：東南街十年都更圍籬與二層樓老街屋">
+          <img src="images/shot_22_29m30s.jpg" alt="東南街二層樓老街屋與綠色都更圍籬">
+        </button>
+        <figcaption><b>29:30｜圍籬十年的都更街廓</b>：老屋與綠色鐵皮並存，凝結了昔日夜市散場後的漫長等待。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button data-ph="shot24" aria-label="放大照片：東南街口與新建發旅社周邊">
+          <img src="images/shot_24_31m00s.jpg" alt="東南街口與南港新建發旅社周邊街景">
+        </button>
+        <figcaption><b>31:00｜新建發旅社與車站聚落</b>：小旅社、戲院、夜市，完整拼出早年火車站前工人與旅客的生活圖景。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <span class="fb-head">走讀補註與點評・二代車站位置與老街導覽提醒</span>
+      <ul>
+        <li><b>二代木造車站歷史補充</b>：日治時期因南港煤礦、磚窯與茶業運輸量大增，原簡易乘降場不敷使用，遂西移至東南街口附近改建為木造站房（二代站），並逐步擴充貨運股道與倉庫（包含戰後的省糧食局倉庫與石渣廠），奠定南港作為臺北東郊貨運樞紐的格局。</li>
+        <li><b>實地帶團提醒</b>：東南街老屋年久失修（老師現場即提醒抬頭注意剝落磚瓦）且巷道狹窄，實際帶團走訪時務必提醒團員靠內行走、勿久留於危樓簷下，並尊重尚有居民居住的隱私。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- STATION 06 -->
+  <section class="station" id="s6">
+    <div class="st-head">
+      <span class="st-num">06</span>
+      <span class="st-time">33:17–39:14 · 聯華實業／僑泰興麵粉廠穀物側線路段</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=pkQTd8fMrV8&t=1997s" target="_blank" rel="noopener">▶ 原片 33:17</a>
+      <span class="st-tag">全場高潮・1067mm 實體鐵軌</span>
+    </div>
+    <h3>美援小麥與女工推火車：舉起自拍棒，親眼見證南港最後的實體鐵軌</h3>
+    <div class="prose">
+      <p>離開東南街往西走，我們正式踏上「<b>穀物側線</b>」（又稱「<b>麵粉側線</b>」）。老師從一粒小麥講起大歷史：<b>美援時代</b>，美國小麥從<b>基隆港</b>直接下船就裝上穀物列車，第一站便轟隆隆運進當時還叫「<b>南港鎮</b>」的空地，交由「<b>聯華實業</b>」與「<b>僑泰興實業</b>」兩大麵粉廠研磨成粉。如今基隆港廢了臨港線又半地下化，老師直言簡直是「自廢武功」，害得現在的美國穀物得繞臺灣半圈去<b>台中港</b>下船。</p>
+      <p>經過<b>聯華實業側線</b>路段時，老師說了一段超有畫面感的勞動現場：以前單節空車只要還帶有滑動慣性、把軔機一放，一位女工靠著<b>槓桿原理</b>就能獨自推著火車車廂走！後期廠區則引進了調車用的「<b>小 DL 調車機車</b>」（想看實車或模型，老師推薦去查洪致文老師著作、國家鐵道博物館或高雄哈瑪星）。</p>
+      <p>來到 36:31，全片最精彩的實拍彩蛋登場！老師把相機架上自拍棒拉到最長、越過路旁高聳的圍籬往下俯拍——水泥地裡赫然嵌著兩道清晰的鋼軌！前段是聯華與僑泰興之間的緩衝分隔，往裡走，軌道優雅地岔了出去：昔日<b>僑泰興麵粉廠</b>這裡曾有一座大鐵門，穀物車廂竟能透過側線直接駛進廠房內部卸貨。老師語氣藏不住興奮地強調：「這就是<b>南港唯一還留有 1067mm 軌距實體鐵軌遺址</b>的地方！其他地方都只是意象，唯有這裡是真的跑過火車的鐵軌。」</p>
+    </div>
+    <figure class="fig pano-fig">
+      <button data-ph="shot27" aria-label="放大照片：臺北市南港區麵粉廠穀物側線位置空照圖與地形圖對照">
+        <img src="images/shot_27_35m30s.jpg" alt="臺北市南港區麵粉廠穀物側線位置歷史空照圖與地形圖，紅線標示聯華與僑泰興兩條側線">
+      </button>
+      <figcaption><b>35:30｜麵粉廠穀物側線位置對照圖</b>：紅線標出聯華實業與僑泰興實業兩條側線如何自縱貫線分岔，深入美援時代的麵粉加工聚落。</figcaption>
+    </figure>
+    <div class="diptych">
+      <figure class="fig">
+        <button data-ph="shot28" aria-label="放大照片：自拍棒越過圍籬俯拍僑泰興麵粉廠側線遺址">
+          <img src="images/shot_28_37m00s.jpg" alt="自拍棒越過圍籬實拍僑泰興麵粉廠側線遺址，水泥地面可見嵌入之鋼軌">
+        </button>
+        <figcaption><b>37:00｜自拍棒俯拍實景</b>：水泥地面中未拆除乾淨的鋼軌沿著牆邊延伸，雜草從軌縫間冒出。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button data-ph="shot29" aria-label="放大照片：1067mm 實體鐵軌分岔遺跡">
+          <img src="images/shot_29_38m00s.jpg" alt="僑泰興麵粉廠側線 1067mm 實體鐵軌分岔遺跡">
+        </button>
+        <figcaption><b>38:00｜南港最後的 1067mm 實軌</b>：昔日直通僑泰興鐵門進廠卸貨的實體軌道遺跡，是每次走讀必備自拍棒朝聖的隱藏亮點。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <span class="fb-head">走讀補註與點評・美援麵粉聚落與基隆港臨港線補充</span>
+      <ul>
+        <li><b>美援小麥與南港麵粉雙雄</b>：1950 年代美國依 480 公法（PL-480）援助臺灣大量小麥並推廣麵食，<b>僑泰興</b>（1953 年創立，「嘉禾牌」為鼎泰豐指定麵粉）與<b>聯華實業</b>（1955 年設廠，「水手牌／駱駝牌」麵粉）皆落腳緊鄰縱貫線的南港，使南港成為北臺灣麵粉產業心臟。</li>
+        <li><b>關於基隆港臨港線廢線的完整脈絡</b>：老師稱基隆港廢除臨港線為「自廢武功」雖生動有力，但導覽時可補充：基隆港腹地狹窄、貨櫃化轉型後公路卡車運輸彈性大增，加上臨港線穿越市區造成交通瓶頸，才陸續停用拆除；而台中港因擁有廣大新生地與深水散裝穀倉碼頭，遂自然承接全臺大宗穀物進口。</li>
+        <li><b>現場帶團小撇步</b>：這段圍籬緊鄰馬路，帶學員用自拍棒伸過圍籬拍照時，務必提醒注意背後車流與手機防滑，避免器材墜落圍籬內無法拾回！</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- STATION 07 -->
+  <section class="station" id="s7">
+    <div class="st-head">
+      <span class="st-num">07</span>
+      <span class="st-time">39:30–48:53 · 舊南港圖書館 ➔ 興中路 ➔ 三四代車站與貨車調度場 ➔ 彩蛋空地</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=pkQTd8fMrV8&t=2370s" target="_blank" rel="noopener">▶ 原片 39:30</a>
+      <span class="st-tag amb">壓軸與彩蛋</span>
+    </div>
+    <h3>三代站的地下道、剝落的調度場外牆，與 2000 年象神颱風的水淹軌道</h3>
+    <div class="prose">
+      <p>雨絲再次落下，鏡頭停在門牌 <b>387 號</b>階梯前——這裡是歷史最悠久的<b>舊南港圖書館</b>（新館後來改用南港高工空教室重建）。轉進<b>興中路</b>，老師說昔日這條馬路只有現在車道的一半寬，而我們腳下正是使用最久、也承載最多<b>南港高工</b>學生通勤青春的「<b>第三代南港火車站</b>」。因為緊鄰車站旁邊留設了穀物軌道，早年旅客一進站就得立刻走<b>地下道</b>才能鑽上雙月台。穿過斑馬線望向現今環球購物中心與高聳空橋，興中路正處於有史以來最長的一刻（北側增橋、南側加隧道）。</p>
+      <p>走過昔日雙月台區，老師語氣突然嚴肅地做了一次「名詞正名」：再往前這片龐大空間叫做「<b>貨車調車場</b>」、「<b>貨車基地</b>」或「<b>貨車調度場</b>」，<b>千萬別叫成「貨車站」</b>——貨車站是上下貨的地方，這裡則是調度編組貨車的大本營。緊接著，他在停車場旁指著一面奇特的水泥牆：一面牆竟藏著兩種身世——左半是首代改採跨站式天橋、終於能讓居民從南港路直通忠孝東路的<b>第四代車站</b>；右半寫著「<b>生命至上、安全第一</b>」的剝落牆面，則是貨車調度場的「尾巴」。因為未列古蹟或歷史建物，它正無聲地風化消逝。</p>
+    </div>
+    <div class="era-grid">
+      <div class="era-card">
+        <span>第一代 · 1899</span>
+        <h4>中南街簡易停靠</h4>
+        <p>設於中南老街聚落旁，可能連售票亭都沒有，僅供客車短暫停靠上下車。</p>
+      </div>
+      <div class="era-card">
+        <span>第二代 · 日治時期</span>
+        <h4>東南街木造站</h4>
+        <p>因應煤礦與產業「貨運需求」西移興建，周邊發展出旅社、戲院與夜市。</p>
+      </div>
+      <div class="era-card g">
+        <span>第三代 · 戰後最久</span>
+        <h4>興中路地下道站</h4>
+        <p>南港高工通勤生共同記憶；站旁留設穀物軌道，進站須立刻走地下道赴雙月台。</p>
+      </div>
+      <div class="era-card g">
+        <span>第四代 · 地下化前</span>
+        <h4>跨站式天橋車站</h4>
+        <p>最後一代地面站，首代讓行人可直接跨越鐵路、從南港路直通忠孝東路。</p>
+      </div>
+    </div>
+    <div class="quote-box">
+      「做走讀影片記錄，除了自己要非常熟悉當地，還要能講出相關前因後果，這也是為何這幾年很少人實際下來做走讀影片的主要原因，因為這需要大量、長久的紀錄；事實上地理系很適合類似的工作，只要這些工作都可以提供相關經費和設備，我的就是自己購買的…但影片結束了嗎？別急！還有彩蛋！」
+      <cite>—— 影片 45:35 王祖修老師過場心得字幕卡</cite>
+    </div>
+    <div class="prose">
+      <p>本以為走讀就此收尾，音樂一轉竟跳出「彩蛋」！老師帶我們繞到原鐵路東側、一片荒煙蔓草卻有挖土機施工積水的精華空地——傳說已由<b>潤泰</b>標走，但因為地底正下方有<b>捷運</b>經過，根本無法開挖地下停車場，只能朝平面化規劃。場內原本壯觀的調車股道已拆除殆盡，只在路旁殘留幾段以前鐵路邊常見的舊<b>鐵路柵欄</b>。老師沿著斜坡指向遙遠前方的中南街與斜對面的東南街做結：當年東側調度側線一路拉到<b>中南街尾</b>才折返，居民想去斜對面的東南街卻得繞道中南街走一大圈，這正是第三代車站東段長期開發困難的地理宿命。片尾穿插的一系列老照片中，最震撼的莫過於 <b>2000 年 11 月 1 日象神颱風</b>軌道淹成大河的畫面，為這場近五十分鐘的時光漫步留下最深沉的註腳。</p>
+    </div>
+    <div class="triptych">
+      <figure class="fig">
+        <button data-ph="shot31" aria-label="放大照片：南港火車站三代站官方版老照片">
+          <img src="images/shot_31_40m30s.jpg" alt="歷史老照片：南港火車站三代站（官方版）">
+        </button>
+        <figcaption><b>40:30｜南港火車站三代站</b>：承載無數南港高工學生通勤記憶的經典站體與股道老照片。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button data-ph="shot33" aria-label="放大照片：民國 80 年地形圖與航照圖對照">
+          <img src="images/shot_33_43m00s.jpg" alt="民國 80 年臺北市都市發展局地形圖與航照圖對照，呈現雙月台與貨車調度場">
+        </button>
+        <figcaption><b>43:00｜民國 80 年地形與航照對照</b>：清楚看見雙月台往東延伸出的龐大貨車調度場股道群。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button data-ph="shot34" aria-label="放大照片：貨車調度場尾端斑駁剝落外牆">
+          <img src="images/shot_34_45m00s.jpg" alt="原南港貨車調度場尾端斑駁剝落的水泥外牆特寫">
+        </button>
+        <figcaption><b>45:00｜無聲剝落的調度場外牆</b>：未列歷史建物的鐵道邊界遺構，見證臺灣鐵道文資保存的現實困境。</figcaption>
+      </figure>
+    </div>
+    <div class="diptych">
+      <figure class="fig">
+        <button data-ph="shot37" aria-label="放大照片：調度中的貨車老照片">
+          <img src="images/shot_37_47m00s.jpg" alt="歷史老照片：調度中的貨車與多條股道">
+        </button>
+        <figcaption><b>47:00｜調度中的貨車</b>：昔日承接華山貨場機能、北臺灣規模最龐大的貨車調度實景。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button data-ph="shot38" aria-label="放大照片：2000 年象神颱風時軌道紀錄">
+          <img src="images/shot_38_48m30s.jpg" alt="歷史老照片：象神颱風時軌道紀錄，右下角日期戳記 00 11 1">
+        </button>
+        <figcaption><b>48:30｜象神颱風時軌道紀錄（2000/11/01）</b>：基隆河溢堤淹沒整個南港車站股道與月台的驚人瞬間。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <span class="fb-head">走讀補註與點評・華山遷移、象神颱風與員山子分洪</span>
+      <ul>
+        <li><b>華山貨運站 → 南港貨車調車場 → 七堵調車場</b>：1986 年因臺北鐵路地下化，原華山貨運站裁撤，貨運與調車業務移轉至南港；2001 年後配合「南港專案」鐵路地下化，調車機能再東遷至<b>七堵調車場</b>，南港才從貨運大站轉型為今日三鐵共構的新東區門戶。</li>
+        <li><b>象神颱風（2000）與員山子分洪道</b>：片尾 48:30 的淹水照拍於 <b>2000 年 11 月 1 日象神颱風</b>（隔年 2001 年納莉颱風災情更甚，連臺北捷運與地下鐵道都淹沒）。這兩場大水直接催生了 2004 年起啟用的「<b>員山子分洪道</b>」，將基隆河上游洪水直接引入東海，才徹底終結南港與汐止長年水患——帶團講到這張照片時補上員山子分洪道，故事張力會瞬間拉滿！</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- REVIEW & SUPPLEMENT TABLE -->
+  <section class="review-sec" id="review" aria-label="走讀總評與文史補註對照表">
+    <div class="sec-head">
+      <h2>走讀總評與備課建議：這支影片有多適合當導覽參考？</h2>
+      <p>整體評價極高——充滿真實在地記憶與圖資實證，只需補強少許年份脈絡與現場安全規劃，即可轉化為一流走讀路線</p>
+    </div>
+    <div class="review-grid">
+      <article class="rev-card">
+        <h3>1. 難以取代的在地身體記憶</h3>
+        <p>不同於照本宣科的文史資料，王祖修老師把<b>戰後嬰兒潮上下午班</b>、<b>翻鐵路切直線逛東南街夜市</b>、<b>第一大戲院看《桃太郎》</b>、<b>老雜貨店買米</b>等生命經驗自然融入地景，讓冷硬的產業鐵道立刻有了溫度。</p>
+      </article>
+      <article class="rev-card">
+        <h3>2. 圖資考證與實景結合紮實</h3>
+        <p>善用 <b>1953／1970 航測圖</b>、<b>民國 80 年地形航照對照</b>、<b>都發局建照套繪圖</b>，更精準辨析「貨車調度場 ≠ 貨車站」，並以自拍棒拍下南港最後的 <b>1067mm 實體鐵軌</b>，考據嚴謹且具說服力。</p>
+      </article>
+      <article class="rev-card">
+        <h3>3. 轉化為實體帶團的優化建議</h3>
+        <p>原片因單人行進節奏快、路線長達數公里，若實際帶團建議拆為「<b>中南老街＋啟業化工側線</b>」與「<b>東南街＋穀物側線＋四代車站</b>」兩條 2 小時路線，並備妥<b>導覽耳機</b>（抗飛機與車流噪音）與<b>自拍棒</b>。</p>
+      </article>
+    </div>
+
+    <div class="errata-wrap">
+      <table class="errata-tbl">
+        <thead>
+          <tr>
+            <th>站點／主題</th>
+            <th>影片中老師口述或簡略帶過處</th>
+            <th>建議導覽補註與平衡觀點</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>01・鐵路立體化</td>
+            <td>旁白略提「鐵路立體化在日本事實上被稱為笑話，改天再討論」。</td>
+            <td>屬講者個人評論；日本東京（如澀谷、下北澤）亦推動連續立體交差。導覽可平衡切入：<b>平交道消除與都市縫合效益 vs. 高昂工程與維運成本</b>。</td>
+          </tr>
+          <tr>
+            <td>01・台肥六廠</td>
+            <td>指出展覽館二館前原為台肥六廠，未細談產品與遷廠年代。</td>
+            <td>主力生產<b>氰氮化鈣、尿素</b>等化學肥料，1990 年代末配合南港經貿園區開發遷廠，現址為展覽館與中信金融園區一帶。</td>
+          </tr>
+          <tr>
+            <td>02・第一代車站</td>
+            <td>指出中南街口為社大定義之第一代車站，僅簡易階梯上下車。</td>
+            <td>可補上確切年代：<b>1899 年（明治 32 年）7 月 20 日</b>設「南港乘降場」，因茶業與聚落興起設站。</td>
+          </tr>
+          <tr>
+            <td>03・南港國小遷校</td>
+            <td>詳述舊校地為三里中心、居民反對遷校與對比東新國小分區重建。</td>
+            <td>創校於 <b>1914 年</b>，配合展覽館二館與經貿園區計畫於 <b>2009 年</b>遷至惠民街現址（啟業化工側線末端）。</td>
+          </tr>
+          <tr>
+            <td>04・啟業化工</td>
+            <td>肯定其帶動輕工業，提及內湖煤炭纜車、兩座高塔與高氮廢土。</td>
+            <td>1960 年代起以煤乾餾製焦炭與煤氣，為南港「黑鄉」最具代表性污染源，<b>1987 年前後停工</b>，整治後轉型為南港軟體園區。</td>
+          </tr>
+          <tr>
+            <td>06・基隆港臨港線</td>
+            <td>直指基隆港廢臨港線與半地下化是「自廢武功」，迫使穀物改走台中港。</td>
+            <td>可補上港口轉型背景：基隆港腹地狹窄、貨櫃化與市區交通瓶頸促成廢線；<b>聯華（1955）與僑泰興（1953）</b>則是美援 PL-480 小麥政策下的經典聚落。</td>
+          </tr>
+          <tr>
+            <td>07・調度場與象神</td>
+            <td>精準正名「貨車調度場」，片尾穿插 2000/11/01 象神颱風淹水照。</td>
+            <td>1986 年承接華山貨場、2001 年後遷往七堵調車場；2000 象神與 2001 納莉大水促成 <b>2004 年員山子分洪道</b>啟用，終結南港鐵道淹水史。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span>根據王祖修老師《南港區縱貫鐵路東側遺址紀錄-走讀記錄》（2022/12/03）改寫之走讀筆記與文史點評</span>
+  <span><a href="../nangang-east-rail-archive/index.html">切換至：15 站完整逐字檢索版 →</a>　｜　<a href="#top">回到頁首 ↑</a></span>
+</footer>
+
+<div id="lb" role="dialog" aria-modal="true" aria-label="照片放大檢視">
+  <img id="lbi" alt="">
+  <div class="bar">
+    <button id="lbp" aria-label="上一張">‹</button>
+    <span id="lbc"></span>
+    <button id="lbn" aria-label="下一張">›</button>
+    <button id="lbx" aria-label="關閉">✕</button>
+  </div>
+</div>
+
+<script>
+{
+  // Theme toggle
+  const root = document.documentElement;
+  const themeBtn = document.getElementById('themeBtn');
+  themeBtn.addEventListener('click', () => {
+    const cur = root.getAttribute('data-theme');
+    const next = cur === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+  });
+
+  // Lightbox
+  const btns = [...document.querySelectorAll('main button[data-ph]')];
+  const items = btns.map((b, idx) => {
+    const img = b.querySelector('img');
+    const fig = b.closest('figure');
+    const cap = fig ? fig.querySelector('figcaption').textContent : img.alt;
+    b.dataset.idx = idx;
+    return { src: img.getAttribute('src'), alt: img.alt, cap };
+  });
+  const lb = document.getElementById('lb'), im = document.getElementById('lbi'), cp = document.getElementById('lbc');
+  let cur = 0;
+  const show = i => {
+    cur = (i + items.length) % items.length;
+    const x = items[cur];
+    im.src = x.src;
+    im.alt = x.alt;
+    cp.textContent = `${x.cap}　（${cur + 1}/${items.length}）`;
+  };
+  document.body.addEventListener('click', e => {
+    const b = e.target.closest('button[data-ph]');
+    if (b) { show(+b.dataset.idx); lb.classList.add('on'); document.getElementById('lbx').focus(); }
+  });
+  document.getElementById('lbp').onclick = () => show(cur - 1);
+  document.getElementById('lbn').onclick = () => show(cur + 1);
+  const close = () => lb.classList.remove('on');
+  document.getElementById('lbx').onclick = close;
+  lb.addEventListener('click', e => { if (e.target === lb) close(); });
+  document.addEventListener('keydown', e => {
+    if (!lb.classList.contains('on')) return;
+    if (e.key === 'Escape') close();
+    if (e.key === 'ArrowLeft') show(cur - 1);
+    if (e.key === 'ArrowRight') show(cur + 1);
+  });
+}
+</script>
+<script src="../../assets/site-data.js"></script>
+<script src="../../assets/site-nav.js"></script>
+</body>
+</html>
