@@ -1,129 +1,309 @@
-// 自動渲染全站共用側欄（桌機 yr-side）、手機下拉目錄（yr-top）與文末上下場導覽（yr-pn）
+// walk-study 專屬側欄索引與分頁導覽（獨立原創設計：藍圖檔案櫃風格）
 (function () {
   const cfg = window.SITE_CONFIG;
   const walks = window.SITE_WALKS || [];
   const currentKey = document.documentElement.dataset.walkKey || "";
   const rootPath = document.documentElement.dataset.rootPath || "../../";
 
-  const SE_NAME = ["春", "夏", "秋", "冬"];
-  function seasonKey(d) {
-    let y = +d.slice(0, 4), m = +d.slice(5, 7);
-    if (m <= 2) y--;
-    const i = m >= 3 && m <= 5 ? 0 : m >= 6 && m <= 8 ? 1 : m >= 9 && m <= 11 ? 2 : 3;
-    return `${y}${i}`;
-  }
-  function seasonLabel(sk) {
-    const y = +sk.slice(0, 4);
-    const i = +sk.slice(-1);
-    const name = SE_NAME[i];
-    return name === "冬" ? `${y}–${String(y + 1).slice(2)} 冬` : `${y} ${name}`;
-  }
-
-  // Group walks by season descending
-  const groups = {};
-  walks.forEach((w) => {
-    const sk = seasonKey(w.d);
-    (groups[sk] = groups[sk] || []).push(w);
-  });
-  const sortedKeys = Object.keys(groups).sort().reverse();
-
-  function buildListHtml() {
-    return sortedKeys.map((sk) => {
-      const header = `<li class="yr-se">${seasonLabel(sk)}</li>`;
-      const items = groups[sk].map((w) => {
-        const href = `${rootPath}walks/${w.k}/index.html`;
-        const cur = w.k === currentKey ? ' aria-current="page"' : "";
-        const dateStr = w.d.replace(/-/g, "/");
-        return `<li><a href="${href}"${cur}><small>${dateStr}</small>${w.short || w.t}</a></li>`;
-      }).join("");
-      return header + items;
-    }).join("");
-  }
-
-  // Inject CSS matching reference site (yr-side, yr-top, yr-pn)
   const style = document.createElement("style");
   style.textContent = `
-    .yr-top{display:flex;align-items:center;gap:10px;padding:8px max(4vw,14px);background:#17262a;color:#e9efec;font:500 14px/1.4 "Noto Sans TC",system-ui,sans-serif;position:relative;z-index:50}
-    .yr-top a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;gap:6px;min-height:36px}
-    .yr-top a:hover{text-decoration:underline}
-    .yr-top span.yr-dt{margin-left:auto;opacity:.7;white-space:nowrap}
-    .yr-side{display:none}
-    .yr-se{font:700 12.5px/1 "Noto Sans TC",sans-serif;color:#9fd8ca;padding:14px 12px 6px 18px;letter-spacing:.05em;position:sticky;top:var(--yr-hh,0px);z-index:2;background:#17262a;margin:0 -6px}
-    .yr-side,.yr-dd ul{font:14.5px/1.45 "Noto Sans TC",system-ui,sans-serif}
-    .yr-side ul,.yr-dd ul{list-style:none;margin:0;padding:0}
-    .yr-side li a,.yr-dd li a{display:block;padding:9px 12px;border-radius:8px;color:#dfe7e4;text-decoration:none}
-    .yr-side li a:hover,.yr-dd li a:hover{background:rgba(255,255,255,.08)}
-    .yr-side li a[aria-current],.yr-dd li a[aria-current]{background:#2c6e63;color:#fff}
-    .yr-side small,.yr-dd small{display:block;font-size:12.5px;opacity:.7}
-    .yr-head{position:sticky;top:0;z-index:3;background:#17262a;padding:18px 12px 8px;margin:0 -12px;border-bottom:1px solid rgba(255,255,255,.08)}
-    @media(min-width:1180px){
-      .yr-side{display:block;position:fixed;left:0;top:0;bottom:0;width:260px;z-index:50;overflow-y:auto;background:#17262a;color:#e9efec;padding:0 12px 30px}
-      .yr-side .yr-home{display:block;color:#fff;text-decoration:none;font:800 19px/1.3 "Noto Serif TC",serif;padding:4px 12px 2px}
-      .yr-side .yr-home:hover{text-decoration:underline}
-      .yr-side p{margin:4px 12px 8px;font-size:13px;opacity:.65}
-      body{margin-left:260px!important}
-      .yr-top{display:none!important}
+    :root {
+      --ws-blue: #1b365d;
+      --ws-blue-soft: #eaf0f8;
+      --ws-vermilion: #c84b31;
+      --ws-side-bg: #ffffff;
+      --ws-side-ink: #1e293b;
+      --ws-side-mute: #64748b;
+      --ws-side-border: #dce2ec;
     }
-    .yr-dd{position:static}
-    .yr-dd summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border:1px solid rgba(255,255,255,.3);border-radius:999px;white-space:nowrap}
-    .yr-dd summary::-webkit-details-marker{display:none}
-    .yr-dd ul{position:absolute;left:max(4vw,14px);top:calc(100% - 2px);z-index:60;width:min(320px,calc(100vw - 28px));max-height:70vh;overflow-y:auto;background:#17262a;border-radius:10px;padding:6px;box-shadow:0 12px 30px rgba(0,0,0,.35)}
-    .yr-dd .yr-se{top:-6px}
-    .yr-pn{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;max-width:1040px;margin:10px auto 40px;padding:0 max(4vw,14px);font:15px/1.5 "Noto Sans TC",system-ui,sans-serif}
-    .yr-pn a{display:block;padding:14px 16px;border:1px solid rgba(127,127,127,.35);border-radius:10px;color:inherit;text-decoration:none}
-    .yr-pn a:hover{border-color:#2c6e63}
-    .yr-pn small{display:block;opacity:.65;font-size:13px}
-    .yr-pn .nx{text-align:right}
-    .yr-pn .home{text-align:center;grid-column:1/-1}
-    @media(max-width:600px){.yr-pn{grid-template-columns:minmax(0,1fr)}.yr-pn .nx{text-align:left}}
-    @media print{.yr-side,.yr-top,.yr-pn{display:none!important}body{margin-left:0!important}}
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --ws-blue: #7aa7e0;
+        --ws-blue-soft: #1b2838;
+        --ws-side-bg: #131a22;
+        --ws-side-ink: #e2e8f0;
+        --ws-side-mute: #94a3b8;
+        --ws-side-border: #253040;
+      }
+    }
+    :root[data-theme="dark"] {
+      --ws-blue: #7aa7e0;
+      --ws-blue-soft: #1b2838;
+      --ws-side-bg: #131a22;
+      --ws-side-ink: #e2e8f0;
+      --ws-side-mute: #94a3b8;
+      --ws-side-border: #253040;
+    }
+
+    /* Mobile top bar */
+    .ws-mobile-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 16px;
+      background: #1b365d;
+      color: #fff;
+      font: 500 14px/1.4 "Noto Sans TC", system-ui, sans-serif;
+      position: sticky;
+      top: 0;
+      z-index: 60;
+    }
+    .ws-mobile-bar a { color: #fff; text-decoration: none; font-weight: 700; }
+    .ws-drawer-btn {
+      background: rgba(255,255,255,0.14);
+      color: #fff;
+      border: 1px solid rgba(255,255,255,0.28);
+      border-radius: 6px;
+      padding: 5px 12px;
+      font-size: 13px;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    /* Sidebar Drawer / Desktop Rail */
+    .ws-sidebar {
+      position: fixed;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 272px;
+      background: var(--ws-side-bg);
+      color: var(--ws-side-ink);
+      border-right: 1px solid var(--ws-side-border);
+      z-index: 70;
+      display: flex;
+      flex-direction: column;
+      transform: translateX(-100%);
+      transition: transform 0.22s ease;
+      font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
+    }
+    .ws-sidebar.open { transform: translateX(0); box-shadow: 8px 0 30px rgba(0,0,0,0.18); }
+    .ws-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.45);
+      z-index: 65;
+    }
+    .ws-backdrop.open { display: block; }
+
+    .ws-side-top {
+      padding: 18px 16px 14px;
+      border-top: 4px solid #1b365d;
+      border-bottom: 1px solid var(--ws-side-border);
+    }
+    .ws-side-brand {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .ws-side-brand a {
+      color: var(--ws-blue);
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 17px;
+      letter-spacing: 0.02em;
+    }
+    .ws-side-brand a:hover { text-decoration: underline; }
+    .ws-side-close {
+      background: none;
+      border: none;
+      color: var(--ws-side-mute);
+      font-size: 18px;
+      cursor: pointer;
+      padding: 2px 6px;
+    }
+    .ws-side-sub {
+      margin: 4px 0 10px;
+      font-size: 12.5px;
+      color: var(--ws-side-mute);
+    }
+    .ws-side-filter {
+      width: 100%;
+      padding: 7px 10px;
+      border: 1px solid var(--ws-side-border);
+      border-radius: 6px;
+      background: transparent;
+      color: var(--ws-side-ink);
+      font-size: 13px;
+      outline: none;
+    }
+    .ws-side-filter:focus { border-color: var(--ws-blue); }
+
+    .ws-side-list {
+      flex: 1;
+      overflow-y: auto;
+      padding: 10px 10px 24px;
+      list-style: none;
+      margin: 0;
+    }
+    .ws-year-group {
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: var(--ws-side-mute);
+      padding: 10px 8px 4px;
+      text-transform: uppercase;
+    }
+    .ws-side-item a {
+      display: block;
+      padding: 9px 10px 9px 12px;
+      margin-bottom: 4px;
+      border-radius: 7px;
+      border-left: 3px solid transparent;
+      color: var(--ws-side-ink);
+      text-decoration: none;
+      font-size: 13.8px;
+      line-height: 1.45;
+      transition: background 0.14s, border-color 0.14s;
+    }
+    .ws-side-item a:hover {
+      background: var(--ws-blue-soft);
+    }
+    .ws-side-item a[aria-current="page"] {
+      background: var(--ws-blue-soft);
+      border-left-color: var(--ws-vermilion);
+      font-weight: 700;
+      color: var(--ws-blue);
+    }
+    .ws-side-meta {
+      display: flex;
+      justify-content: space-between;
+      font-size: 11.5px;
+      color: var(--ws-side-mute);
+      margin-bottom: 2px;
+      font-family: ui-monospace, Consolas, monospace;
+    }
+
+    @media (min-width: 1180px) {
+      .ws-mobile-bar, .ws-side-close, .ws-backdrop { display: none !important; }
+      .ws-sidebar { transform: translateX(0); box-shadow: none; }
+      body { margin-left: 272px !important; }
+    }
+
+    /* Footer Pager */
+    .ws-pager {
+      max-width: 1080px;
+      margin: 12px auto 44px;
+      padding: 0 max(4vw, 18px);
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      font-family: "Noto Sans TC", system-ui, sans-serif;
+    }
+    .ws-pager a {
+      display: block;
+      padding: 14px 16px;
+      border: 1px solid var(--ws-side-border);
+      border-radius: 10px;
+      background: var(--ws-side-bg);
+      color: var(--ws-side-ink);
+      text-decoration: none;
+      font-size: 14.5px;
+      transition: border-color 0.15s, transform 0.15s;
+    }
+    .ws-pager a:hover { border-color: var(--ws-vermilion); transform: translateY(-1px); }
+    .ws-pager small { display: block; font-size: 12px; color: var(--ws-side-mute); margin-bottom: 3px; }
+    .ws-pager .ws-next { text-align: right; }
+    .ws-pager .ws-home-link { grid-column: 1 / -1; text-align: center; font-weight: 700; color: var(--ws-blue); }
+    @media (max-width: 640px) {
+      .ws-pager { grid-template-columns: 1fr; }
+      .ws-pager .ws-next { text-align: left; }
+    }
+    @media print {
+      .ws-sidebar, .ws-mobile-bar, .ws-backdrop, .ws-pager { display: none !important; }
+      body { margin-left: 0 !important; }
+    }
   `;
   document.head.appendChild(style);
 
-  const listHtml = buildListHtml();
   const homeUrl = `${rootPath}index.html`;
-  const curWalk = walks.find((w) => w.k === currentKey);
-  const curDate = curWalk ? curWalk.d.replace(/-/g, "/") : "";
 
-  // Desktop Sidebar
+  // Group by Year
+  const byYear = {};
+  walks.forEach((w) => {
+    const yr = w.d.slice(0, 4);
+    (byYear[yr] = byYear[yr] || []).push(w);
+  });
+  const years = Object.keys(byYear).sort().reverse();
+
+  function renderSideItems(filterText) {
+    const q = (filterText || "").trim().toLowerCase();
+    let html = "";
+    years.forEach((yr) => {
+      const matched = byYear[yr].filter((w) => !q || (w.t + w.o + w.d).toLowerCase().includes(q));
+      if (!matched.length) return;
+      html += `<li class="ws-year-group">${yr} 年紀錄（${matched.length}）</li>`;
+      matched.forEach((w) => {
+        const href = `${rootPath}walks/${w.k}/index.html`;
+        const cur = w.k === currentKey ? ' aria-current="page"' : "";
+        html += `<li class="ws-side-item"><a href="${href}"${cur}><span class="ws-side-meta"><span>${w.d}</span><span>${w.n}站</span></span>${w.short || w.t}</a></li>`;
+      });
+    });
+    return html || `<li style="padding:14px 10px;font-size:13px;color:var(--ws-side-mute);">查無符合篇目</li>`;
+  }
+
+  // Mobile bar
+  const mBar = document.createElement("div");
+  mBar.className = "ws-mobile-bar";
+  mBar.innerHTML = `<a href="${homeUrl}">← ${cfg.title}</a><button type="button" class="ws-drawer-btn" id="wsOpenDrawer">☰ 篇目索引 (${walks.length})</button>`;
+
+  // Backdrop
+  const backdrop = document.createElement("div");
+  backdrop.className = "ws-backdrop";
+
+  // Sidebar
   const aside = document.createElement("aside");
-  aside.className = "yr-side";
-  aside.setAttribute("aria-label", "全部走讀");
-  aside.innerHTML = `<div class="yr-head"><a class="yr-home" href="${homeUrl}">‹ ${cfg.title}</a><p>全部篇目・${walks.length} 篇</p></div><ul>${listHtml}</ul>`;
+  aside.className = "ws-sidebar";
+  aside.setAttribute("aria-label", "全站篇目索引");
+  aside.innerHTML = `
+    <div class="ws-side-top">
+      <div class="ws-side-brand">
+        <a href="${homeUrl}">← ${cfg.title}</a>
+        <button type="button" class="ws-side-close" id="wsCloseDrawer" aria-label="關閉索引">✕</button>
+      </div>
+      <div class="ws-side-sub">共收錄 ${walks.length} 篇導覽備課資料</div>
+      <input type="search" class="ws-side-filter" id="wsSideFilter" placeholder="快速篩選側欄篇目..." aria-label="篩選側欄篇目">
+    </div>
+    <ul class="ws-side-list" id="wsSideList">${renderSideItems("")}</ul>
+  `;
 
-  // Mobile Top Bar
-  const top = document.createElement("div");
-  top.className = "yr-top";
-  top.innerHTML = `<a href="${homeUrl}">‹ ${cfg.title}</a><details class="yr-dd"><summary>全部篇目 ▾</summary><ul>${listHtml}</ul></details><span class="yr-dt">${curDate}</span>`;
-
-  document.body.insertBefore(top, document.body.firstChild);
+  document.body.insertBefore(mBar, document.body.firstChild);
+  document.body.insertBefore(backdrop, document.body.firstChild);
   document.body.insertBefore(aside, document.body.firstChild);
 
-  const h = aside.querySelector(".yr-head");
-  const syncHead = () => { if (h) aside.style.setProperty("--yr-hh", h.offsetHeight + "px"); };
-  syncHead();
-  window.addEventListener("resize", syncHead);
-  try { aside.querySelector("[aria-current]").scrollIntoView({ block: "center" }); } catch (e) {}
+  const toggleDrawer = (open) => {
+    aside.classList.toggle("open", open);
+    backdrop.classList.toggle("open", open);
+  };
+  document.getElementById("wsOpenDrawer").addEventListener("click", () => toggleDrawer(true));
+  document.getElementById("wsCloseDrawer").addEventListener("click", () => toggleDrawer(false));
+  backdrop.addEventListener("click", () => toggleDrawer(false));
 
-  // Prev / Next footer navigation
+  const filterInput = document.getElementById("wsSideFilter");
+  const sideList = document.getElementById("wsSideList");
+  filterInput.addEventListener("input", () => {
+    sideList.innerHTML = renderSideItems(filterInput.value);
+  });
+
+  // Footer Pager
   const idx = walks.findIndex((w) => w.k === currentKey);
   if (idx !== -1) {
     const prev = idx > 0 ? walks[idx - 1] : null;
     const next = idx < walks.length - 1 ? walks[idx + 1] : null;
     const nav = document.createElement("nav");
-    nav.className = "yr-pn";
-    nav.setAttribute("aria-label", "其他走讀");
-    let pnHtml = "";
-    if (prev) {
-      pnHtml += `<a href="${rootPath}walks/${prev.k}/index.html"><small>‹ 上一篇・${prev.d.replace(/-/g, "/")}</small>${prev.short || prev.t}</a>`;
-    } else {
-      pnHtml += `<span></span>`;
-    }
+    nav.className = "ws-pager";
+    nav.setAttribute("aria-label", "篇目切換");
+    let html = prev
+      ? `<a href="${rootPath}walks/${prev.k}/index.html"><small>← 上一篇・${prev.d}</small>${prev.short || prev.t}</a>`
+      : `<span></span>`;
     if (next) {
-      pnHtml += `<a class="nx" href="${rootPath}walks/${next.k}/index.html"><small>下一篇・${next.d.replace(/-/g, "/")} ›</small>${next.short || next.t}</a>`;
+      html += `<a class="ws-next" href="${rootPath}walks/${next.k}/index.html"><small>下一篇・${next.d} →</small>${next.short || next.t}</a>`;
     }
-    pnHtml += `<a class="home" href="${homeUrl}">回到首頁・全部走讀筆記</a>`;
-    nav.innerHTML = pnHtml;
+    html += `<a class="ws-home-link" href="${homeUrl}">返回「${cfg.title}」首頁目錄</a>`;
+    nav.innerHTML = html;
     const footer = document.querySelector("footer");
     if (footer && footer.parentNode) {
       footer.parentNode.insertBefore(nav, footer.nextSibling);

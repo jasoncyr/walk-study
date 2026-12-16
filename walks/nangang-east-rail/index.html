@@ -7,54 +7,53 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;800&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-/* VOICE: 循著王祖修老師 48 分 53 秒的實地鏡頭，從捷運南港展覽館站 5、6 號出口出發，穿過中南老街、三重綠地、南軟園區街與東南街，舉起自拍棒探看圍籬內碩果僅存的 1067mm 實體鐵軌，最後收在第四代車站與潤泰調度場空地；彷彿親身走讀一般，一邊記錄老師的在地記憶與觀察，一邊逐站補充南港產業史、鐵道演變與導覽實務點評。
-   IDEA: 鐵道紅磚 × 黑鄉地景手冊（Rail Brick & Black-Town Field Ledger）——以宣紙暖白為底、鐵鏽磚紅為主色、縱貫線深青為輔色、煤灰琥珀金標記文史補註與點評，搭配全幅首圖、三聯現場剪報、昔日側線 vs 今日街景對照、黏貼式鐵道站點導覽列、多變奏版型站點模組、以及文終導覽總評與文史補充速查表。 */
+/* walk-study 原創走讀筆記版型：普魯士藍圖 × 訊號磚紅 */
 :root{
   color-scheme:light dark;
-  --bg:light-dark(#f6f2e9,#141210);
-  --paper:light-dark(#fcfaf4,#1d1a16);
-  --panel:light-dark(#ece5d5,#26221c);
-  --ink:light-dark(#1e1b18,#ede8df);
-  --mute:light-dark(#5f5850,#a8a095);
-  --accent:light-dark(#9b3622,#e6846a);
-  --rail:light-dark(#24544e,#7fc0b5);
-  --amber:light-dark(#96661a,#e2b45d);
-  --tint-rail:light-dark(#e5efed,#172724);
-  --tint-amber:light-dark(#f7efe0,#282115);
-  --tint-red:light-dark(#f8eae6,#2b1b17);
-  --line:light-dark(#d8cfbe,#342e26);
+  --bg:light-dark(#f4f6f9,#0f151d);
+  --paper:light-dark(#ffffff,#17202b);
+  --panel:light-dark(#e9eef5,#202c3b);
+  --ink:light-dark(#1a2433,#e5ecf4);
+  --mute:light-dark(#58667a,#94a3b8);
+  --accent:light-dark(#c84b31,#e87a61);
+  --rail:light-dark(#1b365d,#7aa7e0);
+  --amber:light-dark(#1b365d,#7aa7e0);
+  --tint-rail:light-dark(#e8eef6,#1b2a3d);
+  --tint-amber:light-dark(#eef3fa,#182436);
+  --tint-red:light-dark(#faeae6,#2d1d19);
+  --line:light-dark(#dce2ec,#263344);
 }
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.85 "Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3,h4{font-family:"Noto Serif TC","PMingLiU",serif;text-wrap:balance;margin:0}
-a{color:var(--accent)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.85 "Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:"Noto Sans TC",sans-serif;font-weight:900;text-wrap:balance;margin:0}
+a{color:var(--rail)}
 a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
-p b,p strong,li b,li strong,.prose b,.prose strong,.clip b,.compare-col b,.fact-box b,.note-card b{color:var(--accent);font-weight:700}
+p b,p strong,li b,li strong,.prose b,.prose strong,.clip b,.compare-col b,.fact-box b,.note-card b{color:var(--rail);font-weight:700}
 
 /* Top Switcher Bar */
-.top-bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:9px max(5vw,16px);background:#172327;color:#e9efec;font-size:14px;border-bottom:1px solid rgba(255,255,255,.1)}
-.top-bar .brand{font-family:"Noto Serif TC",serif;font-weight:800;letter-spacing:.03em;color:#fff;text-decoration:none}
+.top-bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:10px max(4vw,18px);background:var(--paper);color:var(--ink);font-size:13.5px;border-bottom:1px solid var(--line)}
+.top-bar .brand{font-weight:800;letter-spacing:.02em;color:var(--rail);text-decoration:none}
 .top-bar .nav-pills{margin-left:auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.top-bar .pill{display:inline-flex;align-items:center;gap:5px;padding:4px 12px;border-radius:999px;font-size:13px;text-decoration:none;color:#dfe7e4;border:1px solid rgba(255,255,255,.24);transition:all .15s;background:transparent;cursor:pointer;font-family:inherit}
-.top-bar .pill:hover{background:rgba(255,255,255,.12);color:#fff}
-.top-bar .pill.active{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:700}
+.top-bar .pill{display:inline-flex;align-items:center;gap:5px;padding:4px 12px;border-radius:6px;font-size:13px;text-decoration:none;color:var(--mute);border:1px solid var(--line);transition:all .15s;background:var(--bg);cursor:pointer;font-family:inherit}
+.top-bar .pill:hover{border-color:var(--rail);color:var(--rail)}
+.top-bar .pill.active{background:var(--rail);border-color:var(--rail);color:#fff;font-weight:700}
 
 /* Hero */
-.hero{background:#1b1613;color:#f6f2e9}
-.hero .ph{position:relative;height:clamp(300px,52vh,520px);overflow:hidden}
+.hero{background:#12233b;color:#f4f7fb}
+.hero .ph{position:relative;height:clamp(280px,46vh,460px);overflow:hidden}
 .hero .ph img{width:100%;height:100%;object-fit:cover;object-position:center 45%;display:block}
-.hero .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,14,12,.15) 15%,rgba(18,14,12,.92) 95%)}
-.hero .tx{position:absolute;left:max(5vw,16px);right:max(5vw,16px);bottom:28px;z-index:1;max-width:1120px;margin:0 auto}
-.hero .kick{font-size:14px;letter-spacing:.08em;color:#f3d2bc;margin:0 0 8px;font-weight:700}
-.hero h1{font-size:clamp(28px,5vw,48px);line-height:1.15;font-weight:800}
-.hero p{margin:.55em 0 0;font-size:16.5px;max-width:68ch;opacity:.94}
-.meta{display:flex;flex-wrap:wrap;gap:8px 22px;padding:15px max(5vw,16px);font-size:14px;background:#2c241f;color:#ebe5db;border-bottom:3px solid var(--accent)}
+.hero .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,35,59,.25) 10%,rgba(18,35,59,.92) 95%)}
+.hero .tx{position:absolute;left:max(4vw,18px);right:max(4vw,18px);bottom:28px;z-index:1;max-width:1080px;margin:0 auto}
+.hero .kick{font-size:13px;letter-spacing:.08em;color:#f5b7a8;margin:0 0 8px;font-weight:700}
+.hero h1{font-size:clamp(26px,4.5vw,44px);line-height:1.18;font-weight:900}
+.hero p{margin:.55em 0 0;font-size:16px;max-width:68ch;opacity:.92}
+.meta{display:flex;flex-wrap:wrap;gap:8px 22px;padding:14px max(4vw,18px);font-size:13.5px;background:#1b365d;color:#e5eef9;border-bottom:3px solid var(--accent)}
 .meta span{display:inline-flex;flex-wrap:wrap;gap:5px}
 .meta b{color:#fff;font-weight:700}
-.meta a{color:#f7d4bc;text-decoration:underline;text-underline-offset:3px}
+.meta a{color:#ffd0c2;text-decoration:underline;text-underline-offset:3px}
 
 /* Wrap */
 .wrap{max-width:1120px;margin:0 auto;padding:0 max(4vw,18px)}
