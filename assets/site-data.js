@@ -21,6 +21,38 @@ window.SITE_CONFIG = {
 
 window.SITE_SERIES = [
   {
+    id: "dadaocheng-yeh-lunhui",
+    d: "2023-05-12",
+    wd: "五",
+    title: "大稻埕逍遙遊：跟著葉倫會教授，從慈聖宮走到霞海城隍廟",
+    short: "葉倫會教授大稻埕逍遙遊",
+    org: "散步走街路【懷舊時光旅行】・葉倫會教授",
+    meta: "上下兩集・共 1:51:51",
+    thumb: "thumbs/dadaocheng-yeh-lunhui.jpg",
+    summary: "從慈聖宮的三大優勢講起，走過保安街老屋與第一唱片行、有記名茶焙籠間、天馬茶行二二八引爆地、法主公廟與黑美人，再沿西寧北路地下的河走進貴德街洋樓，最後停在霞海城隍廟。",
+    c: ["street", "heri", "craft", "water", "rel", "rights"],
+    versions: [
+      {
+        k: "dadaocheng-yeh-lunhui",
+        type: "narrative",
+        badge: "敘事筆記版",
+        title: "13 站敘事筆記與文史點評",
+        desc: "逐站附走讀補註、口誤更正與帶團建議，文末有口述與史實對照表，適合行前通讀。",
+        n: 13,
+        p: 84
+      },
+      {
+        k: "dadaocheng-yeh-lunhui-archive",
+        type: "archive",
+        badge: "逐字資料庫",
+        title: "32 站完整逐字檢索資料庫",
+        desc: "上集 U01–U15、下集 L01–L17，依片中字幕整理全文，支援關鍵字檢索與 YouTube 秒數直連。",
+        n: 32,
+        p: 118
+      }
+    ]
+  },
+  {
     id: "nangang-sanchongpu-pond",
     d: "2026-10-24",
     wd: "六",

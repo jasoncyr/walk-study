@@ -15,4 +15,4 @@
 ## 如何新增下一篇走讀筆記
 1. 在 `walks/<新代號>/` 建立 `index.html`（於 `<html>` 加上 `data-walk-key="<新代號>" data-root-path="../../"`，並在 `</body>` 前引入 `../../assets/site-data.js` 與 `../../assets/site-nav.js`）。
 2. 放一張封面圖至 `thumbs/<新代號>.jpg`。
-3. 在 `assets/site-data.js` 的 `SITE_WALKS` 陣列最上方新增一筆資料，推送至 `main` 分支即可自動更新首頁與所有分頁側欄。
+3. 在 `assets/site-data.js` 的 `SITE_SERIES` 陣列最上方新增一筆系列資料，並在 `versions` 列出敘事版與檢索版，推送至 `main` 分支即可自動更新首頁與所有分頁側欄（`SITE_WALKS` 由 `SITE_SERIES` 自動產生，不需手動編輯）。
