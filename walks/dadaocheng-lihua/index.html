@@ -1,0 +1,828 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-walk-key="dadaocheng-lihua" data-root-path="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大稻埕百年街屋與民主記憶：李麗華老師古蹟走讀筆記與文史點評</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;800&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* walk-study 原創走讀筆記版型：普魯士藍圖 × 訊號磚紅 */
+:root{
+  color-scheme:light dark;
+  --bg:light-dark(#f4f6f9,#0f151d);
+  --paper:light-dark(#ffffff,#17202b);
+  --panel:light-dark(#e9eef5,#202c3b);
+  --ink:light-dark(#1a2433,#e5ecf4);
+  --mute:light-dark(#58667a,#94a3b8);
+  --accent:light-dark(#c84b31,#e87a61);
+  --rail:light-dark(#1b365d,#7aa7e0);
+  --amber:light-dark(#1b365d,#7aa7e0);
+  --tint-rail:light-dark(#e8eef6,#1b2a3d);
+  --tint-amber:light-dark(#eef3fa,#182436);
+  --tint-red:light-dark(#faeae6,#2d1d19);
+  --line:light-dark(#dce2ec,#263344);
+}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.85 "Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:"Noto Sans TC",sans-serif;font-weight:900;text-wrap:balance;margin:0}
+a{color:var(--rail)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+p b,p strong,li b,li strong,.prose b,.prose strong,.clip b,.compare-col b,.fact-box b,.note-card b{color:var(--rail);font-weight:700}
+
+/* Top Switcher Bar */
+.top-bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:10px max(4vw,18px);background:var(--paper);color:var(--ink);font-size:13.5px;border-bottom:1px solid var(--line)}
+.top-bar .brand{font-weight:800;letter-spacing:.02em;color:var(--rail);text-decoration:none}
+.top-bar .nav-pills{margin-left:auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.top-bar .pill{display:inline-flex;align-items:center;gap:5px;padding:4px 12px;border-radius:6px;font-size:13px;text-decoration:none;color:var(--mute);border:1px solid var(--line);transition:all .15s;background:var(--bg);cursor:pointer;font-family:inherit}
+.top-bar .pill:hover{border-color:var(--rail);color:var(--rail)}
+.top-bar .pill.active{background:var(--rail);border-color:var(--rail);color:#fff;font-weight:700}
+
+/* Hero */
+.hero{background:#12233b;color:#f4f7fb}
+.hero .ph{position:relative;height:clamp(280px,46vh,460px);overflow:hidden}
+.hero .ph img{width:100%;height:100%;object-fit:cover;object-position:center 40%;display:block}
+.hero .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,35,59,.22) 10%,rgba(18,35,59,.92) 95%)}
+.hero .tx{position:absolute;left:max(4vw,18px);right:max(4vw,18px);bottom:28px;z-index:1;max-width:1080px;margin:0 auto}
+.hero .kick{font-size:13px;letter-spacing:.08em;color:#f5b7a8;margin:0 0 8px;font-weight:700}
+.hero h1{font-size:clamp(26px,4.4vw,44px);line-height:1.18;font-weight:900}
+.hero p{margin:.55em 0 0;font-size:16px;max-width:70ch;opacity:.93}
+.meta{display:flex;flex-wrap:wrap;gap:8px 22px;padding:14px max(4vw,18px);font-size:13.5px;background:#1b365d;color:#e5eef9;border-bottom:3px solid var(--accent)}
+.meta span{display:inline-flex;flex-wrap:wrap;gap:5px}
+.meta b{color:#fff;font-weight:700}
+.meta a{color:#ffd0c2;text-decoration:underline;text-underline-offset:3px}
+
+/* Wrap */
+.wrap{max-width:1120px;margin:0 auto;padding:0 max(4vw,18px)}
+
+/* Opening Intro */
+.intro-band{padding:30px 0 24px;border-bottom:1px solid var(--line)}
+.intro-band p{margin:0 0 1em;font-size:16.5px;line-height:1.86;max-width:76ch}
+.intro-band p:last-child{margin-bottom:0}
+
+/* Section Headings */
+.sec-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 20px;margin-bottom:18px}
+.sec-head h2{font-size:clamp(22px,3vw,29px)}
+.sec-head p{margin:0;color:var(--mute);font-size:15px}
+
+/* Fleeting Clippings */
+.fleeting{padding:34px 0 26px;border-bottom:1px solid var(--line)}
+.clip-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.clip{background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--amber);border-radius:10px;padding:18px 18px 16px}
+.clip.r{border-top-color:var(--accent)}
+.clip.g{border-top-color:var(--rail)}
+.clip-tag{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.08em;padding:2px 8px;border-radius:4px;background:var(--tint-amber);color:var(--amber);margin-bottom:8px}
+.clip.r .clip-tag{background:var(--tint-red);color:var(--accent)}
+.clip.g .clip-tag{background:var(--tint-rail);color:var(--rail)}
+.clip h3{font-size:18px;line-height:1.38;margin-bottom:8px}
+.clip p{margin:0;font-size:14.5px;line-height:1.74;color:var(--mute)}
+
+/* Route Comparison */
+.route-cmp{padding:32px 0 22px}
+.cmp-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.compare-col{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 22px}
+.compare-col.actual{border-left:5px solid var(--accent)}
+.compare-col.planned{border-left:5px solid var(--rail)}
+.compare-col h3{font-size:18px;margin-bottom:10px;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.compare-col h3 small{font:700 12px "Noto Sans TC",sans-serif;color:var(--mute)}
+.route-flow{display:flex;flex-wrap:wrap;gap:6px 8px;margin-top:8px}
+.rf-node{font-size:13.5px;padding:4px 10px;border-radius:6px;background:var(--bg);border:1px solid var(--line)}
+.rf-node.hit{border-color:var(--accent);font-weight:500}
+.rf-node.rail{border-color:var(--rail);font-weight:500}
+.cmp-note{margin:12px 0 0;font-size:14px;color:var(--mute);line-height:1.68}
+
+/* Sticky Rail Nav */
+.rail-nav{position:sticky;top:8px;z-index:10;margin:14px 0 28px;padding:10px 14px;background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(8px);border:1px solid var(--line);border-left:4px solid var(--rail);border-radius:10px;box-shadow:0 8px 20px rgba(0,0,0,.06);display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.rn-lbl{font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--rail);margin-right:4px}
+.rail-nav a{display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);text-decoration:none;font-size:13px;transition:border-color .15s}
+.rail-nav a:hover{border-color:var(--accent)}
+.rail-nav a span{color:var(--accent);font-weight:700;font-size:12px}
+
+/* Figures */
+.fig{margin:0}
+.fig button{all:unset;cursor:pointer;display:block;width:100%;border-radius:8px;overflow:hidden;background:var(--panel);box-shadow:0 6px 20px rgba(0,0,0,.07)}
+.fig img{width:100%;display:block;object-fit:cover;transition:transform .35s ease}
+.fig button:hover img{transform:scale(1.02)}
+.fig figcaption{margin-top:8px;font-size:13.8px;line-height:1.62;color:var(--mute)}
+.fig figcaption b{color:var(--ink);font-weight:700}
+
+/* Station Modules */
+.station{padding:38px 0;border-bottom:1px solid var(--line)}
+.st-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-bottom:14px}
+.st-num{font-family:"Noto Serif TC",serif;font-weight:800;font-size:14px;padding:2px 10px;border-radius:4px;background:var(--ink);color:var(--bg)}
+.st-time{font-size:13.5px;font-weight:700;color:var(--rail)}
+.st-yt{font-size:12px;font-weight:700;padding:2px 9px;border-radius:999px;background:var(--tint-red);color:var(--accent);text-decoration:none;border:1px solid rgba(155,54,34,.22)}
+.st-yt:hover{background:var(--accent);color:#fff}
+.st-tag{font-size:12px;font-weight:700;padding:2px 8px;border-radius:4px;background:var(--tint-red);color:var(--accent)}
+.st-tag.riv{background:var(--tint-rail);color:var(--rail)}
+.st-tag.amb{background:var(--tint-amber);color:var(--amber)}
+.station h3{font-size:clamp(22px,2.9vw,29px);line-height:1.3;margin-bottom:14px}
+.prose p{margin:.78em 0}
+
+/* Layout Variants */
+.split-lr{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:start}
+.split-rl{display:grid;grid-template-columns:.95fr 1.05fr;gap:30px;align-items:start}
+.split-lr .fig img,.split-rl .fig img{aspect-ratio:16/10}
+
+.pano-fig{margin:18px 0 20px}
+.pano-fig img{aspect-ratio:16/9;max-height:560px;object-fit:cover}
+
+.tri-notes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:16px}
+.note-card{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:15px 16px}
+.note-card h4{font-size:16.5px;color:var(--rail);margin-bottom:6px}
+.note-card p{margin:0;font-size:14.5px;line-height:1.72}
+
+.faction-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0}
+.faction{background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:8px;padding:14px 16px}
+.faction.b{border-top-color:var(--rail)}
+.faction.g{border-top-color:var(--amber)}
+.faction h4{font-size:16px;margin-bottom:5px}
+.faction p{margin:0;font-size:14px;line-height:1.68;color:var(--mute)}
+
+.diptych{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px}
+.diptych .fig img{aspect-ratio:16/9}
+.triptych{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:20px}
+.triptych .fig img{aspect-ratio:16/9}
+
+.era-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:18px 0}
+.era-card{background:var(--paper);border:1px solid var(--line);border-bottom:4px solid var(--accent);border-radius:8px;padding:14px 15px}
+.era-card.g{border-bottom-color:var(--rail)}
+.era-card span{font-size:11.5px;font-weight:700;letter-spacing:.08em;color:var(--accent)}
+.era-card.g span{color:var(--rail)}
+.era-card h4{font-size:16.5px;margin:3px 0 6px}
+.era-card p{margin:0;font-size:13.8px;line-height:1.66;color:var(--mute)}
+
+/* Quote Ribbon */
+.quote-box{margin:18px 0;padding:15px 20px;background:var(--paper);border-left:4px solid var(--rail);border-radius:0 10px 10px 0;font-size:15.2px;color:var(--ink);font-style:normal}
+.quote-box cite{display:block;margin-top:6px;font-style:normal;font-size:13px;color:var(--mute)}
+
+/* Fact Check / Supplement & Commentary Callout */
+.fact-box{margin-top:20px;padding:16px 20px;background:var(--tint-amber);border-left:4px solid var(--amber);border-radius:0 10px 10px 0;font-size:14.8px;line-height:1.76}
+.fact-box .fb-head{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;letter-spacing:.08em;color:var(--amber);margin-bottom:6px}
+.fact-box p{margin:4px 0}
+.fact-box ul{margin:6px 0 0;padding-left:1.25em}
+.fact-box li{margin:5px 0}
+
+/* Final Assessment & Supplement Table */
+.review-sec{margin:40px 0 24px;padding:28px;background:var(--paper);border:1px solid var(--line);border-top:5px solid var(--accent);border-radius:12px}
+.review-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:18px 0 24px}
+.rev-card{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:16px}
+.rev-card h3{font-size:17px;color:var(--accent);margin-bottom:7px}
+.rev-card p{margin:0;font-size:14.5px;line-height:1.72}
+
+.errata-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--bg)}
+.errata-tbl{width:100%;border-collapse:collapse;font-size:14px;line-height:1.68;min-width:680px}
+.errata-tbl th{background:var(--panel);text-align:left;padding:10px 14px;font-family:"Noto Serif TC",serif;font-size:14.5px;border-bottom:2px solid var(--line)}
+.errata-tbl td{padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+.errata-tbl tr:last-child td{border-bottom:none}
+.errata-tbl td:first-child{font-weight:700;color:var(--rail);white-space:nowrap}
+.errata-tbl td:nth-child(2){color:var(--mute)}
+.errata-tbl td:nth-child(3) b{color:var(--accent)}
+
+footer{max-width:1120px;margin:20px auto 36px;padding:18px max(4vw,18px) 10px;border-top:1px solid var(--line);color:var(--mute);font-size:14px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 18px}
+
+/* Lightbox */
+#lb{position:fixed;inset:0;z-index:40;background:rgba(12,10,8,.94);display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px}
+#lb.on{display:flex}
+#lb img{max-width:100%;max-height:calc(100vh - 110px);object-fit:contain;border-radius:6px}
+#lb .bar{display:flex;gap:12px;align-items:center;color:#eee;margin-top:12px;font-size:15px;max-width:920px;text-align:center}
+#lb button{min-width:44px;min-height:44px;border-radius:22px;border:1px solid #555;background:#222;color:#fff;font-size:18px;cursor:pointer;flex:none}
+#lb button:hover{background:#333}
+
+@media(max-width:880px){
+  .clip-grid,.cmp-grid,.split-lr,.split-rl,.tri-notes,.faction-grid,.diptych,.triptych,.era-grid,.review-grid{grid-template-columns:1fr;gap:18px}
+}
+@media print{
+  .top-bar,.rail-nav,#lb,.st-yt{display:none!important}
+  body{background:#fff;color:#111}
+  .station{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<nav class="top-bar" aria-label="頁面切換">
+  <a class="brand" href="index.html">李麗華老師大稻埕古蹟導覽・走讀資料庫</a>
+  <div class="nav-pills">
+    <a class="pill" href="../dadaocheng-lihua-archive/index.html">檢索版・22 站完整逐字資料庫</a>
+    <a class="pill active" href="index.html" aria-current="page">敘事版・走讀筆記與文史點評</a>
+    <button class="pill" id="themeBtn" type="button" title="切換淺色／深色閱讀模式">☀／☾ 主題</button>
+    <button class="pill" type="button" onclick="window.print()">列印筆記</button>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="ph">
+    <img src="images/shot_21_v4_01m45s.jpg" alt="大稻埕保安街泰芳商會（鳳梨大王葉金塗古宅）紅磚巴洛克立面與鳳梨泥塑特寫">
+    <div class="tx">
+      <p class="kick">大稻埕古蹟影像走讀筆記｜全 7 支影片 02:06:19・李麗華老師領路</p>
+      <h1>大稻埕百年街屋與民主記憶：從昭和教堂走到千秋街洋樓</h1>
+      <p>跟著李麗華老師的腳步，推開延平教會厚重的清水紅磚門，穿梭假日摩肩接踵的迪化街蛋黃區、仰望泰芳商會鳳梨泥塑與波麗路老霓虹，再拐進貴德街河岸洋樓與德利泰中藥鋪——串起一座島嶼最摩登的百年商港記憶。</p>
+    </div>
+  </div>
+</header>
+
+<div class="meta">
+  <span><b>影像來源</b> <a href="https://youtube.com/playlist?list=PLh1khce8D0xbcIKnIbZUhuiflkBnOD3w6" target="_blank" rel="noopener">Taiwan 趴趴 Go《李麗華老師 大稻埕古蹟導覽》全系列 7 支影片</a>（2021/04 上傳・合計 02:06:19）</span>
+  <span><b>主講</b> 李麗華老師（含延平教會謝牧師專講、德利泰導覽人員與學員現場互動）</span>
+  <span><b>動線</b> <a href="https://www.google.com/maps/search/%E5%BB%B6%E5%B9%B3%E6%95%99%E6%9C%83" target="_blank" rel="noopener">延平教會</a> → 永樂市場／小藝埕 → 霞海城隍廟／林五湖 → 大稻埕禮拜堂 → 泰芳商會／北警署／波麗路 → <a href="https://www.google.com/maps/search/%E8%B2%B4%E5%BE%B7%E8%A1%97%E9%99%B3%E5%A4%A9%E4%BE%86%E6%95%85%E5%B1%85" target="_blank" rel="noopener">貴德街洋樓</a> → 德利泰中藥鋪</span>
+</div>
+
+<main class="wrap">
+  <section class="intro-band">
+    <p>走進<b>大稻埕</b>，就像翻開一本還沒印完的百年立體書：清咸豐年間頂下郊拚後遷徙而來的同安人，在淡水河畔種下第一間街屋「<b>林五湖</b>」；十九世紀末茶葉與洋行讓這裡「<b>台灣錢淹腳目</b>」；到了 1920 年代，這裡更是新文化運動、咖啡喫茶店、台語流行歌謠與百貨霓虹與世界同步的摩登舞台。</p>
+    <p>這套由 <b>Taiwan 趴趴 Go</b> 完整記錄、共計 7 支影片（總長 2 小時 6 分鐘）的走讀實錄，跟著<b>李麗華老師</b>穿梭在延平北路、迪化街、保安街、民生西路與貴德街之間，更難得在<b>延平教會</b>巧遇<b>謝牧師</b>親自開門深談昭和教堂的民主先輩與二二八義舉，也在餐桌座談與<b>德利泰中藥鋪</b>補足了大稻埕的文史軼事與當代轉型。這份筆記將 7 支影片化為 7 大走讀章節，並逐站補註精確年份、考證核對與日後帶團實務建議。</p>
+  </section>
+
+  <!-- FLEETING MOMENTS -->
+  <section class="fleeting" id="fleeting">
+    <div class="sec-head">
+      <h2>跟著鏡頭走讀大稻埕，最令人難忘的三個現場瞬間</h2>
+      <p>有些歷史藏在抬頭三樓的泥塑裡，有些故事則要靠推開老教堂木門才能親耳聽見</p>
+    </div>
+    <div class="clip-grid">
+      <article class="clip r">
+        <span class="clip-tag">驚喜開門 · 昭和紅磚下的民主史</span>
+        <h3>謝牧師親口述說：二二八收屍的女牧師與「無地基」教堂</h3>
+        <p>原本只在街角遠望<b>延平教會</b>，卻意外遇上熱情的<b>謝牧師</b>與牧師娘迎入堂內，一講就是半小時：從台灣首位女牧師<b>李幫助</b>於二二八事件中冒險替受難者收屍、石安美牧師女婿<b>郭雨新</b>與<b>陳菊</b>的黨外淵源，到走到戶外揭秘教堂「無地基卻靠厚實清水紅磚與木桁架安度 921 地震」，含金量爆表。</p>
+      </article>
+      <article class="clip">
+        <span class="clip-tag">抬頭看建築 · 鳳梨與鮑魚的巴洛克</span>
+        <h3>保安街三樓山牆：把鳳梨罐頭與商號雕上天空</h3>
+        <p>站在車水馬龍的保安街口抬頭看<b>泰芳商會（葉金塗古宅）</b>，老師像拆禮物般逐一指認：山牆正中央的「泰」字 Logo、象徵財富來源的<b>鳳梨泥塑</b>、垂墜的<b>鮑魚飾</b>、<b>愛奧尼克式羊角柱頭</b>與頂樓空中花園。後方拔地而起的現代大樓與前方三層紅磚立面，形成大稻埕最震撼的古今切面。</p>
+      </article>
+      <article class="clip g">
+        <span class="clip-tag">河岸第一排 · 千秋街的茶香與歌聲</span>
+        <h3>踩在昔日淡水河岸：從錦記茶行走到「望春風」的家</h3>
+        <p>拐進相對幽靜的<b>貴德街（昔千秋街）</b>，洋樓一樓全墊起高高台階——既是為了躲避昔日淡水河淹水，也是大茶商下轎或黃包車的派頭。從<b>陳天來故居</b>的紅磚後花園、兒子集資三千多萬買回的<b>李臨秋故居</b>，到文史大師莊永明守著的<b>莊協發港町文史講亭</b>，一步就能踏遍百年茶金與歌謠史。</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ROUTE COMPARISON -->
+  <section class="route-cmp" id="route-compare">
+    <div class="sec-head">
+      <h2>昔日商港空間脈絡 vs. 7 支影片實走章節</h2>
+      <p>大稻埕的歷史是「由河岸向內陸」展開的：從淡水河碼頭（貴德街）→ 南北貨與布市（迪化街）→ 摩登娛樂與醫療街區（延平北路／保安街）</p>
+    </div>
+    <div class="cmp-grid">
+      <div class="compare-col planned">
+        <h3>大稻埕歷史空間層次 <small>1851–1970s 發展脈絡</small></h3>
+        <div class="route-flow">
+          <span class="rf-node rail">河岸洋行帶（貴德街／千秋街）</span>
+          <span class="rf-node rail">同安街屋與廟埕（林五湖／霞海城隍廟）</span>
+          <span class="rf-node rail">南北貨與布市（迪化街一段／永樂市場）</span>
+          <span class="rf-node rail">教會與新思潮（大稻埕禮拜堂／延平教會）</span>
+          <span class="rf-node rail">太平町娛樂圈（永樂座／第一劇場／波麗路）</span>
+          <span class="rf-node rail">警政與醫療（北警署／順天外科醫院）</span>
+          <span class="rf-node rail">當代文創轉型（小藝埕／德利泰體驗館）</span>
+        </div>
+        <p class="cmp-note">日後實際帶團可依「捷運北門站 → 貴德街 → 迪化街 → 保安街／民生西路 → 延平教會」順走，避免折返。</p>
+      </div>
+      <div class="compare-col actual">
+        <h3>本系列 7 支影片紀錄順序 <small>合計 02:06:19・22 站</small></h3>
+        <div class="route-flow">
+          <span class="rf-node hit">EP01 延平教會（32:50）</span>
+          <span class="rf-node hit">EP02 迪化街蛋黃區（20:17）</span>
+          <span class="rf-node hit">EP03 大稻埕禮拜堂（03:59）</span>
+          <span class="rf-node hit">EP04 歷史地標群（14:23）</span>
+          <span class="rf-node hit">EP05 千秋街河岸洋樓（08:00）</span>
+          <span class="rf-node hit">EP06 餐敘大稻埕軼事（30:32）</span>
+          <span class="rf-node hit">EP07 德利泰中藥鋪（16:18）</span>
+        </div>
+        <p class="cmp-note">本系列採「戶外古蹟踏查＋室內餐敘座談＋老店體驗」三軌並行，既有街頭臨場感，也有系統性的文史脈絡梳理。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- STICKY RAIL NAV -->
+  <nav class="rail-nav" aria-label="章節快速導覽">
+    <span class="rn-lbl">走讀章節</span>
+    <a href="#s1"><span>01</span>延平教會與民主先輩</a>
+    <a href="#s2"><span>02</span>迪化街蛋黃區與城隍廟</a>
+    <a href="#s3"><span>03</span>1915 大稻埕禮拜堂</a>
+    <a href="#s4"><span>04</span>泰芳商會、北警署與波麗路</a>
+    <a href="#s5"><span>05</span>貴德街河岸洋樓群</a>
+    <a href="#s6"><span>06</span>餐桌上的大稻埕軼事</a>
+    <a href="#s7"><span>07</span>德利泰中藥互動體驗館</a>
+    <a href="#review"><span>總評</span>導覽點評與補註表</a>
+  </nav>
+
+  <!-- STATION 01 -->
+  <section class="station" id="s1">
+    <div class="st-head">
+      <span class="st-num">01</span>
+      <span class="st-time">EP01 00:00–32:50 · 延平教會（原大稻埕聖教會）</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=MKqnn72YU64&t=0s" target="_blank" rel="noopener">▶ 原片 EP01</a>
+      <span class="st-tag">意外開門・謝牧師 30 分鐘深講</span>
+    </div>
+    <h3>紅磚尖拱下的半世紀滄桑：從聖教會宣教史到二二八收屍女牧師</h3>
+    <div class="split-lr">
+      <div class="prose">
+        <p>第一支影片從延平北路巷內的紅磚教堂揭開序幕。李麗華老師才剛指著屋頂解說「以前這裡有座尖塔、如今已列為古蹟等待修復」，門裡就走出了親切的<b>謝牧師</b>與牧師娘，大方邀請整團學員入座禮拜堂——這趟原本只打算在門外看立面的行程，瞬間升級為長達半小時的深度口述史現場。</p>
+        <p>坐在尖拱花窗與木桁架下，謝牧師從宗教改革的馬丁路德、約翰加爾文與五月花號講起，梳理<b>日本中田重治</b>與美國<b>考門夫婦</b>（著有基督教經典《荒漠甘泉》）在東京創立聖經書院與聖潔會，經韓國、偽滿洲國一路傳入台灣、在大稻埕落地生根的跨國宣教脈絡。</p>
+        <p>更令人屏息的是這座教堂與台灣民主史的隱秘交會：美日開戰後，教會因拒絕參拜天皇遭日本政府查封，當時牧會的是岳婿檔<b>石安美牧師</b>與板橋林家後代<b>林天生牧師</b>——而石安美另一位女婿，正是宜蘭黨外運動先驅<b>郭雨新</b>，其秘書便是後來的高雄市長與監察院長<b>陳菊</b>。戰後陳儀政府以「日本財團聖教會」名義沒收教產，是台灣第一位女牧師<b>李幫助</b>臨危受命扛起教會，更在<b>二二八事件</b>期間憑藉人脈（楊金虎、彭孟緝與蔣宋美齡）冒險替受難者收屍安葬，戰後還開辦聖經書院、收容受虐養女。</p>
+      </div>
+      <figure class="fig">
+        <button data-ph="s1a" aria-label="放大照片：謝牧師於延平教會尖拱花窗前解說">
+          <img src="images/shot_02_v1_10m20s.jpg" alt="謝牧師在延平教會尖拱花窗前講述建築與宣教源流">
+        </button>
+        <figcaption><b>EP01 10:20｜尖拱窗前的口述史</b>：謝牧師生動細數聖教會源流、日治查封、戰後充公與多位台灣民主先輩的交會。</figcaption>
+      </figure>
+    </div>
+    <blockquote class="quote-box">
+      「這棟房子完全沒有地基，但它的清水紅磚牆又厚又紮實，加上日式木桁架屋頂，921 大地震晃得那麼厲害，卻絲毫無損！」
+      <cite>—— 謝牧師帶團步出禮拜堂，在紅磚外牆邊親手比劃建築抗震奧秘（EP01 30:48）</cite>
+    </blockquote>
+    <div class="triptych">
+      <figure class="fig">
+        <button data-ph="s1b" aria-label="放大照片：延平教會禮拜堂內部十字架與聖壇">
+          <img src="images/shot_01_v1_03m35s.jpg" alt="延平教會禮拜堂內部十字架與木構空間">
+        </button>
+        <figcaption><b>EP01 03:35｜禮拜堂聖壇</b>：古樸溫潤的紅布聖壇與木造空間，保留近一世紀的莊嚴氛圍。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button data-ph="s1c" aria-label="放大照片：導覽團於延平教會禮拜堂內合影">
+          <img src="images/shot_07_v1_29m09s.jpg" alt="導覽團與謝牧師在延平教會內合影留念">
+        </button>
+        <figcaption><b>EP01 29:09｜修復前珍貴留影</b>：謝牧師分享三階段古蹟修復願景，並與學員在堂內合影。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button data-ph="s1d" aria-label="放大照片：謝牧師於戶外講解清水紅磚牆與無地基構造">
+          <img src="images/shot_08_v1_30m48s.jpg" alt="謝牧師在戶外指認延平教會清水紅磚牆">
+        </button>
+        <figcaption><b>EP01 30:48｜清水紅磚實地觸摸</b>：從大稻埕南北貨、台北橋點工談到教堂厚實磚牆的抗震原理。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <span class="fb-head">走讀補註與點評・年代核對與教會參訪禮儀</span>
+      <ul>
+        <li><b>建堂年代核對（昭和 12 年 vs. 1925 年）</b>：影片標題標註「昭和 12 年（1937）」，而謝牧師口述時提到「1925 年（大正 14 年）」。依臺北市文化局文資登錄紀錄：台灣聖教會於 <b>1926 年</b>由中田重治派員來台創立，而延平教會（延平北路二段 247 巷 5 號）現存的哥德式紅磚禮拜堂係於 <b>1937 年（昭和 12 年）</b>興建落成，2016 年公告指定為市定古蹟。口述中的 1925 年應為聖教會來台籌設前後之記憶混同。</li>
+        <li><b>人物史實補充</b>：<b>李幫助牧師</b>（1910–1996）為台灣基督教史重要女性先驅，戰後創辦「台灣聖教會聖經書院」，並長期投入孤兒與養女救助；<b>郭雨新</b>（1908–1985）素有「黨外祖師爺」之稱，確與石安美牧師有姻親淵源。</li>
+        <li><b>實地帶團提醒</b>：延平教會平時未必隨時開放，若欲入內參觀或邀請牧師導覽，<b>務必提前電話預約並準備奉獻或謝禮</b>；此外本段長達 32 分鐘，帶團時須視全天行程彈性控管時間。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- STATION 02 -->
+  <section class="station" id="s2">
+    <div class="st-head">
+      <span class="st-num">02</span>
+      <span class="st-time">EP02 00:00–20:17 · 永樂市場、小藝埕、霞海城隍廟與迪化街一段</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=7a7irAhWaCk&t=0s" target="_blank" rel="noopener">▶ 原片 EP02</a>
+      <span class="st-tag riv">迪化街蛋黃區・建築與老字號</span>
+    </div>
+    <h3>摩肩接踵的百年商街：從屈臣氏小藝埕、霞海城隍廟走到第一間街屋林五湖</h3>
+    <div class="prose">
+      <p>第二支影片一踏進<b>永樂市場</b>周邊，週末人聲立刻湧上耳畔。老師先從市場旁必吃的台南土魠魚羹、旗魚米粉與「<b>林合發油飯</b>」暖場，旋即把視線拉回對街的紅磚街屋——名畫《<b>南街殷賑</b>》裡最醒目的「<b>屈臣氏大藥房</b>」。這棟帶有麒麟與龍註冊商標的百年藥房，早年木構造曾遭祝融，歷經產權與三房東波折，直到文化創業家<b>周奕成</b>借鏡日本地方創生概念，將它改造成「<b>小藝埕</b>」，串起「聯藝埕」「眾藝埕」，讓老街迎來文創復興。</p>
+      <p>順著木梯走上二樓的 <b>Bookstore 1920s</b>，老師點出這間書店的巧思：只賣與「<b>1920 年代</b>」有關的書——芥川龍之介、郭雪湖、Coco Chanel、蔣渭水、傅斯年、徐志摩、達利與攝影大師布列松全在同一個時代綻放，並大力推薦《<b>看見李火增</b>》珍貴老照片集。步出小藝埕後，隊伍途經大正四年（1915）的<b>迪化街郵局</b>、以紅豆湯加牛奶起家的<b>光泉起家厝</b>，接著來到香火鼎盛的<b>台北霞海城隍廟</b>——老師笑談廟地「雞母穴」的風水傳說、1970 年代因老阿嬤求姻緣靈驗而安座的<b>月下老人</b>，以及傳說中能「斬小三、保家庭和諧」的<b>城隍夫人鞋</b>。</p>
+      <p>再往北走進迪化街精華段，街屋立面宛如一場百年建築博覽會：清咸豐三年（1853）的老字號南北貨「<b>林復振</b>」（順道聊起車輪牌一頭鮑的驚人漲幅）、以現代主義溝面磚搭配威武獅子頭的「<b>怡和泰商行</b>」、台劇《雙城故事》取景地「<b>合勝堂</b>」、日本皇太后御醫<b>莊淑旂博士</b>娘家，最後停在大稻埕最早的閩南式三連棟街屋「<b>林五湖本館</b>」——抬頭就能看見二樓可開式「<b>吊貨口</b>」與屋內避淹水兼儲物的「<b>半樓仔</b>」閣樓，店內如今還賣著懷舊感十足的 3D 果凍花蛋糕。</p>
+    </div>
+    <div class="triptych">
+      <figure class="fig">
+        <button data-ph="s2a" aria-label="放大照片：屈臣氏大藥房與小藝埕街景">
+          <img src="images/shot_09_v2_01m30s.jpg" alt="永樂市場旁屈臣氏大藥房紅磚立面與小藝埕">
+        </button>
+        <figcaption><b>EP02 01:30｜屈臣氏大藥房（小藝埕）</b>：畫作《南街殷賑》中的經典地標，如今成為大稻埕文創聚落起點。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button data-ph="s2b" aria-label="放大照片：迪化街百年郵局木造門面">
+          <img src="images/shot_11_v2_06m50s.jpg" alt="大正四年設立的迪化街郵局木造復古門面">
+        </button>
+        <figcaption><b>EP02 06:50｜迪化街百年郵局</b>：保留復古木格門窗與木匾，鄰近光泉起家厝與擇日繡莊老店。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button data-ph="s2c" aria-label="放大照片：台北霞海城隍廟香火與廟埕">
+          <img src="images/shot_12_v2_10m20s.jpg" alt="台北霞海城隍廟香火鼎盛與假日人潮">
+        </button>
+        <figcaption><b>EP02 10:20｜台北霞海城隍廟</b>：廟體雖小卻是全街信仰核心，月老與城隍夫人鞋為最受遊客歡迎的典故。</figcaption>
+      </figure>
+    </div>
+    <div class="triptych">
+      <figure class="fig">
+        <button data-ph="s2d" aria-label="放大照片：清咸豐三年老字號林復振門面">
+          <img src="images/shot_13_v2_13m00s.jpg" alt="迪化街林復振南北貨商行門面">
+        </button>
+        <figcaption><b>EP02 13:00｜林復振商行</b>：清咸豐三年創立的百年南北貨行，見證迪化街從乾貨到鮑魚罐頭的消費史。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button data-ph="s2e" aria-label="放大照片：怡和泰商行與巴洛克街屋立面">
+          <img src="images/shot_15_v2_15m20s.jpg" alt="怡和泰商行溝面磚與相鄰仿巴洛克山牆立面">
+        </button>
+        <figcaption><b>EP02 15:20｜怡和泰商行與立面群</b>：現代主義溝面磚與華麗仿巴洛克泥塑並肩而立，是建築解說最佳教室。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button data-ph="s2f" aria-label="放大照片：大稻埕第一間街屋林五湖本館">
+          <img src="images/shot_16_v2_18m05s.jpg" alt="林五湖本館古厝木門面">
+        </button>
+        <figcaption><b>EP02 18:05｜林五湖本館古厝</b>：大稻埕現存最早閩南式三連棟街屋，保留二樓吊貨口與半樓仔構造。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <span class="fb-head">走讀補註與點評・街屋年代考證與假日人潮應對</span>
+      <ul>
+        <li><b>三大地標精確年份補註</b>：① <b>屈臣氏大藥房</b>（迪化街一段 34 號）為李俊啟於 <b>1917 年</b>興建並取得香港屈臣氏代理權，1996 年大火僅存立面，2011 年由世代文化創業群進駐為「小藝埕」；② <b>台北霞海城隍廟</b>建於 <b>1856–1859 年</b>，月下老人於 <b>1971 年（民國 60 年）</b>正式安座；③ <b>林五湖本館</b>（迪化街一段 156 號）始建於 <b>1851 年（清咸豐元年）</b>，比 1853 年頂下郊拚早了兩年，確為迪化街現存最早街屋！</li>
+        <li><b>實地帶團提醒</b>：迪化街一段假日人潮與機車混行極為擁擠，講解對街二、三樓立面（如屈臣氏、怡和泰、合勝堂）時，<b>務必先帶隊退至騎樓內或永樂廣場定點講解</b>，並建議全團配戴導覽耳機，避免阻礙交通與店家營業。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- STATION 03 -->
+  <section class="station" id="s3">
+    <div class="st-head">
+      <span class="st-num">03</span>
+      <span class="st-time">EP03 00:00–03:59 · 台灣基督長老教會大稻埕禮拜堂（甘州街 40 號）</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=NW_6t6RxdfA&t=0s" target="_blank" rel="noopener">▶ 原片 EP03</a>
+      <span class="st-tag amb">大正四年（1915）・茶商捐建古蹟</span>
+    </div>
+    <h3>甘州街的百年紅磚聖殿：左右牆面保留原貌的大稻埕禮拜堂</h3>
+    <div class="split-rl">
+      <figure class="fig">
+        <button data-ph="s3a" aria-label="放大照片：1915 年大稻埕禮拜堂紅磚正立面全景">
+          <img src="images/shot_19_v3_01m45s.jpg" alt="創建於大正四年的大稻埕長老教會禮拜堂紅磚正立面">
+        </button>
+        <figcaption><b>EP03 01:45｜大稻埕禮拜堂正立面</b>：紅磚山牆、對稱尖拱與百葉木窗典雅大氣，是甘州街最具代表性的古蹟立面。</figcaption>
+      </figure>
+      <div class="prose">
+        <p>第三支影片篇幅精巧（約 4 分鐘），鏡頭來到甘州街 40 號的<b>台灣基督長老教會大稻埕禮拜堂</b>。老師一到場便讚嘆這座教堂極美，引導學員先退到側邊拍攝全景，並點出最珍貴的修復細節：整座教堂在歷經改建與保存角力後，<b>左右兩側與正立面的百年紅磚牆面依然忠實保留了大正年間的原貌</b>。</p>
+        <p>影片前半段記錄了團員在古蹟側門前排隊合影的輕鬆氛圍；後半段（01:45 之後）因緊鄰馬路、車流與機車聲較大，老師在大樹下解說紅磚立面的聲音被車聲遮蔽，但鏡頭緩緩掃過整座禮拜堂的紅磚比例、對稱窗拱與周遭老街天際線，留下非常清晰的建築實景紀錄。</p>
+        <figure class="fig" style="margin-top:14px">
+          <button data-ph="s3b" aria-label="放大照片：大稻埕禮拜堂側門木窗與紅磚牆">
+            <img src="images/shot_18_v3_00m54s.jpg" alt="大稻埕長老教會側門木門與紅磚立面">
+          </button>
+          <figcaption><b>EP03 00:54｜側門與紅磚細部</b>：木格門扇與教會直匾嵌在溫潤的清水紅磚牆面上。</figcaption>
+        </figure>
+      </div>
+    </div>
+    <div class="fact-box">
+      <span class="fb-head">走讀補註與點評・茶商李春生捐建與「男女分門」典故</span>
+      <ul>
+        <li><b>歷史脈絡補註</b>：大稻埕教會最早於 <b>1875 年</b>由馬偕牧師創設，後因會友日增，於 <b>1915 年（大正 4 年）</b>由台灣茶業之父<b>李春生</b>捐地、富商陳培樑與信徒集資興建現址，並參考廈門禮拜堂樣式打造；<b>2002 年</b>指定為台北市定古蹟，其後雖曾發生爭議拆除事件，終得以原貌修復保存立面與禮拜堂主體。</li>
+        <li><b>帶團必講亮點</b>：記得引導團員觀察正立面<b>左右對稱的兩扇出入口</b>——清末民初講究「男女授受不親」，昔日信徒入內做禮拜便是男左女右分門進出，中間以布簾隔開！此外週日上午為教會禮拜時間，帶團路過應放低音量、於對街講解。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- STATION 04 -->
+  <section class="station" id="s4">
+    <div class="st-head">
+      <span class="st-num">04</span>
+      <span class="st-time">EP04 00:00–14:23 · 保安街 → 寧夏路 → 延平北路 → 民生西路</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=V3lupBBAtxs&t=0s" target="_blank" rel="noopener">▶ 原片 EP04</a>
+      <span class="st-tag">地標密集帶・建築、警署與西餐廳</span>
+    </div>
+    <h3>從鳳梨大王豪宅到波麗路霓虹：大稻埕最華麗的近代史走廊</h3>
+    <div class="prose">
+      <p>第四支影片是整趟走讀資訊密度最高的一段！老師帶著大家沿著<b>保安街、寧夏路、延平北路到民生西路</b>一路串起九大歷史地標。起點正是人稱「鳳梨罐頭大王」葉金塗的「<b>泰芳商會</b>」：保安街這側完整保留了三層樓紅磚巴洛克立面，老師細細指認上下對拉窗、氣窗、<b>柯林斯式與愛奧尼克式羊角柱頭</b>、垂墜的<b>鮑魚飾</b>、山牆上的<b>「泰」字 Logo 與鳳梨泥塑</b>，以及當年三樓以上令人稱羨的頂樓假山假水空中花園（對比重慶北路側則為復刻立面）。</p>
+      <p>轉角望向<b>臺北北警察署（現臺灣新文化運動紀念館）</b>，老師特別做了一場精彩的史實考證：北警署原本只有兩層樓（戰後加蓋的紅磚三樓因漏水拆除恢復古蹟原貌），裡頭保存了全台唯一的<b>扇形牢房與水牢</b>；然而，大家常以為蔣渭水關在這裡，其實當年關押蔣渭水的是舊址（現今重慶北路家樂福一帶），老師還生動聊起蔣渭水在《牢獄日記》裡把坐牢當「住旅館度假」、以及日本皇太子來台時「假歡迎、真抗議」的機智軼事，並點出日治時期「北警署關台灣人、南警署審日本人」的分治格局。</p>
+      <p>隔鄰的<b>順天外科醫院</b>則藏著台灣第一位原住民（平埔族）西醫、同時也是李春生孫女婿的<b>謝唐山醫師</b>故事——曾進駐此處的文創咖啡「保安捌肆」後來遷往北警署內，更幽默取名為台語諧音「<b>捌斤所（八斤所＝北警署）</b>」。接著沿延平北路南下，老師帶大家追憶陳天來投資的四層樓娛樂巨艦「<b>第一劇場</b>」（與旁側佳興福州魚丸）、見證 1945 年<b>蟲膠唱片轉黑膠唱片</b>分水嶺的「<b>第一唱片</b>」、本省銀樓聚集且在戒嚴外匯管制年代扮演「地下銀行」港幣換匯的「<b>金瑞山銀樓</b>」，最後停在 1934 年創立、老台北人最時髦相親聖地「<b>波麗路（Bolero）西餐廳</b>」，與對街至今仍在營業的「<b>杏花閣大酒家</b>」及妥善保存原木門窗修復的「<b>新芳春茶行</b>」。</p>
+    </div>
+    <div class="era-grid">
+      <div class="era-card">
+        <span>保安街 1 號</span>
+        <h4>泰芳商會（葉金塗宅）</h4>
+        <p>鳳梨罐頭外銷世界第一，三樓紅磚巴洛克立面雕滿鳳梨與鮑魚飾，後方接建現代大樓。</p>
+      </div>
+      <div class="era-card g">
+        <span>寧夏路 87 號／保安街 84 號</span>
+        <h4>北警察署＆順天外科</h4>
+        <p>全台唯一扇形拘留室與水牢；旁為台灣首位原住民西醫謝唐山創辦之順天外科醫院。</p>
+      </div>
+      <div class="era-card">
+        <span>延平北路二段</span>
+        <h4>第一劇場＆第一唱片</h4>
+        <p>昔集電影、新劇、舞廳與咖啡於一身；唱片街見證 1945 年蟲膠與黑膠唱片世代交替。</p>
+      </div>
+      <div class="era-card g">
+        <span>民生西路</span>
+        <h4>波麗路、杏花閣、新芳春</h4>
+        <p>1934 年西餐廳相親文化、仍在營業的老派酒家，以及完整留存原木構件的百年茶行。</p>
+      </div>
+    </div>
+    <div class="triptych">
+      <figure class="fig">
+        <button data-ph="s4a" aria-label="放大照片：泰芳商會保安街側紅磚巴洛克立面">
+          <img src="images/shot_20_v4_01m15s.jpg" alt="泰芳商會保安街側紅磚巴洛克立面全景">
+        </button>
+        <figcaption><b>EP04 01:15｜泰芳商會原貌立面</b>：保安街側保留了 1920 年代最華麗的紅磚與洗石子巴洛克裝飾。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button data-ph="s4b" aria-label="放大照片：延平北路第一唱片老招牌">
+          <img src="images/shot_26_v4_09m15s.jpg" alt="第一唱片與第一音樂帶懷舊老招牌">
+        </button>
+        <figcaption><b>EP04 09:15｜第一唱片老招牌</b>：老師從招牌一路談到 1945 年蟲膠／黑膠唱片分界與三重唱片製造基地。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button data-ph="s4c" aria-label="放大照片：民生西路波麗路西餐廳老店招牌">
+          <img src="images/shot_29_v4_11m45s.jpg" alt="台北老店波麗路本店復古霓虹招牌">
+        </button>
+        <figcaption><b>EP04 11:45｜波麗路西餐廳本店</b>：1934 年開業至今，昔日擁有頂級留聲機，是台北文人與相親首選。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <span class="fb-head">走讀補註與點評・北警署精準考證與波麗露音樂小補遺</span>
+      <ul>
+        <li><b>老師考證大讚（蔣渭水羈押地）</b>：現存的臺北北警察署古蹟落成於 <b>1933 年</b>，而蔣渭水於 1931 年辭世，因此蔣渭水 1923 年治警事件遭羈押者確為<b>前一代北警署舊址</b>（鄰近現今重慶北路家樂福一帶）。坊間導覽常誤稱蔣渭水關在現存扇形牢房內，李麗華老師此處的考證非常精準！</li>
+        <li><b>音樂名詞小補註</b>：波麗路（Bolero）由廖水來於 1934 年創辦，店名取自法國作曲家拉威爾（Maurice Ravel）名曲《波麗露》；嚴格而言《波麗露》屬<b>三拍子西班牙風格舞曲</b>而非維也納圓舞曲，帶團時可順口補充，讓故事更顯專業。</li>
+        <li><b>休館日提醒</b>：<b>臺灣新文化運動紀念館（北警署）</b>與<b>新芳春茶行</b>皆為<b>週一休館</b>（影片中老師亦特別提醒團員當天恰逢週一休館），安排入內參觀時務必避開週一！</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- STATION 05 -->
+  <section class="station" id="s5">
+    <div class="st-head">
+      <span class="st-num">05</span>
+      <span class="st-time">EP05 00:00–08:00 · 貴德街（昔千秋街）河岸洋樓群</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=iGbc-JoUncE&t=0s" target="_blank" rel="noopener">▶ 原片 EP05</a>
+      <span class="st-tag riv">河岸第一排・茶商豪宅與歌謠故居</span>
+    </div>
+    <h3>千秋街的高台階與紅磚後院：陳天來、李臨秋與莊永明的守望</h3>
+    <div class="prose">
+      <p>第五支影片走進昔日緊貼淡水河岸、稱為「<b>千秋街</b>」與「<b>建昌街</b>」的<b>貴德街</b>。映入眼簾最氣派的，莫過於錦記茶行主人<b>陳天來故居</b>（1920 年落成）：三層樓巴洛克洋樓佈滿精緻泥塑與寶蓋裝飾，二樓大露台昔日讓大茶商一面喝下午茶、一面吹淡水河涼風，甚至請來交響樂團與南管樂師演奏。老師特別要大家低頭看一樓高高墊起的台階——這座高台階有雙重機能，一是防止淡水河水患倒灌，二是方便昔日貴客直接下轎或搭黃包車。</p>
+      <p>繞到西寧北路側的後院，整排紅磚洋樓背面與泥塑假山私家花園更顯氣勢，老師感嘆豪宅一度因產權複雜「妾身未明」而延宕修復；緊鄰一旁的則是《望春風》作詞家<b>李臨秋故居</b>，曾面臨法拍危機，所幸李家後代集資三千多萬買回保留。再往巷內前行，老師指著老屋牆面獨特的「<b>竹節式排水管</b>」（象徵節節高升），感嘆無人居住的老屋最容易腐朽坍塌。</p>
+      <p>走到貴德街三角街廓，便是已故台北文史大師<b>莊永明</b>老師的老家「<b>莊協發店屋（港町文史講亭）</b>」——昔日是間柑仔店，也是 1920 年代蔣渭水推動新文化運動時常在「亭仔腳」開講的熱點；斜對面則是台灣第一位興中會會員<b>吳文秀故居</b>，以及後人與教友為紀念台灣茶業之父所建的<b>李春生紀念教會</b>，短短兩百公尺濃縮了台灣近代商貿與啟蒙史的精華。</p>
+    </div>
+    <div class="triptych">
+      <figure class="fig">
+        <button data-ph="s5a" aria-label="放大照片：陳天來故居正面巴洛克洋樓立面">
+          <img src="images/shot_31_v5_00m28s.jpg" alt="貴德街陳天來故居正面三層樓巴洛克洋樓立面">
+        </button>
+        <figcaption><b>EP05 00:28｜陳天來故居正面</b>：錦記茶行三層樓洋樓立面，二樓陽台昔日為茶商聽南管、喝下午茶的社交場域。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button data-ph="s5b" aria-label="放大照片：陳天來故居背面紅磚洋樓與私人後院">
+          <img src="images/shot_33_v5_03m53s.jpg" alt="陳天來故居背面紅磚洋樓與後花園圍牆全景">
+        </button>
+        <figcaption><b>EP05 03:53｜紅磚洋樓背面與後花園</b>：從西寧北路側遠眺，更能看清這座茶金豪宅的宏偉格局與後院假山。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button data-ph="s5c" aria-label="放大照片：莊協發店屋港町文史講亭騎樓">
+          <img src="images/shot_35_v5_05m44s.jpg" alt="貴德街莊協發港町文史講亭騎樓與綠意">
+        </button>
+        <figcaption><b>EP05 05:44｜莊協發港町文史講亭</b>：文史大師莊永明故居，昔日柑仔店與亭仔腳見證大稻埕新文化運動。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <span class="fb-head">走讀補註與點評・古蹟修復最新進度與窄巷安全提醒</span>
+      <ul>
+        <li><b>陳天來故居最新進度補註</b>：2021 年拍攝本片時，陳天來故居（2006 年指定市定古蹟）確仍因家族產權共有問題遲未動工；其後經台北市政府文化局與陳氏後人多次協調，已於 <b>2022–2024 年間啟動修復及再利用工程</b>，日後帶團前建議先查詢最新開放或施工圍籬狀況。</li>
+        <li><b>實地帶團提醒</b>：貴德街路幅狹窄且仍有往來汽車與機車（影片中 06:00 亦可見團隊頻頻喊著讓車），帶團講解莊協發與陳天來故居時，務必引導團員單排靠牆或退入騎樓內，切勿占據車道。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- STATION 06 -->
+  <section class="station" id="s6">
+    <div class="st-head">
+      <span class="st-num">06</span>
+      <span class="st-time">EP06 00:00–30:32 · 室內餐敘座談（大稻埕百年軼事總整理）</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=e1YkSLsXIOI&t=0s" target="_blank" rel="noopener">▶ 原片 EP06</a>
+      <span class="st-tag amb">室內座談・咖啡、歌謠與台灣第一</span>
+    </div>
+    <h3>餐桌上的大稻埕群像：從 1897 年西洋軒咖啡到「台灣第一」大盤點</h3>
+    <div class="prose">
+      <p>第六支影片轉場至室內餐廳的餐敘座談，李麗華老師放下街頭麥克風，一口氣把大稻埕最精彩的百年軼事串成四條主軸，堪稱一場濃縮版的台灣近代摩登史講座：</p>
+    </div>
+    <div class="faction-grid">
+      <div class="faction">
+        <h4>① 台灣咖啡史與女給摩登時代</h4>
+        <p>從 1897 年《臺灣日日新報》的「<b>西洋軒</b>」咖啡廣告、新公園 <b>Lion Coffee</b>（順道聊起蔣渭水與杜聰明計畫刺殺袁世凱的熱血往事），一路講到大稻埕「<b>維特咖啡</b>」（畫家楊三郎之兄楊承基開設）、「<b>波麗路</b>」、黃玉階「天然足會」解放婦女纏足後的喫茶店「<b>女給</b>」文化，以及「萬里紅食堂」改名「<b>黑美人酒家（All Beauty）</b>」的傳奇。</p>
+      </div>
+      <div class="faction b">
+        <h4>② 永樂座、四月望雨與顧正秋</h4>
+        <p>細數大稻埕昔日多達 33 家戲院的榮景、永樂座默片「<b>辨士</b>」詹天馬提拔工友<b>李臨秋</b>的故事、台灣民謠之父<b>鄧雨賢</b>「四月望雨」（《四季紅》《月夜愁》《望春風》《雨夜花》）與純純、愛愛的歌壇歲月，更妙語如珠說起 1949 年京劇名伶<b>顧正秋</b>來台與任顯群、蔣經國之間的政壇情海軼事。</p>
+      </div>
+      <div class="faction g">
+        <h4>③ 頂下郊拚、五月十三與台灣第一</h4>
+        <p>回溯 1853 年咸豐三年<b>頂下郊拚</b>與 38 位義勇護送霞海城隍遷徙、台北三大廟會「<b>五月十三人看人</b>」花車遊街盛況，並壓軸盤點大稻埕與老台北締造的「<b>台灣第一</b>」：菊元百貨（七重天與流籠電梯）、大千百貨（電扶梯）、高峰百貨（早期量販）、永樂布市紡織業、功學社、阿瘦皮鞋與<b>義美起家厝</b>。</p>
+      </div>
+    </div>
+    <div class="diptych">
+      <figure class="fig">
+        <button data-ph="s6a" aria-label="放大照片：李麗華老師於室內餐敘講述台灣咖啡史">
+          <img src="images/shot_37_v6_00m30s.jpg" alt="室內餐敘座談現場李麗華老師講述大稻埕咖啡史">
+        </button>
+        <figcaption><b>EP06 00:30｜室內座談開場</b>：以輕鬆生動的說書節奏，把 1624 年與 1920 年代台灣與世界同步的脈絡一次講透。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button data-ph="s6b" aria-label="放大照片：李麗華老師壓軸盤點大稻埕的台灣第一">
+          <img src="images/shot_40_v6_29m00s.jpg" alt="李麗華老師手勢生動講述大稻埕的台灣第一與五月十三廟會">
+        </button>
+        <figcaption><b>EP06 29:00｜台灣第一壓軸盤點</b>：老師亦推薦《跳舞時代》《歌謠風華》《四月望雨》《紫色大稻埕》等影視延伸教材。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <span class="fb-head">走讀補註與點評・地理範圍核對與說書題材運用</span>
+      <ul>
+        <li><b>地標位置精確核對</b>：座談中提及的「<b>菊元百貨</b>」（1932 年開幕，台灣首家百貨公司、俗稱七重天）實位於台北城內<b>榮町（今博愛路與衡陽路口）</b>，並非位於大稻埕境內，但同屬 1930 年代大台北摩登生活圈；而「<b>義美食品</b>」1934 年創始店則確實位於延平北路二段 31 號——正是<b>蔣渭水「大安醫院」舊址</b>，帶團路過延平北路時極適合作為串場亮點！</li>
+        <li><b>影視教材延伸</b>：老師推薦的紀錄片《<b>跳舞時代</b>》（2003 金馬獎最佳紀錄片）與戲劇《<b>紫色大稻埕</b>》，非常適合在行前通知信中推薦給學員預習，能大幅提升實地走讀的共鳴感。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- STATION 07 -->
+  <section class="station" id="s7">
+    <div class="st-head">
+      <span class="st-num">07</span>
+      <span class="st-time">EP07 00:00–16:18 · 德利泰中藥互動體驗館（迪化街一段）</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=oLRLEcaqkYU&t=0s" target="_blank" rel="noopener">▶ 原片 EP07</a>
+      <span class="st-tag">產業轉型・原象工法與五感體驗</span>
+    </div>
+    <h3>中藥鋪也可以很文創：從彰化田尾學徒到「原象工法」五感體驗</h3>
+    <div class="split-lr">
+      <div class="prose">
+        <p>最後一支影片帶我們走進一間顛覆傳統印象的迪化街中藥鋪——<b>德利泰中藥互動體驗館</b>。不同於老式藥房幽暗高聳的百子櫃，店內以明亮溫潤的木質檯面迎接訪客。透過館內簡介影片與導覽人員解說，大家認識了創辦人的奮鬥史：早年從<b>彰化田尾</b>北上迪化街當學徒，為了從源頭把關藥材品質，更親赴中國大陸四大藥都之一「<b>安徽亳州</b>」自設飲片加工廠，嚴守道地產地與採收年限（如白朮兩年、人參六年）、通過兩岸雙邊重金屬與農藥殘留檢測，並堅持無防腐劑、無燻硫磺與回台全程低溫冷藏。</p>
+        <p>最令團員長知識的，是店家獨創的「<b>原象工法</b>」：傳統黃耆為了賣相平整，常先泡水軟化再壓扁切薄片，反而流失藥性；德利泰則直接「<b>切粒／剁粒</b>」保留最完整精華，現場也介紹了地黃歷經「<b>熟地九蒸九曬</b>」的繁複炮製工藝。</p>
+        <p>後半段進入熱鬧的五感聞香互動：團員輪流湊近聞香瓶猜出「<b>台灣馬告</b>」（山胡椒）與料理妙用，認識陳皮與印尼丁香的文創包裝；最後大夥熱烈合購原象養生茶包，李麗華老師也大方分享去籽「<b>紅棗脆片</b>」既能當零嘴、又能沖茶燉湯的多元吃法，為整趟大稻埕深度走讀畫下溫馨又香氣四溢的句點。</p>
+      </div>
+      <figure class="fig">
+        <button data-ph="s7a" aria-label="放大照片：德利泰中藥互動體驗館大廳與李麗華老師">
+          <img src="images/shot_41_v7_00m08s.jpg" alt="德利泰中藥互動體驗館溫潤木質空間與李麗華老師">
+        </button>
+        <figcaption><b>EP07 00:08｜德利泰體驗館入口</b>：打破傳統中藥行刻板印象，以明亮開放的互動空間向年輕世代介紹漢方文化。</figcaption>
+      </figure>
+    </div>
+    <div class="diptych">
+      <figure class="fig">
+        <button data-ph="s7b" aria-label="放大照片：德利泰導覽人員講解安徽亳州設廠與原象工法">
+          <img src="images/shot_43_v7_06m15s.jpg" alt="德利泰導覽人員解說品牌歷史與原象工法">
+        </button>
+        <figcaption><b>EP07 06:15｜源頭把關與原象工法</b>：從彰化田尾到安徽亳州飲片廠，詳解黃耆剁粒與熟地九蒸九曬炮製工藝。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button data-ph="s7c" aria-label="放大照片：學員於五感聞香體驗區辨識台灣馬告與文創養生茶包">
+          <img src="images/shot_45_v7_13m30s.jpg" alt="德利泰原象養生茶包與文創中藥展示檯面">
+        </button>
+        <figcaption><b>EP07 13:30｜文創養生茶與紅棗脆片</b>：單包 70 元、六包 350 元的文創茶包與紅棗脆片，呈現老街中藥鋪的轉型策略。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <span class="fb-head">走讀補註與點評・產業轉型觀察與商業參訪拿捏</span>
+      <ul>
+        <li><b>產業轉型背景</b>：迪化街曾是全台最大中藥批發集散地，面臨消費習慣改變與二代接班挑戰，創立於 <b>1993 年</b>的德利泰轉型為「中藥互動體驗館」，以透明檢驗、小包裝漢方茶與免費聞香導覽切入觀光與年輕客群，是迪化街傳統產業升級的典型案例。</li>
+        <li><b>帶團實務提醒</b>：安排老店體驗作為走讀尾聲，既能讓團員吹冷氣休息、上洗手間，也能感受產業現場；但帶團領隊應在進門前<b>清楚告知為「純粹參觀與自由選購、絕無購物壓力」</b>，維持文史導覽的專業公信力。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FINAL REVIEW & FACT CHECK TABLE -->
+  <section class="review-sec" id="review">
+    <div class="sec-head">
+      <h2>走讀總評與文史核對表</h2>
+      <p>作為日後實地帶團備課參考：這套 7 支影片的教學優勢、口述史核對與實務路線建議</p>
+    </div>
+    <div class="review-grid">
+      <div class="rev-card">
+        <h3>1. 說書功力與「點、線、面」立體敘事</h3>
+        <p>李麗華老師最難得之處，在於不只背誦建築名詞，更擅長用<b>人物關係網</b>把整座大稻埕串起來：李春生一家牽出大稻埕禮拜堂、順天外科醫院與貴德街洋樓；陳天來一家串起錦記茶行與第一劇場；再加上延平教會謝牧師的第一手口述，讓冰冷的古蹟瞬間有了人的溫度。</p>
+      </div>
+      <div class="rev-card">
+        <h3>2. 日後實地帶團「不折返」建議動線</h3>
+        <p>本播放清單係依剪輯與當日行程分集上傳；若日後規劃 3 小時半日實地走讀，建議改由<b>捷運北門站</b>出發：<b>貴德街（陳天來／莊協發）→ 迪化街一段（林五湖／霞海城隍廟／小藝埕／德利泰）→ 民生西路（波麗路／新芳春）→ 保安街（泰芳商會／北警署／順天外科）→ 大稻埕禮拜堂 → 延平教會（需預約）</b>，動線最順暢。</p>
+      </div>
+      <div class="rev-card">
+        <h3>3. 休館日、耳機與現場安全三大提醒</h3>
+        <p>① <b>避開週一</b>（北警署／新文化運動紀念館、新芳春茶行皆週一休館）與<b>週日上午</b>（教會主日禮拜）；② 迪化街與延平北路車流人潮極多，<b>強烈建議使用導覽子母機（耳機）</b>；③ 貴德街窄巷與迪化街口講解時，務必先確認團員退入騎樓或安全停等區。</p>
+      </div>
+    </div>
+
+    <h3 style="font-size:19px;margin:8px 0 12px">口述內容 vs. 文史補註對照表（備課快速查核）</h3>
+    <div class="errata-wrap">
+      <table class="errata-tbl">
+        <thead>
+          <tr>
+            <th>站點／集數</th>
+            <th>影片口述／標題重點</th>
+            <th>文史考證核對與備課補註</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>EP01 延平教會</td>
+            <td>標題寫昭和 12 年；謝牧師口述提及 1925 年（大正 14 年）興建</td>
+            <td><b>核對：</b>台灣聖教會於 1926 年傳入台灣，延平教會現存哥德式紅磚禮拜堂係於 <b>1937 年（昭和 12 年）</b>落成，2016 年指定市定古蹟。</td>
+          </tr>
+          <tr>
+            <td>EP01 延平教會</td>
+            <td>石安美牧師、林天生牧師、郭雨新、陳菊與李幫助女牧師</td>
+            <td><b>補註：</b>台灣首位女牧師李幫助（1910–1996）戰後創辦聖經書院並投入養女救助；郭雨新確為石安美牧師女婿、陳菊早年任郭雨新秘書。</td>
+          </tr>
+          <tr>
+            <td>EP02 屈臣氏大藥房</td>
+            <td>《南街殷賑》名畫地標、木構失火與周奕成小藝埕</td>
+            <td><b>補註：</b>1917 年李俊啟興建並代理香港屈臣氏藥房，1996 年大火僅存立面，2011 年由周奕成團隊進駐打造「小藝埕」。</td>
+          </tr>
+          <tr>
+            <td>EP02 霞海城隍廟</td>
+            <td>雞母穴風水、月下老人與城隍夫人鞋</td>
+            <td><b>補註：</b>廟宇建於 1856–1859 年；月下老人神像於 <b>1971 年（民國 60 年）</b>由廟方正式安座，成為全台最知名姻緣信仰中心。</td>
+          </tr>
+          <tr>
+            <td>EP02 林五湖本館</td>
+            <td>大稻埕第一間閩南式三連棟街屋</td>
+            <td><b>補註：</b>始建於 <b>1851 年（清咸豐元年）</b>，比 1853 年頂下郊拚早兩年，為迪化街現存最早的傳統閩南式街屋。</td>
+          </tr>
+          <tr>
+            <td>EP03 大稻埕禮拜堂</td>
+            <td>大正四年（1915）創建、左右牆面保留原貌</td>
+            <td><b>補註：</b>由茶商<b>李春生</b>捐地興建，2002 年指定市定古蹟；正立面設左右對稱雙門，反映早期教會「男女分門進出」的歷史禮俗。</td>
+          </tr>
+          <tr>
+            <td>EP04 臺北北警察署</td>
+            <td>蔣渭水關在舊址（家樂福一帶）而非現存古蹟內</td>
+            <td><b>高度肯定：</b>現存北警署（扇形牢房與水牢）建於 <b>1933 年</b>，蔣渭水已於 1931 年辭世，老師此處考證破除了坊間常見誤傳！</td>
+          </tr>
+          <tr>
+            <td>EP04 順天外科醫院</td>
+            <td>台灣第一位原住民西醫謝唐山、保安捌肆改名捌斤所</td>
+            <td><b>補註：</b>謝唐山（1884–1967）為台灣首位平埔族（凱達格蘭族）西醫、李春生孫女婿；「捌斤所」取北警署台語諧音，現設於新文化運動紀念館內。</td>
+          </tr>
+          <tr>
+            <td>EP04 波麗路西餐廳</td>
+            <td>1934 年老店，以法國「圓舞曲」命名</td>
+            <td><b>小補遺：</b>店名源自法國作曲家拉威爾名曲《波麗露（Boléro）》，曲式為<b>三拍子西班牙風格舞曲</b>（非嚴格意義維也納圓舞曲）。</td>
+          </tr>
+          <tr>
+            <td>EP05 陳天來故居</td>
+            <td>1920 年錦記茶行洋樓、產權「妾身未明」待修復</td>
+            <td><b>最新進度：</b>2006 年指定市定古蹟，2021 年拍攝時尚未動工；北市府已於 <b>2022–2024 年間</b>完成協商並推動修復工程，出團前可查最新開放進度。</td>
+          </tr>
+          <tr>
+            <td>EP06 菊元百貨／義美</td>
+            <td>盤點台灣第一：菊元百貨七重天、義美起家厝</td>
+            <td><b>地理核對：</b>菊元百貨（1932）位於城內<b>榮町（今博愛路／衡陽路口）</b>而非大稻埕；義美起家厝（1934）則位於延平北路二段 <b>蔣渭水「大安醫院」舊址</b>。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span>根據 Taiwan 趴趴 Go《李麗華老師 大稻埕古蹟導覽》全系列 7 支影片（2021/04）改寫之走讀筆記與文史點評</span>
+  <span><a href="../dadaocheng-lihua-archive/index.html">切換至：22 站完整逐字檢索資料庫 →</a>　｜　<a href="#top">回到頁首 ↑</a></span>
+</footer>
+
+<div id="lb" role="dialog" aria-modal="true" aria-label="照片放大檢視">
+  <img id="lbi" alt="">
+  <div class="bar">
+    <button id="lbp" aria-label="上一張">‹</button>
+    <span id="lbc"></span>
+    <button id="lbn" aria-label="下一張">›</button>
+    <button id="lbx" aria-label="關閉">✕</button>
+  </div>
+</div>
+
+<script>
+{
+  // Theme toggle
+  const root = document.documentElement;
+  const themeBtn = document.getElementById('themeBtn');
+  themeBtn.addEventListener('click', () => {
+    const cur = root.getAttribute('data-theme');
+    const next = cur === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+  });
+
+  // Lightbox
+  const btns = [...document.querySelectorAll('main button[data-ph]')];
+  const items = btns.map((b, idx) => {
+    const img = b.querySelector('img');
+    const fig = b.closest('figure');
+    const cap = fig ? fig.querySelector('figcaption').textContent : img.alt;
+    b.dataset.idx = idx;
+    return { src: img.getAttribute('src'), alt: img.alt, cap };
+  });
+  const lb = document.getElementById('lb'), im = document.getElementById('lbi'), cp = document.getElementById('lbc');
+  let cur = 0;
+  const show = i => {
+    cur = (i + items.length) % items.length;
+    const x = items[cur];
+    im.src = x.src;
+    im.alt = x.alt;
+    cp.textContent = `${x.cap}　（${cur + 1}/${items.length}）`;
+  };
+  document.body.addEventListener('click', e => {
+    const b = e.target.closest('button[data-ph]');
+    if (b) { show(+b.dataset.idx); lb.classList.add('on'); document.getElementById('lbx').focus(); }
+  });
+  document.getElementById('lbp').onclick = () => show(cur - 1);
+  document.getElementById('lbn').onclick = () => show(cur + 1);
+  const close = () => lb.classList.remove('on');
+  document.getElementById('lbx').onclick = close;
+  lb.addEventListener('click', e => { if (e.target === lb) close(); });
+  document.addEventListener('keydown', e => {
+    if (!lb.classList.contains('on')) return;
+    if (e.key === 'Escape') close();
+    if (e.key === 'ArrowLeft') show(cur - 1);
+    if (e.key === 'ArrowRight') show(cur + 1);
+  });
+}
+</script>
+<script src="../../assets/site-data.js"></script>
+<script src="../../assets/site-nav.js"></script>
+</body>
+</html>
