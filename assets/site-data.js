@@ -21,6 +21,38 @@ window.SITE_CONFIG = {
 
 window.SITE_SERIES = [
   {
+    id: "huashan-freight-station",
+    d: "2013-10-12",
+    wd: "六",
+    title: "消失的臺北貨運心臟：跟著俞秋苓老師走進 1937 華山貨運站、黃色萬國牌卡車與酒廠支線",
+    short: "台鐵華山車站・華山貨運站導覽",
+    org: "台灣歷史資源經理學會・俞秋苓老師（臺鐵貨運服務總所資深員工）",
+    meta: "全片 47:51・實地走讀＋老照片與紅牌實物對照",
+    thumb: "thumbs/huashan-freight-station.jpg",
+    summary: "由民國 55 至 75 年親歷華山貨運站最後二十年的俞秋苓老師領路，在 1937 年白色舊站房與殘存櫛形月台間，手捧信陽街 8 號總所、300 輛黃色萬國牌卡車與 4 號零擔月台老照片，細數 11 間倉庫、挑擔工會、青島東路軍法處深夜押送綠島、震驚政壇的盜賣黃豆弊案、紅色破損品車牌、阿宅 80 元理髮廳，最後實走大草原股道與原第一酒廠老煙囪。",
+    c: ["infra", "heri", "craft", "street", "rights"],
+    versions: [
+      {
+        k: "huashan-freight-station",
+        type: "narrative",
+        badge: "敘事筆記版",
+        title: "8 章節敘事筆記與文史點評",
+        desc: "以親身走讀筆調串聯 8 章節，附每站文史補註、10 項口述核對勘誤（含盜豆案、不義遺址與五月十三城隍生更正）與 2026 帶團建議。",
+        n: 8,
+        p: 20
+      },
+      {
+        k: "huashan-freight-station-archive",
+        type: "archive",
+        badge: "逐字資料庫",
+        title: "10 站完整逐字檢索資料庫",
+        desc: "依原片音訊完整聽打精校 10 站俞秋苓老師導覽解說與學員問答（補齊字幕缺漏段落），收錄 34 張高畫質截圖、老照片翻拍與 YouTube 秒數直連。",
+        n: 10,
+        p: 34
+      }
+    ]
+  },
+  {
     id: "taipei-railway-workshop",
     d: "2017-06-17",
     wd: "六",

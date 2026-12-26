@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-walk-key="huashan-freight-station" data-root-path="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>消失的臺北貨運心臟：跟著俞秋苓老師走進 1937 華山貨運站、黃色萬國牌卡車與酒廠支線</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;800&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* walk-study 原創走讀筆記版型：普魯士藍圖 × 訊號磚紅 */
+:root{
+  color-scheme:light dark;
+  --bg:light-dark(#f4f6f9,#0f151d);
+  --paper:light-dark(#ffffff,#17202b);
+  --panel:light-dark(#e9eef5,#202c3b);
+  --ink:light-dark(#1a2433,#e5ecf4);
+  --mute:light-dark(#58667a,#94a3b8);
+  --accent:light-dark(#c84b31,#e87a61);
+  --rail:light-dark(#1b365d,#7aa7e0);
+  --amber:light-dark(#1b365d,#7aa7e0);
+  --tint-rail:light-dark(#e8eef6,#1b2a3d);
+  --tint-amber:light-dark(#eef3fa,#182436);
+  --tint-red:light-dark(#faeae6,#2d1d19);
+  --line:light-dark(#dce2ec,#263344);
+}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.85 "Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:"Noto Sans TC",sans-serif;font-weight:900;text-wrap:balance;margin:0}
+a{color:var(--rail)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+p b,p strong,li b,li strong,.prose b,.prose strong,.clip b,.compare-col b,.fact-box b,.note-card b{color:var(--rail);font-weight:700}
+
+/* Top Switcher Bar */
+.top-bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:10px max(4vw,18px);background:var(--paper);color:var(--ink);font-size:13.5px;border-bottom:1px solid var(--line)}
+.top-bar .brand{font-weight:800;letter-spacing:.02em;color:var(--rail);text-decoration:none}
+.top-bar .nav-pills{margin-left:auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.top-bar .pill{display:inline-flex;align-items:center;gap:5px;padding:4px 12px;border-radius:6px;font-size:13px;text-decoration:none;color:var(--mute);border:1px solid var(--line);transition:all .15s;background:var(--bg);cursor:pointer;font-family:inherit}
+.top-bar .pill:hover{border-color:var(--rail);color:var(--rail)}
+.top-bar .pill.active{background:var(--rail);border-color:var(--rail);color:#fff;font-weight:700}
+
+/* Hero */
+.hero{background:#12233b;color:#f4f7fb}
+.hero .ph{position:relative;height:clamp(280px,46vh,460px);overflow:hidden}
+.hero .ph img{width:100%;height:100%;object-fit:cover;object-position:center 45%;display:block}
+.hero .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,35,59,.22) 10%,rgba(18,35,59,.92) 95%)}
+.hero .tx{position:absolute;left:max(4vw,18px);right:max(4vw,18px);bottom:28px;z-index:1;max-width:1080px;margin:0 auto}
+.hero .kick{font-size:13px;letter-spacing:.08em;color:#f5b7a8;margin:0 0 8px;font-weight:700}
+.hero h1{font-size:clamp(26px,4.5vw,44px);line-height:1.18;font-weight:900}
+.hero p{margin:.55em 0 0;font-size:16px;max-width:68ch;opacity:.92}
+.meta{display:flex;flex-wrap:wrap;gap:8px 22px;padding:14px max(4vw,18px);font-size:13.5px;background:#1b365d;color:#e5eef9;border-bottom:3px solid var(--accent)}
+.meta span{display:inline-flex;flex-wrap:wrap;gap:5px}
+.meta b{color:#fff;font-weight:700}
+.meta a{color:#ffd0c2;text-decoration:underline;text-underline-offset:3px}
+
+/* Wrap */
+.wrap{max-width:1120px;margin:0 auto;padding:0 max(4vw,18px)}
+
+/* Opening Intro */
+.intro-band{padding:30px 0 24px;border-bottom:1px solid var(--line)}
+.intro-band p{margin:0 0 1em;font-size:16.5px;line-height:1.86;max-width:76ch}
+.intro-band p:last-child{margin-bottom:0}
+
+/* Section Headings */
+.sec-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 20px;margin-bottom:18px}
+.sec-head h2{font-size:clamp(22px,3vw,29px)}
+.sec-head p{margin:0;color:var(--mute);font-size:15px}
+
+/* Fleeting Clippings */
+.fleeting{padding:34px 0 26px;border-bottom:1px solid var(--line)}
+.clip-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.clip{background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--amber);border-radius:10px;padding:18px 18px 16px}
+.clip.r{border-top-color:var(--accent)}
+.clip.g{border-top-color:var(--rail)}
+.clip-tag{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.08em;padding:2px 8px;border-radius:4px;background:var(--tint-amber);color:var(--amber);margin-bottom:8px}
+.clip.r .clip-tag{background:var(--tint-red);color:var(--accent)}
+.clip.g .clip-tag{background:var(--tint-rail);color:var(--rail)}
+.clip h3{font-size:18px;line-height:1.38;margin-bottom:8px}
+.clip p{margin:0;font-size:14.5px;line-height:1.74;color:var(--mute)}
+
+/* Route Comparison */
+.route-cmp{padding:32px 0 22px}
+.cmp-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.compare-col{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 22px}
+.compare-col.actual{border-left:5px solid var(--accent)}
+.compare-col.planned{border-left:5px solid var(--rail)}
+.compare-col h3{font-size:18px;margin-bottom:10px;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.compare-col h3 small{font:700 12px "Noto Sans TC",sans-serif;color:var(--mute)}
+.route-flow{display:flex;flex-wrap:wrap;gap:6px 8px;margin-top:8px}
+.rf-node{font-size:13.5px;padding:4px 10px;border-radius:6px;background:var(--bg);border:1px solid var(--line)}
+.rf-node.hit{border-color:var(--accent);font-weight:500}
+.rf-node.rail{border-color:var(--rail);font-weight:500}
+.cmp-note{margin:12px 0 0;font-size:14px;color:var(--mute);line-height:1.68}
+
+/* Sticky Rail Nav */
+.rail-nav{position:sticky;top:8px;z-index:10;margin:14px 0 28px;padding:10px 14px;background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(8px);border:1px solid var(--line);border-left:4px solid var(--rail);border-radius:10px;box-shadow:0 8px 20px rgba(0,0,0,.06);display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.rn-lbl{font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--rail);margin-right:4px}
+.rail-nav a{display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);text-decoration:none;font-size:13px;transition:border-color .15s}
+.rail-nav a:hover{border-color:var(--accent)}
+.rail-nav a span{color:var(--accent);font-weight:700;font-size:12px}
+
+/* Figures */
+.fig{margin:0}
+.fig button{all:unset;cursor:pointer;display:block;width:100%;border-radius:8px;overflow:hidden;background:var(--panel);box-shadow:0 6px 20px rgba(0,0,0,.07)}
+.fig img{width:100%;display:block;object-fit:cover;transition:transform .35s ease}
+.fig button:hover img{transform:scale(1.02)}
+.fig figcaption{margin-top:8px;font-size:13.8px;line-height:1.62;color:var(--mute)}
+.fig figcaption b{color:var(--ink);font-weight:700}
+
+/* Station Modules */
+.station{padding:38px 0;border-bottom:1px solid var(--line)}
+.st-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-bottom:14px}
+.st-num{font-family:"Noto Serif TC",serif;font-weight:800;font-size:14px;padding:2px 10px;border-radius:4px;background:var(--ink);color:var(--bg)}
+.st-time{font-size:13.5px;font-weight:700;color:var(--rail)}
+.st-yt{font-size:12px;font-weight:700;padding:2px 9px;border-radius:999px;background:var(--tint-red);color:var(--accent);text-decoration:none;border:1px solid rgba(200,75,49,.25)}
+.st-yt:hover{background:var(--accent);color:#fff}
+.st-tag{font-size:12px;font-weight:700;padding:2px 8px;border-radius:4px;background:var(--tint-red);color:var(--accent)}
+.st-tag.riv{background:var(--tint-rail);color:var(--rail)}
+.st-tag.amb{background:var(--tint-amber);color:var(--amber)}
+.station h3{font-size:clamp(22px,2.9vw,29px);line-height:1.3;margin-bottom:14px}
+.prose p{margin:.78em 0}
+
+/* Layout Variants */
+.split-lr{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:start}
+.split-rl{display:grid;grid-template-columns:.95fr 1.05fr;gap:30px;align-items:start}
+.split-lr .fig img,.split-rl .fig img{aspect-ratio:16/10}
+
+.pano-fig{margin:18px 0 20px}
+.pano-fig img{aspect-ratio:16/9;max-height:560px;object-fit:cover}
+
+.faction-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0}
+.faction{background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:8px;padding:14px 16px}
+.faction.b{border-top-color:var(--rail)}
+.faction.g{border-top-color:var(--amber)}
+.faction h4{font-size:16px;margin-bottom:5px}
+.faction p{margin:0;font-size:14px;line-height:1.68;color:var(--mute)}
+
+.diptych{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px}
+.diptych .fig img{aspect-ratio:16/9}
+.triptych{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:20px}
+.triptych .fig img{aspect-ratio:16/9}
+
+.era-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:18px 0}
+.era-card{background:var(--paper);border:1px solid var(--line);border-bottom:4px solid var(--accent);border-radius:8px;padding:14px 15px}
+.era-card.g{border-bottom-color:var(--rail)}
+.era-card span{font-size:11.5px;font-weight:700;letter-spacing:.08em;color:var(--accent)}
+.era-card.g span{color:var(--rail)}
+.era-card h4{font-size:16.5px;margin:3px 0 6px}
+.era-card p{margin:0;font-size:13.8px;line-height:1.66;color:var(--mute)}
+
+/* Quote Ribbon */
+.quote-box{margin:18px 0;padding:15px 20px;background:var(--paper);border-left:4px solid var(--rail);border-radius:0 10px 10px 0;font-size:15.2px;color:var(--ink)}
+.quote-box cite{display:block;margin-top:6px;font-style:normal;font-size:13px;color:var(--mute)}
+
+/* Fact Check / Supplement & Commentary Callout */
+.fact-box{margin-top:20px;padding:16px 20px;background:var(--tint-amber);border-left:4px solid var(--amber);border-radius:0 10px 10px 0;font-size:14.8px;line-height:1.76}
+.fact-box .fb-head{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;letter-spacing:.08em;color:var(--amber);margin-bottom:6px}
+.fact-box p{margin:4px 0}
+.fact-box ul{margin:6px 0 0;padding-left:1.25em}
+.fact-box li{margin:5px 0}
+
+/* Final Assessment & Supplement Table */
+.review-sec{margin:40px 0 24px;padding:28px;background:var(--paper);border:1px solid var(--line);border-top:5px solid var(--accent);border-radius:12px}
+.review-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:18px 0 24px}
+.rev-card{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:16px}
+.rev-card h3{font-size:17px;color:var(--accent);margin-bottom:7px}
+.rev-card p{margin:0;font-size:14.5px;line-height:1.72}
+
+.errata-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--bg)}
+.errata-tbl{width:100%;border-collapse:collapse;font-size:14px;line-height:1.68;min-width:680px}
+.errata-tbl th{background:var(--panel);text-align:left;padding:10px 14px;font-family:"Noto Serif TC",serif;font-size:14.5px;border-bottom:2px solid var(--line)}
+.errata-tbl td{padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+.errata-tbl tr:last-child td{border-bottom:none}
+.errata-tbl td:first-child{font-weight:700;color:var(--rail);white-space:nowrap}
+.errata-tbl td:nth-child(2){color:var(--mute)}
+.errata-tbl td:nth-child(3) b{color:var(--accent)}
+
+footer{max-width:1120px;margin:20px auto 36px;padding:18px max(4vw,18px) 10px;border-top:1px solid var(--line);color:var(--mute);font-size:14px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 18px}
+
+/* Lightbox */
+#lb{position:fixed;inset:0;z-index:40;background:rgba(12,10,8,.94);display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px}
+#lb.on{display:flex}
+#lb img{max-width:100%;max-height:calc(100vh - 110px);object-fit:contain;border-radius:6px}
+#lb .bar{display:flex;gap:12px;align-items:center;color:#eee;margin-top:12px;font-size:15px;max-width:920px;text-align:center}
+#lb button{min-width:44px;min-height:44px;border-radius:22px;border:1px solid #555;background:#222;color:#fff;font-size:18px;cursor:pointer;flex:none}
+#lb button:hover{background:#333}
+
+@media(max-width:880px){
+  .clip-grid,.cmp-grid,.split-lr,.split-rl,.faction-grid,.diptych,.triptych,.era-grid,.review-grid{grid-template-columns:1fr;gap:18px}
+}
+@media print{
+  .top-bar,.rail-nav,#lb,.st-yt{display:none!important}
+  body{background:#fff;color:#111}
+}
+</style>
+</head>
+<body>
+
+<nav class="top-bar" aria-label="版本切換">
+  <a class="brand" href="index.html">台鐵華山車站・華山貨運站・走讀筆記</a>
+  <div class="nav-pills">
+    <a class="pill active" href="index.html" aria-current="page">敘事版・8 章節筆記與點評</a>
+    <a class="pill" href="../huashan-freight-station-archive/index.html">檢索版・10 站完整逐字資料庫 →</a>
+    <button class="pill" id="themeBtn" type="button" title="切換亮色／暗色模式">◐ 亮暗切換</button>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="ph">
+    <img src="images/shot_04_04m30s.jpg" alt="1937 年落成的華山車站舊站房正面立面">
+    <div class="tx">
+      <p class="kick">2013/10/12 台灣歷史資源經理學會・鐵道沿線產業遺產實地導覽</p>
+      <h1>消失的臺北貨運心臟：跟著俞秋苓老師走進 1937 華山貨運站</h1>
+      <p>從民國 55 年日薪 18 元的臺灣書店暑期工讀，一路做到民國 75 年 7 月 25 日最後一批關門撤離。跟著親歷華山貨運站黃金二十年的臺鐵老兵俞秋苓老師，在僅存的 1937 年白色舊站房與長條月台遺構間，重現 11 間倉庫、300 輛黃色萬國牌卡車、盜賣黃豆弊案、白色恐怖深夜戒備與直通酒廠的葡萄支線。</p>
+    </div>
+  </div>
+  <div class="meta">
+    <span><b>主講人</b> 俞秋苓老師（原臺鐵臺北貨運服務所員工・臺鐵文化志工隊推手）</span>
+    <span><b>實拍日期</b> 2013 年 10 月 12 日（六）</span>
+    <span><b>影片全長</b> 47:51（2,871 秒）</span>
+    <span><b>實走範圍</b> 華山舊站房（北平東路）→ 櫛形貨運月台與大草原 → 市民大道與原臺北第一酒廠北側 → 往建國啤酒廠</span>
+    <span><b>原片連結</b> <a href="https://www.youtube.com/watch?v=l-XIPwU4g3k" target="_blank" rel="noopener">YouTube 完整紀錄 ↗</a></span>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="intro-band">
+    <p>站在今天林森北路與北平東路口的「華山大草原」邊緣，放眼望去是一片綠油油的草皮、慢跑道，以及一棟顯得有些孤單的白色兩層樓老房子。若沒有親身在這裡打拚過的人指路，誰能想像這片空曠草地，曾經是全臺北最繁忙、擁有超過 30 條股道、日夜轟隆作響的 <strong>華山貨運站</strong>？</p>
+    <p>2013 年秋天的這場走讀，由台灣歷史資源經理學會邀請 <strong>俞秋苓老師（俞姐）</strong> 領路。她從民國 55 年（1966）進入臺北貨運服務所，直到民國 75 年（1986）7 月 21 日廢站後四天、7 月 25 日才最後一批撤離。48 分鐘裡，她手捧一張張泛黃的信陽街總所、萬國牌卡車與零擔月台老照片，甚至高舉一枚貨真價實的臺鐵紅色「破損品車牌」，把冰冷的鐵道貨運史講得有血有肉——既有大時代的 <strong>盜賣黃豆弊案</strong> 與 <strong>青島東路軍法處深夜押送綠島</strong>，也有押運葡萄偷吃、17 秒乾掉一瓶台啤、阿宅 80 元神手理髮廳與農曆五月十三吃十幾攤辦桌的庶民煙火。本篇筆記完整整理八大章節，並結合 <strong>2020 年舊站房登錄歷史建築</strong> 與不義遺址等最新文史核對，作為日後實地帶團的深度教案。</p>
+  </section>
+
+  <!-- THREE HIGHLIGHTS -->
+  <section class="fleeting">
+    <div class="sec-head">
+      <h2>三個最難忘的現場亮點</h2>
+      <p>褪去大草原的寧靜表象，每塊水泥地坪底下都藏著鮮活的鐵道江湖與時代烙印</p>
+    </div>
+    <div class="clip-grid">
+      <article class="clip">
+        <span class="clip-tag">亮點 01・老照片與實物重現</span>
+        <h3>高舉紅色「破損品」貨牌與黃色萬國牌車隊</h3>
+        <p>俞姐不只是空口追憶，而是把 <b>信陽街 8 號總所、4 號零擔發送月台、300 輛黃色萬國牌卡車</b> 老照片帶回現場對照，更舉起真實的臺鐵 <b>紅色「破損品」車牌</b>，搭配鐵絲插銷與刻著「華山」兩字的鉛封工序，讓聽眾一秒看懂昔日貨運如何做到 20 年零錯件。</p>
+      </article>
+      <article class="clip r">
+        <span class="clip-tag">亮點 02・雙面記憶的交會</span>
+        <h3>一邊押運甜葡萄，一邊目睹高牆押送綠島</h3>
+        <p>同一座華山貨運站，白天是年輕女職員跳上貨車進第一酒廠大啖 <b>紅白葡萄與阿嬤紅肉李</b> 的青春記憶；入夜加班時，卻得親眼看著後方 <b>喜來登原址（軍法處高牆）</b> 湧出持槍軍人戒備，將政治受難者從此處送上貨車押往綠島。</p>
+      </article>
+      <article class="clip g">
+        <span class="clip-tag">亮點 03・庶民江湖的溫度</span>
+        <h3>挑擔工會、80 元阿宅理髮廳與五月十三辦桌</h3>
+        <p>在 11 間倉庫與 30 條股道之間，交織著福州 <b>挑擔工會</b> 在馬路收「裝卸保護費」、<b>阿宅師傅</b> 三十年不漲價只收 80 元的神手藝、老兵牛肉麵攤與福州乾麵巷弄，以及 <b>農曆五月十三</b> 承攬商為求「車皮」逼著臺鐵人連吃十幾攤的熱鬧江湖。</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ROUTE COMPARISON -->
+  <section class="route-cmp">
+    <div class="sec-head">
+      <h2>1937–1986 華山貨運站昔日格局 vs. 今日實走動線對照</h2>
+      <p>從 5 公頃密佈股道的貨運樞紐，轉身為大草原、歷史建築與文創綠帶</p>
+    </div>
+    <div class="cmp-grid">
+      <div class="compare-col planned">
+        <h3>昔日華山貨運站核心配置（1937–1986） <small>5 公頃餘・逾 30 條股道</small></h3>
+        <div class="route-flow">
+          <span class="rf-node rail">臺北貨運服務所（街角）</span>
+          <span class="rf-node hit">11 間兩層倉庫（水泥／米／洋酒）</span>
+          <span class="rf-node hit">白色兩層站房（站長室）</span>
+          <span class="rf-node">副站長宿舍與阿宅理髮廳</span>
+          <span class="rf-node hit">4 座有棚櫛形月台（零擔／整車）</span>
+          <span class="rf-node">防空洞・跨軌地下道與鐵橋</span>
+          <span class="rf-node rail">水塔與 30+ 股道調車場</span>
+          <span class="rf-node hit">酒廠／菸廠／北廠／兵工廠支線</span>
+        </div>
+        <p class="cmp-note">倉庫採「雙面裝卸」設計：後側緊鄰鐵軌由火車卸貨，外側臨北平東路供 300 輛黃色萬國牌卡車與板車載運；員工因場區過大，上班巡查得騎腳踏車。</p>
+      </div>
+      <div class="compare-col actual">
+        <h3>今日實走與 2026 帶團動線 <small>全程平緩好走・約 50–60 分鐘</small></h3>
+        <div class="route-flow">
+          <span class="rf-node hit">北平東路舊站房（2020 歷史建築）</span>
+          <span class="rf-node">林森北路／喜來登遠眺（不義遺址）</span>
+          <span class="rf-node hit">華山貨運站殘存櫛形月台</span>
+          <span class="rf-node rail">華山大草原（原 30 條股道）</span>
+          <span class="rf-node">市民大道高架橋下廊帶</span>
+          <span class="rf-node hit">華山 1914 北側草地與老煙囪</span>
+          <span class="rf-node rail">延伸至建國啤酒廠</span>
+        </div>
+        <p class="cmp-note">2020 年 3 月舊站房正式登錄臺北市「歷史建築」，鄰近區域亦納入「華山司法園區」開發規劃；實地帶團可從捷運善導寺站出發，終點銜接華山 1914 或建國啤酒廠。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- STICKY NAV -->
+  <nav class="rail-nav" aria-label="章節快速導覽">
+    <span class="rn-lbl">章節直達</span>
+    <a href="#ch1"><span>01</span>1937 樺山驛與樺山資紀</a>
+    <a href="#ch2"><span>02</span>臺灣書店與貨運服務總所</a>
+    <a href="#ch3"><span>03</span>11 間倉庫與挑擔工會</a>
+    <a href="#ch4"><span>04</span>萬國牌卡車與酒廠吃葡萄</a>
+    <a href="#ch5"><span>05</span>軍法處押送與零擔月台</a>
+    <a href="#ch6"><span>06</span>盜賣黃豆弊案與貨運興衰</a>
+    <a href="#ch7"><span>07</span>破損品貨牌、阿宅與牛肉麵</a>
+    <a href="#ch8"><span>08</span>實走月台支線與客家鐵道魂</a>
+  </nav>
+
+  <!-- CHAPTER 01 -->
+  <section class="station" id="ch1">
+    <div class="st-head">
+      <span class="st-num">CH 01</span>
+      <span class="st-time">00:00 – 04:22</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=l-XIPwU4g3k&t=0s" target="_blank" rel="noopener">▶ 從 00:00 觀看</a>
+      <span class="st-tag">車站緣起</span>
+      <span class="st-tag riv">人物典故</span>
+    </div>
+    <h3>1937 樺山驛：客貨分離的誕生與臺灣第一任總督樺山資紀</h3>
+    <div class="split-lr">
+      <div class="prose">
+        <p>走讀在華山舊站房前的彩色地磚廣場展開，學員們席地圍坐，背後是大榕樹盤錯的氣根與白色兩層樓老建築。俞秋苓老師開口第一句，便把時間拉回華山最心碎的那一週：「<strong>7 月 21 號結束，我是 7 月 25 號離開</strong>。」民國 75 年（1986）華山撤站後，貨運業務遷往南港並成立「糧倉中心」，如今連南港那處也已消失。</p>
+        <p>她接著鋪陳 1930 年代的日治交通大藍圖：1935 年先在松山建了專門修理蒸汽火車的 <strong>臺北機廠</strong>，緊接著在 <strong>1937 年</strong> 興建華山車站。當時第二代臺北車站原本只規劃容納臺北市 60 萬人口，卻因大稻埕南北貨商業大爆發而飽和，加上日軍在華南戰事的國防運輸考量，遂在臺北車站東側找了這塊 <strong>五公頃多</strong> 的腹地，正式實施「客貨分離」，並在臺北站與華山站之間設立調車場負責編組調度。</p>
+        <p>至於「華山」原名「<strong>樺山</strong>」，則是為了紀念臺灣第一任總督 <strong>樺山資紀</strong>。俞姐講起這位薩摩鹿兒島出身的總督眉飛色舞：他自幼過繼樺山家為養子，天生懷抱海洋性格，小時候每天用鹽水刷牙，立志將來要征服太平洋對岸的美國！後來官拜海軍大將，雖只在臺灣待了約 13 個月（1922 年逝世），卻力主興建 <strong>基隆港</strong>，為北臺灣海陸聯運奠下根基。</p>
+      </div>
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_01_00m02s.jpg" data-cap="00:02｜華山貨運站舊站房前，學員席地圍坐聆聽俞秋苓老師開場，身後老榕氣根與 1937 年站房見證歲月。">
+          <img src="images/shot_01_00m02s.jpg" alt="華山舊站房前開場實景">
+        </button>
+        <figcaption><b>00:02</b> 俞秋苓老師在華山舊站房廣場開場，親述 1986 年撤站記憶與 1937 年樺山驛建置脈絡。</figcaption>
+      </figure>
+    </div>
+    <div class="diptych">
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_03_02m00s.jpg" data-cap="02:00｜站房廣場全景，後方白色建築即 1937 年落成、今日碩果僅存的華山貨運站舊站房。">
+          <img src="images/shot_03_02m00s.jpg" alt="華山舊站房廣場全景">
+        </button>
+        <figcaption><b>02:00</b> 廣場後方碩果僅存的 1937 年白色舊站房，昔日二樓為站長室、一樓為站員辦公室。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_04_04m30s.jpg" data-cap="04:30｜華山車站舊站房正面立面特寫，呈現 1930 年代簡潔不對稱的現代主義風格。">
+          <img src="images/shot_04_04m30s.jpg" alt="華山舊站房立面特寫">
+        </button>
+        <figcaption><b>04:30</b> 舊站房採 1930 年代現代主義表現手法，一樓原貼溝狀面磚、二樓白灰粉刷，2020 年登錄為歷史建築。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">走讀補註與點評・CH 01</div>
+      <ul>
+        <li><b>精確建站與改名年份：</b>樺山貨物驛於 <b>1937 年（昭和 12 年）12 月 1 日</b> 正式啟用，取代臺北驛的貨運機能；戰後於 <b>1949 年（民國 38 年）5 月 1 日</b> 改稱「華山車站（華山貨運站）」；<b>1986 年（民國 75 年）7 月 21 日</b> 配合臺北鐵路地下化專案正式裁撤，貨運轉移至南港貨運站。</li>
+        <li><b>關於第二代臺北車站與都市計畫：</b>1932 年「臺北市區計畫」確實以容納 60 萬人口為目標；1937 年新建樺山驛，緊接著 1939–1940 年才改建第三代臺北車站（現代主義新站）。老師口述將 1937 年當時仍在運作的「第二代臺北車站（1901 年建）」與 60 萬都市計畫並談，時代脈絡基本吻合。</li>
+        <li><b>2026 帶團提示：</b>眼前的舊站房（北平東路 30-10 號）在影片拍攝的 2013 年仍無文資身分、牆面畫著社區彩繪；歷經民間搶救，終於在 <b>2020 年 3 月 25 日</b> 正式登錄為臺北市「歷史建築」。帶團開場最適合站在舊站房前大樹樹蔭下，先指認建築外觀再展開老照片對照。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CHAPTER 02 -->
+  <section class="station" id="ch2">
+    <div class="st-head">
+      <span class="st-num">CH 02</span>
+      <span class="st-time">04:22 – 07:50</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=l-XIPwU4g3k&t=262s" target="_blank" rel="noopener">▶ 從 04:22 觀看</a>
+      <span class="st-tag riv">貨運服務總所</span>
+      <span class="st-tag">老照片對照</span>
+    </div>
+    <h3>日薪 18 元的臺灣書店起步：信陽街 8 號與 299 間倉庫帝國</h3>
+    <div class="split-rl">
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_06_06m28s.jpg" data-cap="06:30｜俞秋苓老師高舉黑白老照片，展示昔日位於信陽街 8 號的「臺鐵貨運服務總所」總部大樓。">
+          <img src="images/shot_06_06m28s.jpg" alt="信陽街8號貨運服務總所老照片">
+        </button>
+        <figcaption><b>06:30</b> 老師高舉信陽街 8 號「貨運服務總所」黑白老照片，該處搬遷至臺北車站後售出，現為郵局。</figcaption>
+      </figure>
+      <div class="prose">
+        <p>這一段（04:08–06:50）在自動字幕中幾乎完全漏失，卻是俞秋苓老師最動人的個人職人起點。民國 55 年（1966），年輕的她來到華山接下的第一份暑期工讀，是幫「<strong>臺灣書店</strong>」（即國立編譯館教科書發行單位）依年級分裝國文、歷史、地理課本，打包送上火車發往全臺各校。「那時候一天工資 <strong>18 塊錢</strong>，十天發一次薪水，我覺得自己好富有！」因為她做事特別認真，暑假結束便獲公家機關留用，從此踏進 <strong>臺鐵貨運服務總所</strong>。</p>
+        <p>她一口氣舉起兩張壓箱寶老照片，替學員科普臺鐵兩大附屬事業單位：大家熟知賣鐵路便當的叫「<strong>餐旅服務總所</strong>」（民國 38 年 10 月成立），而她所屬的「<strong>貨運服務總所</strong>」成立得更早（民國 38 年 2 月 1 日），總部原設於 <strong>信陽街 8 號</strong>（今郵局）。戰後貨運總所一口氣接收日治時期貨運承攬業（日本通運等）多達 <strong>299 間沿線倉庫</strong>、貨車與卡車，規模大到連當年的臺汽公司（公路客運）早年都歸鐵路局管轄，後來無力兼管才分家出去。</p>
+        <p>說到這裡，俞姐忍不住補上一句老鐵路人的真心話：「照理講，鐵路在大陸時期是跟交通部平行的『鐵道部』，到臺灣來竟然變成三級單位，很奇怪！」語畢再舉起「<strong>臺北貨運服務所（Taipei Branch Office）</strong>」彩色老照片，指向身後加油站對面的街角——那裡，正是她奉獻二十年青春的辦公室原址。</p>
+      </div>
+    </div>
+    <div class="diptych">
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_07_07m30s.jpg" data-cap="07:27｜老師展示「臺北貨運服務所（Taipei Branch Office）」彩色老照片，原址位於加油站對面轉角，今已拆除。">
+          <img src="images/shot_07_07m30s.jpg" alt="臺北貨運服務所老照片">
+        </button>
+        <figcaption><b>07:27</b> 「臺北貨運服務所」彩色老照片，見證民國 50–70 年代全臺最大公營貨運分所的門面。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_05_05m00s.jpg" data-cap="05:00｜今日華山貨運站殘存月台與北平東路高樓林立的街景，與老照片裡的低矮倉庫形成強烈對比。">
+          <img src="images/shot_05_05m00s.jpg" alt="華山月台與周邊街景">
+        </button>
+        <figcaption><b>05:00</b> 今日高樓環伺的華山舊站區，昔日四周盡是兩層倉庫與三層木造建築。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">走讀補註與點評・CH 02</div>
+      <ul>
+        <li><b>貨運總所與餐旅總所成立脈絡：</b>臺鐵貨運服務總所確於 <b>民國 38 年（1949）2 月 1 日</b> 改組成立，前身為戰後接收「臺灣通運株式會社（原日本通運在臺體系）」所組建的鐵路貨運承攬機構；餐旅服務總所則於同年成立。</li>
+        <li><b>關於「臺汽原屬鐵路局」的精確史實：</b>日治時期臺灣總督府「交通局鐵道部」確曾兼管官營巴士（局營自動車）；1945 年戰後初期由臺鐵接收，至 <b>1946 年 8 月</b> 才正式移交新成立的「臺灣省公路局」（後於 1980 年改組為臺灣汽車客運公司，即臺汽）。老師的記憶點出戰後初期鐵公路曾同源的珍貴歷史。</li>
+        <li><b>關於「三級單位」與公司化現況：</b>2013 年時臺鐵仍隸屬交通部（原為省屬、精省後改隸交通部，為四級／三級行政機關）；至 <b>2024 年 1 月 1 日</b> 臺鐵正式改制為「國營臺灣鐵路股份有限公司」，帶團時可順勢銜接這個跨越十年的體制變遷。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CHAPTER 03 -->
+  <section class="station" id="ch3">
+    <div class="st-head">
+      <span class="st-num">CH 03</span>
+      <span class="st-time">07:51 – 11:18</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=l-XIPwU4g3k&t=471s" target="_blank" rel="noopener">▶ 從 07:51 觀看</a>
+      <span class="st-tag">大宗物資</span>
+      <span class="st-tag amb">碼頭江湖</span>
+    </div>
+    <h3>11 間倉庫的民生版圖：三大水泥、大中小口配給米與「挑擔工會」</h3>
+    <div class="split-lr">
+      <div class="prose">
+        <p>老師伸手往站房側邊一揮，替大家在空地上「蓋」回一整排 <strong>11 間兩層樓貨運倉庫</strong>，馬路對面則是一長排三層樓木造建築——「我前幾天一來看怎麼都沒半間了，只剩下這一間（舊站房）！」她細數這 11 間倉庫的精準分工，簡直就是戰後臺灣民生經濟的縮影：</p>
+      </div>
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_08_08m30s.jpg" data-cap="08:30｜俞秋苓老師伸手指認昔日 11 間兩層樓貨運倉庫與馬路對面三層樓木造房舍的相對位置。">
+          <img src="images/shot_08_08m30s.jpg" alt="指認11間倉庫位置">
+        </button>
+        <figcaption><b>08:30</b> 老師在現場指認 11 間兩層倉庫方位，昔日水泥、配給米與洋菸酒依序排開。</figcaption>
+      </figure>
+    </div>
+    <div class="faction-grid">
+      <div class="faction">
+        <h4>第 1–2 倉｜三大水泥戰國時代</h4>
+        <p>十大建設前夕需求暴增，倉庫堆滿 <b>洋房牌（亞洲水泥）、環球水泥</b> 與辜家 <b>台灣水泥</b>，三強激烈競爭；台泥的辦公室就設在華山正對面。</p>
+      </div>
+      <div class="faction b">
+        <h4>第 3–5 倉以後｜糧食局配給米</h4>
+        <p>公教人員實物配給年代，依家庭成員年齡分 <b>大口、中口、小口</b> 計算配給斤數，滿倉皆是糧食局撥發的公糧白米。</p>
+      </div>
+      <div class="faction g">
+        <h4>最末倉庫｜管制洋菸酒與省議員</h4>
+        <p>存放高度管制的洋菸酒。老師印象深刻當年省議員權勢極大，提及黨外名將 <b>黃玉嬌</b> 與日本清酒 <b>月桂冠</b> 倉庫經營往事。</p>
+      </div>
+    </div>
+    <div class="prose">
+      <p>除了滿倉物資，華山更是一座數百名壯丁雲集的勞力密集重鎮。工人們肩扛宛如人力牛車的「板車」拉貨，而倉庫外側的馬路三不管地帶，更活躍著由來臺福州人組成的「<strong>挑擔工會</strong>」——名義上可提供人力、收取裝卸費，實務上卻常不必出工、形同在馬路邊收「<strong>保護費</strong>」，生動呈現戒嚴時期都會貨運場站的底層江湖。</p>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">走讀補註與點評・CH 03</div>
+      <ul>
+        <li><b>「洋房牌水泥」品牌核對：</b>洋房牌水泥為 <b>亞洲水泥</b>（遠東集團徐有庠創辦）的經典註冊商標，與辜家 <b>台灣水泥（品牌牌）</b>、<b>環球水泥</b> 並列戰後臺灣水泥業巨頭。</li>
+        <li><b>關於「黃玉嬌經營月桂冠與倉庫」之平衡點評：</b>黃玉嬌（1919–2009）為桃園知名黨外女性政治人物、第六屆臺灣省議員，早年確實曾從商並代理／經營洋酒相關生意，在議會亦常質詢公賣局與菸酒專賣；惟老師口述「整個倉庫幾乎都是他們在經營」屬個人主觀印象與記憶，帶團轉述時建議以「見證當時省議員權勢與公賣管制時代背景」為宜，避免直接定性為特定人物壟斷。</li>
+        <li><b>「挑擔工會」的歷史背景：</b>戰後臺北火車站、華山貨運站與萬華周邊確實聚集大量以搬運、理髮、麵食為業的福州同鄉群體，形成具地域凝聚力的搬運工會（挑夫／板車工會），在法制未健全年代兼具互助與地盤收費色彩。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CHAPTER 04 -->
+  <section class="station" id="ch4">
+    <div class="st-head">
+      <span class="st-num">CH 04</span>
+      <span class="st-time">11:18 – 15:24</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=l-XIPwU4g3k&t=678s" target="_blank" rel="noopener">▶ 從 11:18 觀看</a>
+      <span class="st-tag">萬國牌卡車</span>
+      <span class="st-tag riv">酒廠押運</span>
+    </div>
+    <h3>300 輛黃色「萬國牌」戰車卡車、草繩綁酒與押運吃葡萄</h3>
+    <div class="split-rl">
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_09_11m58s.jpg" data-cap="11:58｜老照片特寫：臺鐵貨運服務總所黃色「萬國牌（International）」大卡車車頭（車號 01-3350）與載滿酒箱的車隊。">
+          <img src="images/shot_09_11m58s.jpg" alt="萬國牌黃色大卡車老照片">
+        </button>
+        <figcaption><b>11:58</b> 全省 300 輛的黃色「萬國牌」美國大卡車，厚實車頭宛如戰車，跑遍全臺酒廠與菸廠。</figcaption>
+      </figure>
+      <div class="prose">
+        <p>翻到下一張老照片，一輛漆著鮮明鵝黃色、車頭厚重如裝甲戰車的美國大卡車躍然眼前。俞姐得意地稱貨運服務總所是「全省最大的貨運公司」：民國五、六十年代配合政府政策，一口氣引進 <strong>300 輛美國「萬國牌（International）」卡車</strong>，專跑華山與全臺各酒廠、菸廠的原料與成品運輸。</p>
+        <p>在塑膠酒筐尚未問世的年代，所有酒瓶都得靠「<strong>草繩</strong>」一圈圈手工綁成一打，最後再打活結套牢。那個年代講究男女一視同仁，年輕女職員照樣得苦練綁草繩、俐落跳上高高的卡車車斗點貨押運！不過辛苦歸辛苦，夏天卻藏著最讓她們雀躍的「職涯小確幸」：鄰近的 <strong>臺北第一酒廠（今華山 1914）</strong> 釀造葡萄酒與李子酒，押運紅白葡萄與酸甜多汁的「<strong>阿嬤紅肉李</strong>」進廠時，坐在滿車水果上邊看風景邊吃幾顆，廠員也笑著睜一隻眼閉一隻眼。</p>
+        <p>至於不能吃的水泥倉，也有一套圈內才懂的「<strong>地腳品</strong>」文化：每包 50 公斤的紙袋水泥運送途中難免破損，十包破兩包重新改裝成每包 48 公斤，多出的零散水泥便成為倉庫管理員的補貼福利；彼時臺北營建業大興，買家得先搶購「<strong>水泥單</strong>」，半夜三更卡車還在華山大排長龍等提貨。</p>
+      </div>
+    </div>
+    <div class="diptych">
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_10_12m30s.jpg" data-cap="12:30｜老師手持老照片講述塑膠筐出現前，連女職員都要練習用草繩把酒瓶一打一打綁起來。">
+          <img src="images/shot_10_12m30s.jpg" alt="講解草繩綁酒瓶往事">
+        </button>
+        <figcaption><b>12:30</b> 塑膠筐出現前的「草繩綁酒」手藝，是老華山人共同的肌肉記憶。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_11_14m30s.jpg" data-cap="14:30｜俞姐笑談押運紅白葡萄、阿嬤紅肉李與水泥倉「地腳品」的職場趣聞。">
+          <img src="images/shot_11_14m30s.jpg" alt="笑談押運葡萄與地腳品">
+        </button>
+        <figcaption><b>14:30</b> 從吃葡萄到水泥「地腳品」，俞姐用生活細節把枯燥的貨運倉管講得妙趣橫生。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">走讀補註與點評・CH 04</div>
+      <ul>
+        <li><b>「萬國牌」卡車真身：</b>即美國 <b>International Harvester（萬國收割機公司，今 Navistar）</b> 生產的長車頭重型柴油卡車（如 Loadstar／Fleetstar 系列），因車頭飾條與商標常譯作「萬國牌」，是美援與戰後臺灣公營機關（臺鐵貨運總所、臺糖、林務局）常見的經典重車。</li>
+        <li><b>臺北第一酒廠（今華山 1914）的水果酒時代：</b>戰後公賣局臺北酒廠（1975 年改稱臺北酒廠，昔稱第一酒廠）確實以米酒、紅露酒與各式水果酒（葡萄酒、烏梅酒、荔枝酒、鳳梨酒、李子酒）聞名，直到 <b>1987 年</b> 才遷廠至桃園龜山（林口酒廠）。</li>
+        <li><b>關於「50 公斤改裝 48 公斤」的時代觀點：</b>今日眼光看來將破損水泥減重改裝似有爭議，但在 1960–70 年代紙袋包裝損耗率高、物資緊缺的公營倉儲環境下，「地腳品」屬當時業界默許的耗損折抵慣例；帶團分享時可作為「戰後物資管制與倉儲制度演進」的珍貴口述史料。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CHAPTER 05 -->
+  <section class="station" id="ch5">
+    <div class="st-head">
+      <span class="st-num">CH 05</span>
+      <span class="st-time">15:24 – 18:06</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=l-XIPwU4g3k&t=924s" target="_blank" rel="noopener">▶ 從 15:24 觀看</a>
+      <span class="st-tag">不義遺址</span>
+      <span class="st-tag riv">零擔月台</span>
+    </div>
+    <h3>高牆後的深夜戒備：軍法處押送綠島、雙十閱兵與 4 號零擔月台</h3>
+    <div class="split-lr">
+      <div class="prose">
+        <p>話題一轉，空氣頓時凝重起來。俞姐請大家回頭望向西南方的 <strong>臺北喜來登大飯店</strong>——在那座五星級飯店蓋起來之前，是一堵冰冷的高牆，裡頭正是戒嚴時期令全臺聞之色變的「<strong>軍法處（青島東路軍法處看守所）</strong>」。</p>
+        <p>「我們常常加班，如果他們有犯人要運輸到綠島，這邊就會出現非常多持槍警戒的軍人！」因為通道大門就從華山這邊銜接進來，老員工只要見到全場戒備森嚴，心裡便明白「今晚又有特殊的人物要過去」。除了這段沉重的人權記憶，每年 <strong>雙十節閱兵</strong> 前一週，全臺調來的槍砲裝甲也全數卸在華山，大批官兵直接在月台間的車道席地休息，半夜三更在場區裡演練踢正步。</p>
+        <p>接著她舉起一張色彩飽滿的老照片，上頭清楚印著「<strong>4 零擔發送</strong>」與「<strong>零擔到達</strong>」的高聳雨棚招牌，一輛黃色萬國牌卡車正停在月台邊。她解釋，「零擔」沿用自日治時期，指個人零碎託運的一件或十件貨物，對照大貨主包車的「整車」，華山共有發送與到達四大月台，依目的地縣市整齊排開、掛上貨主名牌。她自豪地說，自己在華山待了二十年，從沒聽過貨件寄錯或遺失——頂多過節的柚子太好吃，十顆偶爾少掉一兩顆！</p>
+      </div>
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_13_17m02s.jpg" data-cap="17:02｜珍貴老照片特寫：清晰可見「4 零擔發送」與「零擔到達」有棚月台招牌及黃色萬國牌卡車裝卸實景。">
+          <img src="images/shot_13_17m02s.jpg" alt="4號零擔發送月台老照片">
+        </button>
+        <figcaption><b>17:02</b> 珍貴老照片重現華山「4 零擔發送」有棚月台與黃色卡車，今人站立的空地昔日全有屋頂覆蓋。</figcaption>
+      </figure>
+    </div>
+    <figure class="fig pano-fig">
+      <button type="button" data-lb="images/shot_12_16m00s.jpg" data-cap="16:00｜站房廣場聽講全景，老師講述昔日鄰近軍法處高牆、深夜押送政治犯前往綠島的森嚴警戒。">
+        <img src="images/shot_12_16m00s.jpg" alt="講述軍法處與押送綠島歷史">
+      </button>
+      <figcaption><b>16:00</b> 學員在廣場聆聽華山貨運站鮮為人知的白色恐怖「不義遺址」與雙十閱兵駐軍記憶。</figcaption>
+    </figure>
+    <div class="fact-box">
+      <div class="fb-head">走讀補註與點評・CH 05</div>
+      <ul>
+        <li><b>國家人權博物館認定「不義遺址」：</b>華山貨運站正是白色恐怖時期關鍵的 <b>「不義遺址」</b>。1950 年代起，被關押於青島東路 3 號臺灣省保安司令部軍法處看守所（今喜來登大飯店一帶）的政治受難者（包含作家楊逵等），在判刑確定後，常於凌晨被手銬串連步行至此，登上密不透風的貨運悶罐車運往基隆港或高雄港，再搭登陸艦移送綠島「新生訓導處」。</li>
+        <li><b>口述史的極高價值：</b>多數白色恐怖文獻出自受難者視角，俞秋苓老師的這段回憶則是極為罕見的 <b>「臺鐵基層旁觀者證言」</b>，印證了當年軍警封鎖場區與夜間秘密押運的歷史現場。</li>
+        <li><b>帶團建議：</b>在此站可面向忠孝東路／林森南路方向指出喜來登位置，用「走路不到五分鐘的距離」讓學員具體感受軍法處與華山貨運站之間的空間關係，張力極強。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CHAPTER 06 -->
+  <section class="station" id="ch6">
+    <div class="st-head">
+      <span class="st-num">CH 06</span>
+      <span class="st-time">18:06 – 22:45</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=l-XIPwU4g3k&t=1086s" target="_blank" rel="noopener">▶ 從 18:06 觀看</a>
+      <span class="st-tag">重大弊案</span>
+      <span class="st-tag amb">產業轉折</span>
+    </div>
+    <h3>花生殼掉包黃金豆：震驚全台的「盜豆案」與貨運總所興衰</h3>
+    <div class="split-rl">
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_14_19m00s.jpg" data-cap="19:00｜俞秋苓老師神情嚴肅講述民國 53–55 年震驚全台的「臺鐵貨運總所盜賣黃豆弊案」。">
+          <img src="images/shot_14_19m00s.jpg" alt="講述盜賣黃豆弊案">
+        </button>
+        <figcaption><b>19:00</b> 老師娓娓道來民國 53–55 年震驚政壇的「黃豆案」，以及連帶毀掉一個家庭的悲劇。</figcaption>
+      </figure>
+      <div class="prose">
+        <p>聊完溫馨日常，俞姐突然拋出一樁震驚戰後臺灣政壇的滔天大案——民國 53、54 年間爆發的「<strong>黃豆案（盜豆案）</strong>」。當年製作沙拉油的進口黃豆屬於嚴格管制物資，身價貴如黃金。由於高雄倉庫爆滿，油廠轉租臺鐵貨運總所倉庫，竟與倉庫人員內外勾結，把數萬噸黃豆偷偷盜賣一空！為了應付查帳，他們甚至異想天開拿「<strong>花生殼</strong>」塞滿麻袋層層堆疊，糧食局人員來清點只算袋數沒拆袋檢查，直到東窗事發才舉國震驚。</p>
+        <p>這把火一路燒到最高層：時任臺鐵局長（<strong>徐人壽</strong>）黯然下台，貨運總所的 <strong>夏經理</strong> 下台入獄（夏經理的女兒後來進俞姐辦公室上班，因不堪家變重創竟精神失常），全案更牽連兩位立法委員、三位監察委員，共約 15 人遭判刑！最驚人的是，國家究責貨運總所監督不周，判賠 <strong>一億多元</strong>——這筆在 1960 年代堪稱天文數字的賠款，貨運總所竟然靠本業 <strong>分十年還清</strong>，足見當年臺鐵貨運有多賺錢。</p>
+      </div>
+    </div>
+    <div class="era-grid">
+      <div class="era-card">
+        <span>1949–1978</span>
+        <h4>黃金獨佔期</h4>
+        <p>接收 299 間倉庫＋300 輛黃色萬國牌卡車，包辦菸酒、水泥、糧食與軍公教福利品，十年還清一億盜豆賠款。</p>
+      </div>
+      <div class="era-card g">
+        <span>1978–1979</span>
+        <h4>中山高通車衝擊</h4>
+        <p>民國 68 年前後高速公路通車，門對門公路物流興起，廠商無須再經鐵路二次轉運，貨運量開始流失。</p>
+      </div>
+      <div class="era-card">
+        <span>1984（民國 73）</span>
+        <h4>勞基法墊高成本</h4>
+        <p>《勞動基準法》實施後勞工工資與人事成本大幅提高，勞力密集的貨運總所競爭力急遽下滑。</p>
+      </div>
+      <div class="era-card g">
+        <span>1986–今日</span>
+        <h4>預拌車取代袋裝</h4>
+        <p>現代水泥全面改用「混凝土預拌車」直達工地，華山站於 1986 年廢止，鐵路貨運正式退居配角。</p>
+      </div>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">走讀補註與點評・CH 06</div>
+      <ul>
+        <li><b>「盜豆案」史實精確核對：</b>該案名列戰後臺灣戒嚴時期「五大弊案」之一，案發於民國 53–54 年，<b>民國 55 年（1966）5 月</b> 全面引爆。實務上係中信局委託臺鐵貨運總所保管美援／進口黃豆，貨運總所因倉位不足「轉寄存」於大華、立人等民營油廠倉庫，遭油廠勾串盜賣總值逾 2.4 億元。時任臺鐵局長 <b>徐人壽</b>（1963–1966 在任）於 1966 年 5 月遭免職，同年 8 月檢調更史無前例拘捕涉案立委（徐君佩、姚廷芳、劉景健等）與監委（孫玉琳、于鎮洲、郝遇林等），震撼政壇。</li>
+        <li><b>高速公路通車年份微調：</b>中山高速公路於 <b>民國 67 年（1978）10 月 31 日</b> 全線通車（老師口述 68 年，相差僅兩個月），確實是臺鐵貨運由盛轉衰的最關鍵分水嶺。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CHAPTER 07 -->
+  <section class="station" id="ch7">
+    <div class="st-head">
+      <span class="st-num">CH 07</span>
+      <span class="st-time">22:45 – 32:50</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=l-XIPwU4g3k&t=1365s" target="_blank" rel="noopener">▶ 從 22:45 觀看</a>
+      <span class="st-tag">實物示範</span>
+      <span class="st-tag riv">庶民記憶</span>
+    </div>
+    <h3>紅色「破損品」貨牌、17 秒乾台啤、阿宅理髮廳與牛肉麵江湖</h3>
+    <div class="split-lr">
+      <div class="prose">
+        <p>俞姐從袋裡抽出一張鮮紅色的厚紙卡高高舉起——這是貨真價實的臺鐵「<strong>貨牌（車牌）</strong>」！貨牌分本色與紅色兩種，<strong>紅色代表「破損品（易碎品）」</strong>，插在貨車廂側邊，提醒調車員「匡噹」連掛時手下留情。說到最容易破的酒類，她笑得合不攏嘴：當年進公賣局酒廠洽公，對方不端茶水、直接奉上剛出廠最新鮮的冰涼生啤，有回她帶兩名男同事進廠，結果兩個大男生全喝倒、她根本拖不動！</p>
+        <p>當年空酒瓶退瓶值 4 元，一車裝 600 箱（每箱 20 瓶），打破就得賠公賣局；後來爭取到「<strong>5% 破損率</strong>」連酒在內，沒想到夏天太熱，司機工人索性把啤酒當飲料喝。她親眼看過一位司機在酒廠「啪」一聲開瓶，她趕快低頭看手錶——<strong>整整 17 秒乾掉一瓶 0.6 公升大瓶台啤</strong>，喝完順手還空瓶！她不忘幽默提醒：「啤酒可以洗豬腸，大家還是要節制一點。」</p>
+        <p>回到站區日常，舊站房旁曾有副站長宿舍與傳奇理髮師「<strong>阿宅</strong>」的理髮廳——三十年理過幾十萬個頭，不管什麼頭型臉型都能剪得服服貼貼，而且幾十年不漲價，最後仍只收 <strong>80 塊錢</strong>，無數老華山人退休後還專程回來找他剪髮。而對面原本狹窄的馬路曾是木材行、日式宿舍與退伍老兵擺攤賣 <strong>牛肉麵</strong>、巷子裡賣 <strong>福州乾麵</strong> 的美食戰區；最瘋狂的是每年 <strong>農曆五月十三拜拜</strong>，貨運承攬商為了拜託臺鐵多撥「車皮」，非得請職員一家家吃辦桌，吃兩家就撐破肚皮仍得赴十幾攤的約！</p>
+      </div>
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_15_23m02s.jpg" data-cap="23:00｜俞秋苓老師高舉臺鐵紅色「破損品（易碎品）」車牌實物，解說貨車調度防撞機制。">
+          <img src="images/shot_15_23m02s.jpg" alt="高舉紅色破損品貨牌">
+        </button>
+        <figcaption><b>23:00</b> 珍貴的紅色「破損品」貨牌實物，寫明起訖站與貨名，插掛於貨車廂外側。</figcaption>
+      </figure>
+    </div>
+    <div class="triptych">
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_16_25m30s.jpg" data-cap="25:30｜老師比劃當年看錶計時、司機 17 秒豪飲 0.6 公升台灣啤酒的生動畫面。">
+          <img src="images/shot_16_25m30s.jpg" alt="17秒喝完一瓶啤酒趣聞">
+        </button>
+        <figcaption><b>25:30</b> 「17 秒乾掉一瓶 0.6 公升台啤！」全場被俞姐生動的動作逗得哈哈大笑。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_18_27m30s.jpg" data-cap="27:30｜華山貨運站長條形月台遺構與北平東路街景，昔日這裡曾有防空洞、跨軌地下道與鐵橋。">
+          <img src="images/shot_18_27m30s.jpg" alt="長條形月台與北平東路">
+        </button>
+        <figcaption><b>27:30</b> 殘存月台與昔日車道，老師惋惜廢站後立法院、合署辦公大樓接連破局，卻早早拆光月台屋頂。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_20_31m00s.jpg" data-cap="31:00｜老師細數昔日對面木材行、老兵牛肉麵攤（後遷鐵路醫院後方）與福州乾麵巷弄。">
+          <img src="images/shot_20_31m00s.jpg" alt="細數牛肉麵與福州乾麵">
+        </button>
+        <figcaption><b>31:00</b> 華山周邊曾是老兵牛肉麵與福州乾麵發源地，也是老師當年每天早餐的美味記憶。</figcaption>
+      </figure>
+    </div>
+    <blockquote class="quote-box">
+      「我們當初搬走，一是火車地下化，二是說立法院要搬過來，臺鐵把地交給國有財產局；後來王建煊部長反對花大錢，不了了之，又說要蓋合署辦公廳，結果蓋去新莊！如果從 75 年到現在都沒計畫，當初幹嘛急著把月台拆掉？」
+      <cite>—— 俞秋苓老師（29:40–30:43），道出老鐵路人面對土地空轉與文資消逝的無奈</cite>
+    </blockquote>
+    <div class="fact-box">
+      <div class="fb-head">走讀補註與點評・CH 07</div>
+      <ul>
+        <li><b>「五月十三媽祖生」口誤更正：</b>農曆三月廿三才是媽祖聖誕；<b>農曆五月十三</b> 實為臺北最盛大的 <b>「大稻埕霞海城隍爺聖誕（五月十三人看人）」</b>！昔日臺北商行、承攬業逢五月十三迎城隍大拜拜大擺流水席宴客，俞姐一時口誤將城隍生說成媽祖生，帶團時務必順口導正。</li>
+        <li><b>立法院遷建與新莊合署辦公大樓史實：</b>1990 年代立法院確實曾規劃遷建華山車站舊址（時任財政部長 <b>王建煊</b> 於 1990–1992 年在任期間以預算過高強烈反對而擱置）；之後「中央合署辦公大樓」改落腳 <b>新北市新莊副都心</b>（2014 年啟用）。2018 年起行政院另核定於華山車站西側規劃「華山司法園區」（臺灣高等法院、臺北地方法院預定遷建地）。</li>
+        <li><b>牛肉麵攤遷徙線索：</b>老師提及路拓寬後被趕到「署立醫院（原臺北鐵路醫院，今臺大醫院北護分院／原鄭州路塔城街口一帶）後面與國稅局前」，正是老臺北著名的 <b>鄭州路牛肉麵街（後再遷洛陽街／塔城街）</b> 的歷史淵源！</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CHAPTER 08 -->
+  <section class="station" id="ch8">
+    <div class="st-head">
+      <span class="st-num">CH 08</span>
+      <span class="st-time">32:50 – 47:51</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=l-XIPwU4g3k&t=1970s" target="_blank" rel="noopener">▶ 從 32:50 觀看</a>
+      <span class="st-tag riv">實走股道</span>
+      <span class="st-tag">臺鐵群像</span>
+    </div>
+    <h3>實走月台與酒廠支線：活雞鴨零擔、「華山」鉛封與客家鐵道魂</h3>
+    <div class="split-rl">
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_21_33m00s.jpg" data-cap="33:00｜起身實走！俞秋苓老師帶隊踏上殘存貨運月台遺構，指出昔日四座零擔月台與股道走向。">
+          <img src="images/shot_21_33m00s.jpg" alt="實走華山貨運月台遺構">
+        </button>
+        <figcaption><b>33:00</b> 踏上僅存的水泥貨運月台，老師現場解說「後側火車卸貨、外側卡車裝貨」的雙面動線。</figcaption>
+      </figure>
+      <div class="prose">
+        <p>坐聽半小時後，隊伍終於起身實走！踩上僅存的長條形水泥月台，腳下這片如今開闊的草地與水泥坪，昔日密佈 30 餘條股道與蒸汽火車加水加煤的水塔，大到員工巡場都得 <strong>騎腳踏車</strong>。回應學員提問，俞姐確認從這裡延伸出的鐵路支線可一路串聯 <strong>第一酒廠、松山菸廠、臺北機廠</strong>，日治時期更基於國防考量直通 <strong>松山機場與四四兵工廠</strong>。過年過節的零擔月台最熱鬧，連鄉下寄上來的雞鴨都是「活的」，偶爾還會跑掉一隻引得全場大笑。</p>
+        <p>走進草地步道——也就是昔日貨物員巡車的路——她詳細拆解貨運防盜工序：貨車到站先抽走 <strong>車牌</strong> 登記，卸完換掛新牌，再以鐵絲穿過門閂插銷拿鉗子彎緊，最後壓上一枚刻著「<strong>華山</strong>」兩字的 <strong>鉛封（封籤）</strong> 捏死，外站一看便知出自華山。行經 <strong>市民大道高架橋</strong> 旁，她指出馬路底下全曾是設著欄杆的鐵軌，地下化消除中華商場十幾個平交道後，臺鐵把地面黃金路廊無償交給臺北市當橋當路，卻得自負盈虧扛下千億負債——「高鐵才 6 歲就虧四五千億，我們 126 歲還算還好啦！」她還不忘推銷當年剛上路的 <strong>普悠瑪號</strong>：「一節車廂八千萬、40 個位置，花幾百塊就能坐 <strong>一個兩百萬的椅子</strong>！」</p>
+        <p>最後一段路沿著原第一酒廠（華山 1914）北側綠地望向高聳的 <strong>酒廠老煙囪</strong>，一邊邁向下一站建國啤酒廠。俞姐揭開臺鐵職場的族群記憶：民國四五十年代，臺鐵員工高達 <strong>70% 是桃竹苗客家人</strong>（連 2013 年時任臺鐵局長范植谷也是客家人），全因 24 小時三班輪班過年無休太考驗耐力（她還笑談傳說中義賊廖添丁也是嫌鐵道工人太苦才不幹）。全線 13,000 名員工守護 224 座車站、日服 60 萬人次，低票價讓臺鐵賺不了錢，靠的正是這份「不管怎樣虧還是要做」的鐵道人骨氣。</p>
+      </div>
+    </div>
+    <div class="triptych">
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_24_35m00s.jpg" data-cap="35:00｜廣闊的舊貨場水泥地坪與市民大道高架橋，昔日密佈股道與分類零擔貨堆。">
+          <img src="images/shot_24_35m00s.jpg" alt="舊貨場水泥地坪與市民大道">
+        </button>
+        <figcaption><b>35:00</b> 腳下開闊的水泥舊貨場，昔日停滿貨車、員工巡場得騎腳踏車。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_26_38m00s.jpg" data-cap="38:00｜學員駐足聆聽貨物員抽換車牌、鐵絲鎖車與壓製「華山」鉛封（封籤）工序。">
+          <img src="images/shot_26_38m00s.jpg" alt="講解車牌與華山鉛封">
+        </button>
+        <figcaption><b>38:00</b> 貨物員抽牌、鐵絲彎鎖與「華山」鉛封，構成滴水不漏的鐵路貨運保全。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_31_44m00s.jpg" data-cap="44:00｜遠眺濃密樹林後高聳的華山酒廠老煙囪，昔日火車從後門進原料、黃色卡車從前門送酒到北市餐廳。">
+          <img src="images/shot_31_44m00s.jpg" alt="華山酒廠老煙囪">
+        </button>
+        <figcaption><b>44:00</b> 樹梢後方的第一酒廠老煙囪，見證「後門火車進料、前門卡車出貨」的黃金物流。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">走讀補註與點評・CH 08</div>
+      <ul>
+        <li><b>2013 年臺鐵數據與人物驗證：</b>2013 年恰逢劉銘傳 1887 年創設臺灣鐵路滿 <b>126 週年</b>；普悠瑪號（TEMU2000 型）於 2013 年 2 月正式營運，8 輛編組約 372 座（平均每節約 40–52 座），老師「一節八千萬、一個座位兩百萬」的趣味算法極具推廣效果。當時臺鐵局長確為苗栗客家人 <b>范植谷</b>（2007–2014 在任）。</li>
+        <li><b>廖添丁籍貫核對：</b>老師提及「義賊廖添丁也是客家人、做過鐵道工人」。史料記載廖添丁（1883–1909）出身臺中清水秀水庄（閩南泉州裔，非客家人），民間確有其年輕時曾於鐵道工地打零工／學打鐵之傳說，帶團引用時可註明為「鐵道界流傳的趣味軼聞」。</li>
+        <li><b>安全與收尾建議：</b>走過華山大草原至市民大道人行道一段，緊鄰高架橋車流噪音較大（影片後段風切與車聲明顯），實地帶團務必配戴導覽耳機（子母機），並可在華山 1914 北側大草坪樹蔭下停步遠眺老煙囪做總結，再依體力決定是否續行 5 分鐘銜接建國啤酒廠。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FINAL ASSESSMENT & ERRATA TABLE -->
+  <section class="review-sec" id="review">
+    <div class="sec-head">
+      <h2>走讀總評與口述內容核對表</h2>
+      <p>給日後帶團者的教案評估與 10 項精準文史核對</p>
+    </div>
+    <div class="review-grid">
+      <div class="rev-card">
+        <h3>不可替代的第一手職人視野</h3>
+        <p>俞秋苓老師親歷華山貨運站民國 55–75 年最後二十年，從草繩綁酒、萬國牌卡車、5% 破損率到華山鉛封，皆是書本找不到的活教材，搭配老照片與紅牌實物，畫面感滿分。</p>
+      </div>
+      <div class="rev-card">
+        <h3>兼顧經濟史與人權史的立體敘事</h3>
+        <p>短短 48 分鐘同時涵蓋日治客貨分離、戰後三大水泥與盜豆弊案、白色恐怖軍法處押送綠島、以及大草原周邊的牛肉麵與理髮廳，是極少數能把「硬體鐵道」與「常民／人權」無縫結合的路線。</p>
+      </div>
+      <div class="rev-card">
+        <h3>2026 實地帶團最佳銜接策略</h3>
+        <p>單走華山舊站房與月台約 45–60 分鐘，建議規劃為「善導寺站（喜來登原軍法處）→ 華山舊站房與月台 → 華山 1914（第一酒廠）→ 建國啤酒廠」半日鐵道產業鏈走讀，並補充 2020 歷史建築登錄與華山司法園區近況。</p>
+      </div>
+    </div>
+
+    <div class="errata-wrap">
+      <table class="errata-tbl">
+        <thead>
+          <tr>
+            <th>影片時間</th>
+            <th>口述原意／字幕重點</th>
+            <th>文史核對與帶團補註</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>00:00 – 01:15</td>
+            <td>1937 年建華山車站、7 月 21 日結束營運</td>
+            <td><b>完全吻合：</b>1937 年 12 月 1 日「樺山貨物驛」啟用；1949 年 5 月 1 日改稱華山車站；1986 年（民國 75 年）7 月 21 日配合鐵路地下化廢止，貨運遷往南港站。</td>
+          </tr>
+          <tr>
+            <td>02:40 – 04:08</td>
+            <td>樺山資紀任臺灣第一任總督 13 個月、建議建基隆港、1922 年逝世</td>
+            <td><b>吻合並補註：</b>樺山資紀（1837–1922），薩摩藩士、海軍大將，1895 年 5 月至 1896 年 6 月任首任臺灣總督（確約 13 個月），任內啟動基隆港築港調查，1922 年於日本逝世。</td>
+          </tr>
+          <tr>
+            <td>06:00 – 07:10</td>
+            <td>貨運總所民國 38 年 2 月 1 日成立、接收 299 間倉庫、臺汽原屬鐵路局</td>
+            <td><b>補註細節：</b>戰後臺鐵確曾接收日治「臺灣通運株式會社」倉儲與日治鐵道部局營巴士，巴士業務於 <b>1946 年 8 月</b> 移交臺灣省公路局（後改組為臺汽）。</td>
+          </tr>
+          <tr>
+            <td>08:25 – 08:45</td>
+            <td>洋房牌水泥、環球水泥、辜家台灣水泥三大品牌</td>
+            <td><b>品牌對應：</b>「洋房牌」為 <b>亞洲水泥</b>（遠東集團）經典商標，與辜家台灣水泥（品牌牌）、環球水泥並列戰後三大水泥廠。</td>
+          </tr>
+          <tr>
+            <td>10:55 – 11:18</td>
+            <td>省議員黃玉嬌經營月桂冠與洋菸酒倉庫</td>
+            <td><b>平衡點評：</b>黃玉嬌（1919–2009）確為第六屆黨外省議員且早年曾涉足洋酒商務，惟「整個倉庫由其經營」屬口述主觀記憶，帶團宜著重介紹公賣管制與戒嚴時期省議員影響力。</td>
+          </tr>
+          <tr>
+            <td>15:24 – 16:05</td>
+            <td>喜來登原址為軍法處，加班見持槍軍人從華山押送犯人至綠島</td>
+            <td><b>重要歷史印證：</b>今臺北喜來登原為青島東路 3 號軍法處看守所，華山貨運站已被國家人權博物館列為白色恐怖 <b>「不義遺址」</b>，此段為極珍貴之臺鐵基層旁觀證言。</td>
+          </tr>
+          <tr>
+            <td>18:06 – 20:55</td>
+            <td>民國 53–54 年黃豆弊案、局長徐人壽與夏經理下台、牽涉立委監委 15 人判刑、賠一億分十年還</td>
+            <td><b>重大史實核對：</b>名列戒嚴時期「五大弊案」之 <b>臺鐵貨運總所盜豆案</b>，民國 55 年（1966）5 月爆發，臺鐵局長 <b>徐人壽</b> 遭免職、總損失逾 2.4 億元，同年 8 月檢調拘捕多位涉案立委與監委。</td>
+          </tr>
+          <tr>
+            <td>21:38 – 22:15</td>
+            <td>民國 68 年高速公路通車、73 年勞基法實施衝擊鐵路貨運</td>
+            <td><b>精確微調：</b>中山高速公路於 <b>民國 67 年（1978）10 月 31 日</b> 全線通車，勞基法於 <b>民國 73 年（1984）8 月 1 日</b> 施行，兩者確為鐵路貨運衰落的雙重關鍵轉折。</td>
+          </tr>
+          <tr>
+            <td>32:00 – 32:40</td>
+            <td>農曆五月十三「媽祖生」拜拜，承攬商請吃辦桌求車皮</td>
+            <td><b>口誤更正：</b>農曆三月廿三為媽祖生；<b>農曆五月十三</b> 實為臺北最盛大的 <b>「霞海城隍爺聖誕（五月十三迎城隍）」</b>，昔日臺北商行與承攬業皆於此日大宴賓客。</td>
+          </tr>
+          <tr>
+            <td>46:10 – 46:35</td>
+            <td>義賊廖添丁也是客家人、曾做過鐵道工人因太苦不幹</td>
+            <td><b>傳說核對：</b>史料多記廖添丁（1883–1909）為 <b>臺中清水秀水庄閩南人</b>（非客家人），其曾任鐵道工人的說法屬民間與鐵道界流傳的趣味軼聞。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <span>整理自 2013/10/12 台灣歷史資源經理學會・俞秋苓老師華山貨運站實地導覽（47:51）</span>
+  <span>普魯士藍圖 × 訊號磚紅・<a href="../huashan-freight-station-archive/index.html">切換至 10 站完整逐字查詢資料庫 →</a></span>
+</footer>
+
+<div id="lb" role="dialog" aria-modal="true" aria-label="圖片放大檢視">
+  <img id="lb-img" src="" alt="">
+  <div class="bar">
+    <button type="button" id="lb-prev" title="上一張">‹</button>
+    <span id="lb-cap"></span>
+    <button type="button" id="lb-next" title="下一張">›</button>
+    <button type="button" id="lb-close" title="關閉">✕</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  const root=document.documentElement;
+  const saved=localStorage.getItem('walk-study-theme');
+  if(saved)root.setAttribute('data-theme',saved);
+  document.getElementById('themeBtn').addEventListener('click',()=>{
+    const cur=root.getAttribute('data-theme')||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');
+    const nxt=cur==='dark'?'light':'dark';
+    root.setAttribute('data-theme',nxt);
+    localStorage.setItem('walk-study-theme',nxt);
+  });
+
+  const btns=[...document.querySelectorAll('[data-lb]')];
+  const lb=document.getElementById('lb'),img=document.getElementById('lb-img'),cap=document.getElementById('lb-cap');
+  let idx=0;
+  function show(i){
+    idx=(i+btns.length)%btns.length;
+    img.src=btns[idx].dataset.lb;
+    img.alt=btns[idx].dataset.cap||'';
+    cap.textContent=btns[idx].dataset.cap||'';
+    lb.classList.add('on');
+  }
+  btns.forEach((b,i)=>b.addEventListener('click',()=>show(i)));
+  document.getElementById('lb-prev').addEventListener('click',()=>show(idx-1));
+  document.getElementById('lb-next').addEventListener('click',()=>show(idx+1));
+  const close=()=>lb.classList.remove('on');
+  document.getElementById('lb-close').addEventListener('click',close);
+  lb.addEventListener('click',e=>{if(e.target===lb)close();});
+  document.addEventListener('keydown',e=>{
+    if(!lb.classList.contains('on'))return;
+    if(e.key==='Escape')close();
+    if(e.key==='ArrowLeft')show(idx-1);
+    if(e.key==='ArrowRight')show(idx+1);
+  });
+})();
+</script>
+<script src="../../assets/site-data.js"></script>
+<script src="../../assets/site-nav.js"></script>
+</body>
+</html>
