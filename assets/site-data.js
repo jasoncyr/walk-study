@@ -21,6 +21,38 @@ window.SITE_CONFIG = {
 
 window.SITE_SERIES = [
   {
+    id: "taipei-dome-backstage",
+    d: "2024-08-25",
+    wd: "日",
+    title: "解鎖臺北大巨蛋五星級後場：跟著遠雄總經理李柏熹走進球員禁區與 33 年建蛋始末",
+    short: "臺北大巨蛋五星級後場解鎖",
+    org: "Dome 一夏藝遊趣・遠雄巨蛋總經理李柏熹",
+    meta: "全片 54:47・4K 實景＋1對1技術深談",
+    thumb: "thumbs/taipei-dome-backstage.jpg",
+    summary: "由遠雄巨蛋總經理李柏熹親自領路，從 B1 戶外電梯潛入球員層禁區，揭密 1991 職棒二年選址角力、松菸 18 公頃拆帳、Populous 建築血統與搖滾區雙大門、洲際酒店地下高爾夫球車密道、38 座五星級更衣室與室內牛棚，終點踏上紅土草皮仰望近 5,000 公噸無柱菱格巨頂。",
+    c: ["arch", "infra", "street", "stage"],
+    versions: [
+      {
+        k: "taipei-dome-backstage",
+        type: "narrative",
+        badge: "敘事筆記版",
+        title: "10 章節敘事筆記與文史點評",
+        desc: "以親身走讀筆調串聯 10 章節，附每站文史補註、11 項平衡核對與 2026 園區最新進度。",
+        n: 10,
+        p: 32
+      },
+      {
+        k: "taipei-dome-backstage-archive",
+        type: "archive",
+        badge: "逐字資料庫",
+        title: "12 站完整逐字檢索資料庫",
+        desc: "依原片音訊完整聽打精校 12 站總經理導覽、六題紅土徵答與 1 對 1 技術問答，收錄 45 張高畫質截圖與 YouTube 秒數直連。",
+        n: 12,
+        p: 45
+      }
+    ]
+  },
+  {
     id: "sanzhangli-branch-rail",
     d: "2014-10-18",
     wd: "六",
