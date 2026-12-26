@@ -21,6 +21,38 @@ window.SITE_CONFIG = {
 
 window.SITE_SERIES = [
   {
+    id: "sanzhangli-branch-rail",
+    d: "2014-10-18",
+    wd: "六",
+    title: "藏在信義區繁華裡的軍用舊鐵道：台鐵三張犁支線走讀",
+    short: "台鐵三張犁支線走讀",
+    org: "2014 揪遊臺北・陳皇志老師",
+    meta: "全片 69:14・1945 美軍地圖對照",
+    thumb: "thumbs/sanzhangli-branch-rail.jpg",
+    summary: "從修澤蘭設計的光復國小出發，展開 1945 年美軍解密地圖，實地踏查國父紀念館圍牆內唯一保留的 S 型三張犁支線步道、賞析王大閎建築與大廳巨畫王寵惠、穿越基隆路地下道與忠駝國宅（原四四西村），終點於四四南村草坡揭開日軍三張犁靶場與南北兩大陸軍倉庫的戰時身世。",
+    c: ["infra", "heri", "arch", "street", "home"],
+    versions: [
+      {
+        k: "sanzhangli-branch-rail",
+        type: "narrative",
+        badge: "敘事筆記版",
+        title: "走讀筆記與文史點評",
+        desc: "以親身走讀筆調串聯 10 章節，附每站文史補註、12 項口誤勘誤與 2026 帶團建議。",
+        n: 10,
+        p: 24
+      },
+      {
+        k: "sanzhangli-branch-rail-archive",
+        type: "archive",
+        badge: "逐字資料庫",
+        title: "14 站完整逐字檢索資料庫",
+        desc: "完整聽打校訂 14 站老師解說與現場學員問答，收錄 42 張高畫質截圖與 YouTube 秒數直連。",
+        n: 14,
+        p: 42
+      }
+    ]
+  },
+  {
     id: "songshan-nangang-pan-wenbin",
     d: "2023-05-26",
     wd: "五",

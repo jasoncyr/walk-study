@@ -1,0 +1,846 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-walk-key="sanzhangli-branch-rail" data-root-path="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>藏在信義區繁華裡的軍用舊鐵道：台鐵三張犁支線走讀筆記與文史點評</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;800&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* walk-study 原創走讀筆記版型：普魯士藍圖 × 訊號磚紅 */
+:root{
+  color-scheme:light dark;
+  --bg:light-dark(#f4f6f9,#0f151d);
+  --paper:light-dark(#ffffff,#17202b);
+  --panel:light-dark(#e9eef5,#202c3b);
+  --ink:light-dark(#1a2433,#e5ecf4);
+  --mute:light-dark(#58667a,#94a3b8);
+  --accent:light-dark(#c84b31,#e87a61);
+  --rail:light-dark(#1b365d,#7aa7e0);
+  --amber:light-dark(#1b365d,#7aa7e0);
+  --tint-rail:light-dark(#e8eef6,#1b2a3d);
+  --tint-amber:light-dark(#eef3fa,#182436);
+  --tint-red:light-dark(#faeae6,#2d1d19);
+  --line:light-dark(#dce2ec,#263344);
+}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.85 "Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:"Noto Sans TC",sans-serif;font-weight:900;text-wrap:balance;margin:0}
+a{color:var(--rail)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+p b,p strong,li b,li strong,.prose b,.prose strong,.clip b,.compare-col b,.fact-box b,.note-card b{color:var(--rail);font-weight:700}
+
+/* Top Switcher Bar */
+.top-bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:10px max(4vw,18px);background:var(--paper);color:var(--ink);font-size:13.5px;border-bottom:1px solid var(--line)}
+.top-bar .brand{font-weight:800;letter-spacing:.02em;color:var(--rail);text-decoration:none}
+.top-bar .nav-pills{margin-left:auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.top-bar .pill{display:inline-flex;align-items:center;gap:5px;padding:4px 12px;border-radius:6px;font-size:13px;text-decoration:none;color:var(--mute);border:1px solid var(--line);transition:all .15s;background:var(--bg);cursor:pointer;font-family:inherit}
+.top-bar .pill:hover{border-color:var(--rail);color:var(--rail)}
+.top-bar .pill.active{background:var(--rail);border-color:var(--rail);color:#fff;font-weight:700}
+
+/* Hero */
+.hero{background:#12233b;color:#f4f7fb}
+.hero .ph{position:relative;height:clamp(280px,46vh,460px);overflow:hidden}
+.hero .ph img{width:100%;height:100%;object-fit:cover;object-position:center 42%;display:block}
+.hero .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,35,59,.22) 10%,rgba(18,35,59,.92) 95%)}
+.hero .tx{position:absolute;left:max(4vw,18px);right:max(4vw,18px);bottom:28px;z-index:1;max-width:1080px;margin:0 auto}
+.hero .kick{font-size:13px;letter-spacing:.08em;color:#f5b7a8;margin:0 0 8px;font-weight:700}
+.hero h1{font-size:clamp(26px,4.5vw,44px);line-height:1.18;font-weight:900}
+.hero p{margin:.55em 0 0;font-size:16px;max-width:68ch;opacity:.92}
+.meta{display:flex;flex-wrap:wrap;gap:8px 22px;padding:14px max(4vw,18px);font-size:13.5px;background:#1b365d;color:#e5eef9;border-bottom:3px solid var(--accent)}
+.meta span{display:inline-flex;flex-wrap:wrap;gap:5px}
+.meta b{color:#fff;font-weight:700}
+.meta a{color:#ffd0c2;text-decoration:underline;text-underline-offset:3px}
+
+/* Wrap */
+.wrap{max-width:1120px;margin:0 auto;padding:0 max(4vw,18px)}
+
+/* Opening Intro */
+.intro-band{padding:30px 0 24px;border-bottom:1px solid var(--line)}
+.intro-band p{margin:0 0 1em;font-size:16.5px;line-height:1.86;max-width:76ch}
+.intro-band p:last-child{margin-bottom:0}
+
+/* Section Headings */
+.sec-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 20px;margin-bottom:18px}
+.sec-head h2{font-size:clamp(22px,3vw,29px)}
+.sec-head p{margin:0;color:var(--mute);font-size:15px}
+
+/* Fleeting Clippings */
+.fleeting{padding:34px 0 26px;border-bottom:1px solid var(--line)}
+.clip-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.clip{background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--amber);border-radius:10px;padding:18px 18px 16px}
+.clip.r{border-top-color:var(--accent)}
+.clip.g{border-top-color:var(--rail)}
+.clip-tag{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.08em;padding:2px 8px;border-radius:4px;background:var(--tint-amber);color:var(--amber);margin-bottom:8px}
+.clip.r .clip-tag{background:var(--tint-red);color:var(--accent)}
+.clip.g .clip-tag{background:var(--tint-rail);color:var(--rail)}
+.clip h3{font-size:18px;line-height:1.38;margin-bottom:8px}
+.clip p{margin:0;font-size:14.5px;line-height:1.74;color:var(--mute)}
+
+/* Route Comparison */
+.route-cmp{padding:32px 0 22px}
+.cmp-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.compare-col{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 22px}
+.compare-col.actual{border-left:5px solid var(--accent)}
+.compare-col.planned{border-left:5px solid var(--rail)}
+.compare-col h3{font-size:18px;margin-bottom:10px;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.compare-col h3 small{font:700 12px "Noto Sans TC",sans-serif;color:var(--mute)}
+.route-flow{display:flex;flex-wrap:wrap;gap:6px 8px;margin-top:8px}
+.rf-node{font-size:13.5px;padding:4px 10px;border-radius:6px;background:var(--bg);border:1px solid var(--line)}
+.rf-node.hit{border-color:var(--accent);font-weight:500}
+.rf-node.rail{border-color:var(--rail);font-weight:500}
+.cmp-note{margin:12px 0 0;font-size:14px;color:var(--mute);line-height:1.68}
+
+/* Sticky Rail Nav */
+.rail-nav{position:sticky;top:8px;z-index:10;margin:14px 0 28px;padding:10px 14px;background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(8px);border:1px solid var(--line);border-left:4px solid var(--rail);border-radius:10px;box-shadow:0 8px 20px rgba(0,0,0,.06);display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.rn-lbl{font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--rail);margin-right:4px}
+.rail-nav a{display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);text-decoration:none;font-size:13px;transition:border-color .15s}
+.rail-nav a:hover{border-color:var(--accent)}
+.rail-nav a span{color:var(--accent);font-weight:700;font-size:12px}
+
+/* Figures */
+.fig{margin:0}
+.fig button{all:unset;cursor:pointer;display:block;width:100%;border-radius:8px;overflow:hidden;background:var(--panel);box-shadow:0 6px 20px rgba(0,0,0,.07)}
+.fig img{width:100%;display:block;object-fit:cover;transition:transform .35s ease}
+.fig button:hover img{transform:scale(1.02)}
+.fig figcaption{margin-top:8px;font-size:13.8px;line-height:1.62;color:var(--mute)}
+.fig figcaption b{color:var(--ink);font-weight:700}
+
+/* Station Modules */
+.station{padding:38px 0;border-bottom:1px solid var(--line)}
+.st-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-bottom:14px}
+.st-num{font-family:"Noto Serif TC",serif;font-weight:800;font-size:14px;padding:2px 10px;border-radius:4px;background:var(--ink);color:var(--bg)}
+.st-time{font-size:13.5px;font-weight:700;color:var(--rail)}
+.st-yt{font-size:12px;font-weight:700;padding:2px 9px;border-radius:999px;background:var(--tint-red);color:var(--accent);text-decoration:none;border:1px solid rgba(155,54,34,.22)}
+.st-yt:hover{background:var(--accent);color:#fff}
+.st-tag{font-size:12px;font-weight:700;padding:2px 8px;border-radius:4px;background:var(--tint-red);color:var(--accent)}
+.st-tag.riv{background:var(--tint-rail);color:var(--rail)}
+.st-tag.amb{background:var(--tint-amber);color:var(--amber)}
+.station h3{font-size:clamp(22px,2.9vw,29px);line-height:1.3;margin-bottom:14px}
+.prose p{margin:.78em 0}
+
+/* Layout Variants */
+.split-lr{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:start}
+.split-rl{display:grid;grid-template-columns:.95fr 1.05fr;gap:30px;align-items:start}
+.split-lr .fig img,.split-rl .fig img{aspect-ratio:16/10}
+
+.pano-fig{margin:18px 0 20px}
+.pano-fig img{aspect-ratio:16/9;max-height:560px;object-fit:cover}
+
+.tri-notes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:16px}
+.note-card{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:15px 16px}
+.note-card h4{font-size:16.5px;color:var(--rail);margin-bottom:6px}
+.note-card p{margin:0;font-size:14.5px;line-height:1.72}
+
+.faction-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0}
+.faction{background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:8px;padding:14px 16px}
+.faction.b{border-top-color:var(--rail)}
+.faction.g{border-top-color:var(--amber)}
+.faction h4{font-size:16px;margin-bottom:5px}
+.faction p{margin:0;font-size:14px;line-height:1.68;color:var(--mute)}
+
+.diptych{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px}
+.diptych .fig img{aspect-ratio:16/9}
+.triptych{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:20px}
+.triptych .fig img{aspect-ratio:16/9}
+
+/* Quote Ribbon */
+.quote-box{margin:18px 0;padding:15px 20px;background:var(--paper);border-left:4px solid var(--rail);border-radius:0 10px 10px 0;font-size:15.2px;color:var(--ink)}
+.quote-box cite{display:block;margin-top:6px;font-style:normal;font-size:13px;color:var(--mute)}
+
+/* Fact Check / Supplement & Commentary Callout */
+.fact-box{margin-top:20px;padding:16px 20px;background:var(--tint-amber);border-left:4px solid var(--amber);border-radius:0 10px 10px 0;font-size:14.8px;line-height:1.76}
+.fact-box .fb-head{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;letter-spacing:.08em;color:var(--amber);margin-bottom:6px}
+.fact-box p{margin:4px 0}
+.fact-box ul{margin:6px 0 0;padding-left:1.25em}
+.fact-box li{margin:5px 0}
+
+/* Final Assessment & Supplement Table */
+.review-sec{margin:40px 0 24px;padding:28px;background:var(--paper);border:1px solid var(--line);border-top:5px solid var(--accent);border-radius:12px}
+.review-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:18px 0 24px}
+.rev-card{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:16px}
+.rev-card h3{font-size:17px;color:var(--accent);margin-bottom:7px}
+.rev-card p{margin:0;font-size:14.5px;line-height:1.72}
+
+.errata-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--bg)}
+.errata-tbl{width:100%;border-collapse:collapse;font-size:14px;line-height:1.68;min-width:680px}
+.errata-tbl th{background:var(--panel);text-align:left;padding:10px 14px;font-family:"Noto Serif TC",serif;font-size:14.5px;border-bottom:2px solid var(--line)}
+.errata-tbl td{padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+.errata-tbl tr:last-child td{border-bottom:none}
+.errata-tbl td:first-child{font-weight:700;color:var(--rail);white-space:nowrap}
+.errata-tbl td:nth-child(2){color:var(--mute)}
+.errata-tbl td:nth-child(3) b{color:var(--accent)}
+
+footer{max-width:1120px;margin:20px auto 36px;padding:18px max(4vw,18px) 10px;border-top:1px solid var(--line);color:var(--mute);font-size:14px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 18px}
+
+/* Lightbox */
+#lb{position:fixed;inset:0;z-index:40;background:rgba(12,10,8,.94);display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px}
+#lb.on{display:flex}
+#lb img{max-width:100%;max-height:calc(100vh - 110px);object-fit:contain;border-radius:6px}
+#lb .bar{display:flex;gap:12px;align-items:center;color:#eee;margin-top:12px;font-size:15px;max-width:920px;text-align:center}
+#lb button{min-width:44px;min-height:44px;border-radius:22px;border:1px solid #555;background:#222;color:#fff;font-size:18px;cursor:pointer;flex:none}
+#lb button:hover{background:#333}
+
+@media(max-width:880px){
+  .clip-grid,.cmp-grid,.split-lr,.split-rl,.tri-notes,.faction-grid,.diptych,.triptych,.review-grid{grid-template-columns:1fr;gap:18px}
+}
+@media print{
+  .top-bar,.rail-nav,#lb,.st-yt{display:none!important}
+  body{background:#fff;color:#111}
+  .station{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<nav class="top-bar" aria-label="頁面切換">
+  <a class="brand" href="index.html">台鐵三張犁支線・走讀筆記與點評</a>
+  <div class="nav-pills">
+    <a class="pill" href="../sanzhangli-branch-rail-archive/index.html">檢索版・14 站完整逐字資料庫</a>
+    <a class="pill active" href="index.html" aria-current="page">敘事版・走讀筆記與文史點評</a>
+    <button class="pill" id="themeBtn" type="button" title="切換淺色／深色閱讀模式">☀／☾ 主題</button>
+    <button class="pill" type="button" onclick="window.print()">列印筆記</button>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="ph">
+    <img src="images/shot_35_56m15s.jpg" alt="四四南村中央草坡展開 1945 年巨幅歷史地圖，背景為台北世貿中心與國貿大樓">
+    <div class="tx">
+      <p class="kick">2014 揪遊臺北・臺北城市生活導覽（信義區 B 線）｜69:14・陳皇志老師領路</p>
+      <h1>藏在信義區繁華裡的軍用舊鐵道：台鐵三張犁支線走讀</h1>
+      <p>從修澤蘭設計的光復國小出發，展開 1945 年美軍解密地圖，沿著國父紀念館圍牆內唯一保留的 S 型鐵道弧線、深入王大閎建築語彙與大廳巨畫、穿越基隆路與忠駝國宅（原四四西村），最終在四四南村草坡揭開日軍三張犁靶場與南北兩大陸軍倉庫的戰時身世。</p>
+    </div>
+  </div>
+</header>
+
+<div class="meta">
+  <span><b>原片連結</b> <a href="https://www.youtube.com/watch?v=DWA9EP1psoY" target="_blank" rel="noopener">2014揪遊臺北 臺北城市生活導覽 台鐵 三張犁支線</a>（1:09:14）</span>
+  <span><b>走讀日期</b> 2014/10/18（六）</span>
+  <span><b>導覽老師</b> 陳皇志老師</span>
+  <span><b>實走路線</b> 光復國小 → 光復南路／國父紀念館西側 S 彎 → 翠湖與翠亨亭 → 國父紀念館大廳 → 仁愛路／基隆路口 → 忠駝國宅（原四四西村） → 世貿中心 → 信義國小圍牆 → 四四南村中央草坡</span>
+</div>
+
+<main class="wrap">
+  <section class="intro-band">
+    <p>「文化局那時候問我：『鐵道在哪裡啊？』我說：『鐵道在心裡！』」——這句引發全場大笑的開場白，點破了走讀<b>台鐵三張犁支線</b>的最大魅力。這條曾連接華山縱貫線、日軍陸軍倉庫與戰後聯勤四十四兵工廠的軍用鐵道，早已在 1986 年停駛拆除，如今上方矗立著全臺灣地價最昂貴的信義計畫區、國父紀念館與台北 101。</p>
+    <p>然而，只要帶著一張 <b>1945 年美國陸軍測量部繪製的臺北市地圖</b>走上街頭，消失的鐵道便會在城市肌理中重新顯影：中山公園裡唯一一條莫名其妙的弧形柏油步道、順著鐵道轉向的對街建築斜面、為市民廣場潛入地下的基隆路、以及呈斜向長方形的四四南村基地。這份筆記完整還原 2014 年秋天跟著<b>陳皇志老師</b>的 69 分鐘實地腳步，並在每站附上<b>文史補註、口誤勘誤與未來帶團建議</b>。</p>
+  </section>
+
+  <!-- THREE UNFORGETTABLE MOMENTS -->
+  <section class="fleeting" id="fleeting">
+    <div class="sec-head">
+      <h2>跟著鏡頭走上街，最令人難忘的三個現場亮點</h2>
+      <p>沒有實體鋼軌的鐵道走讀，靠的是「大地圖對照＋建築彩蛋＋空間偵探」把歷史變立體</p>
+    </div>
+    <div class="clip-grid">
+      <article class="clip r">
+        <span class="clip-tag">空間偵探 · 鐵道在心裡也在地上</span>
+        <h3>踏進中山公園，走上園區唯一一條「S 型弧形路」</h3>
+        <p>火車不能轉直角！老師先在光復國小用 1945 年美軍地圖標出火車避開建築物轉出的 S 彎，接著帶大家跨過光復南路走進國父紀念館圍牆內——腳下那條看似多餘、圓滑彎曲後又筆直通往市政府的柏油步道，正是當年 20 節軍用貨列駛過的真實路廊。</p>
+      </article>
+      <article class="clip g">
+        <span class="clip-tag">建築互動 · 油畫裡找到就下課</span>
+        <h3>在國父紀念館大廳巨畫前，一眼揪出王大閎的父親</h3>
+        <p>比起生硬背誦生平，老師在巨幅辛亥革命群像油畫前拋出任務：「王大閎先生的父親就在這張畫裡，找到再下課！」學員立刻指認出前排的法學家兼外交官<b>王寵惠</b>，瞬間讓大家體會王大閎為父親革命夥伴設計紀念館的巨大使命感。</p>
+      </article>
+      <article class="clip">
+        <span class="clip-tag">壓軸解密 · 2014 年的時代切片</span>
+        <h3>在 101 與世貿陰影下，展開 1945 年日軍靶場與倉庫圖</h3>
+        <p>走進四四南村草坡席地而坐，背後是高聳的國貿大樓與國際會議中心，眼前卻是 1945 年標著「FIRING RANGE」的斜向長方形靶場與龐大陸軍倉庫群；加上沿途拍下<b>興建中的臺北大巨蛋鋼構</b>，整支影片本身也成了珍貴的 2014 年臺北地景檔案。</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- PAST VS TODAY COMPARISON -->
+  <section class="route-cmp" id="route-cmp">
+    <div class="sec-head">
+      <h2>昔日軍用脈絡 vs. 今日實走動線對照</h2>
+      <p>從 1932 年防災公園與 1942 年陸軍倉庫的歷史底圖，對照今日串聯建築與眷村的步行節奏</p>
+    </div>
+    <div class="cmp-grid">
+      <div class="compare-col planned">
+        <h3>昔日歷史脈絡 <small>1932–1986 軍需運輸與都市藍圖</small></h3>
+        <div class="route-flow">
+          <span class="rf-node rail">1932 都市計畫公六</span>
+          <span class="rf-node rail">1939 華山一代倉庫</span>
+          <span class="rf-node rail">市民大道縱貫線</span>
+          <span class="rf-node rail">華視／僑安 S 彎</span>
+          <span class="rf-node rail">中山公園內軌</span>
+          <span class="rf-node rail">1942 三張犁倉庫群</span>
+          <span class="rf-node rail">四十四兵工廠</span>
+          <span class="rf-node rail">日軍三張犁靶場</span>
+        </div>
+        <p class="cmp-note">日治末期為支援南進作戰，於華山與三張犁建置大型陸軍倉庫，透過三張犁支線銜接縱貫線；戰後由聯勤四十四兵工廠接手並形成四四東／西／南村，直到 1986 年支線停駛拆除、信義副都心崛起。</p>
+      </div>
+      <div class="compare-col actual">
+        <h3>今日實走動線 <small>2014/10/18 69:14 實地紀錄</small></h3>
+        <div class="route-flow">
+          <span class="rf-node hit">光復國小（修澤蘭）</span>
+          <span class="rf-node hit">操場展 1945 地圖</span>
+          <span class="rf-node hit">光復南路切入口</span>
+          <span class="rf-node hit">中山公園 S 彎步道</span>
+          <span class="rf-node hit">翠湖／翠亨亭</span>
+          <span class="rf-node hit">國父紀念館大廳</span>
+          <span class="rf-node hit">仁愛基隆路口</span>
+          <span class="rf-node hit">忠駝國宅（西村）</span>
+          <span class="rf-node hit">世貿兩千元鈔票</span>
+          <span class="rf-node hit">四四南村草坡收尾</span>
+        </div>
+        <p class="cmp-note">動線兼顧建築美學（修澤蘭 vs. 王大閎）、鐵道遺跡追尋、當代都市議題（大巨蛋天際線、YouBike、車行地下道）與眷村階級史，最終在四四南村草坡以老報紙與大地圖收攏全場伏筆。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- STICKY RAIL NAV -->
+  <nav class="rail-nav" aria-label="章節快速導覽">
+    <span class="rn-lbl">章節跳轉</span>
+    <a href="#ch1"><span>01</span> 修澤蘭與光復樓</a>
+    <a href="#ch2"><span>02</span> 1945 美軍地圖與公六</a>
+    <a href="#ch3"><span>03</span> 踏上 S 型舊鐵道</a>
+    <a href="#ch4"><span>04</span> 翠亨亭與九曲橋</a>
+    <a href="#ch5"><span>05</span> 仿木構造與奠基碑</a>
+    <a href="#ch6"><span>06</span> 如意與王大閎父子</a>
+    <a href="#ch7"><span>07</span> 大巨蛋與地下道</a>
+    <a href="#ch8"><span>08</span> 四四西村與忠駝國宅</a>
+    <a href="#ch9"><span>09</span> 兩千元鈔票與信義國小</a>
+    <a href="#ch10"><span>10</span> 三張犁靶場與陸軍倉庫</a>
+    <a href="#review"><span>總評</span> 帶團建議與勘誤表</a>
+  </nav>
+
+  <!-- CHAPTER 01 -->
+  <section class="station" id="ch1">
+    <div class="st-head">
+      <span class="st-num">01</span>
+      <span class="st-time">00:00 – 04:01</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=DWA9EP1psoY&t=0s" target="_blank" rel="noopener">▶ 00:00 跳轉影片</a>
+      <span class="st-tag riv">建築序曲・修澤蘭</span>
+    </div>
+    <h3>光復國小校園：走進「台灣第一女建築師」修澤蘭的流動線條</h3>
+    <div class="split-lr">
+      <div class="prose">
+        <p>週六上午的陽光灑在光復國小中庭，陳皇志老師還沒急著講鐵道，先要大家抬頭比較眼前的校舍——為什麼<b>光復樓</b>與後方那棟綠色校舍，跟一般方方正正的校園建築「差非常大」？答案在於設計者是堪稱<b>「台灣第一女建築師」的修澤蘭</b>。</p>
+        <p>老師指出，建築跟畫作一樣，能激發觀眾想像空間的作品才有共鳴。仔細看光復樓的窗戶配置、圓弧突出的<b>圓梯間</b>，以及第一代藍色的弧形欄杆（黃色線條為後來加裝），從建築主體到細部扶手都貫徹一致的流線美學。</p>
+        <p>在 1964–1966 年那個女性建築師寥寥無幾的年代，修澤蘭憑藉實力獲中央青睞，接連留下<b>陽明山中山樓</b>、臺鐵舊<b>東勢車站</b>（今東豐自行車道旁）與北投等代表作，後來更與夫婿投身開發新店<b>花園新城</b>。</p>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:16px">
+        <figure class="fig">
+          <button type="button" data-lb="images/shot_02_02m15s.jpg" data-cap="【02:15】光復國小「光復樓」建築細節：白色弧形屋頂線條、圓梯間與第一代藍色欄杆。"><img src="images/shot_02_02m15s.jpg" alt="光復國小光復樓外觀細節"></button>
+          <figcaption><b>光復樓立面細節（02:15）</b>：流暢的白色弧形與藍色第一代欄杆，與對面國父紀念館形成兩位大師的隔街對話。</figcaption>
+        </figure>
+        <figure class="fig">
+          <button type="button" data-lb="images/shot_01_00m45s.jpg" data-cap="【00:45】光復國小後方綠色校舍：同樣出自修澤蘭之手的圓梯間與造型高架水塔。"><img src="images/shot_01_00m45s.jpg" alt="光復國小綠色校舍與圓梯間"></button>
+          <figcaption><b>後方綠色校舍（00:45）</b>：突出的圓弧樓梯間與特色高架水塔，展現修澤蘭一貫的幾何雕塑感。</figcaption>
+        </figure>
+      </div>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">走讀補註與點評</div>
+      <ul>
+        <li><b>史實勘誤（修澤蘭晚年）</b>：老師口述修澤蘭因花園新城破產「落跑、現在下落不明」，實屬坊間誤傳。修澤蘭與夫婿傅積寬於 1970 年代末確曾因石油危機與開發財務陷入困境，但她並未下落不明，晚年仍長居臺灣（花園新城一帶），並於 <b>2016 年 2 月 27 日</b>辭世（本導覽拍攝於 2014 年 10 月）。</li>
+        <li><b>建校年份補註</b>：光復國小創校於 <b>1965 年（民國 54 年）</b>，光復樓為修澤蘭 1960 年代校園建築代表作之一（她另設計景美女中、衛道中學、中山女高禮堂等）。</li>
+        <li><b>帶團建議</b>：假日進校園須留意開放時段與門禁規定，勿進入教學區喧嘩；若遇校園未開放，可於光復南路校門口直接欣賞波浪狀拱門立面與日晷（見第 2 站截圖）。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CHAPTER 02 -->
+  <section class="station" id="ch2">
+    <div class="st-head">
+      <span class="st-num">02</span>
+      <span class="st-time">04:01 – 15:45</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=DWA9EP1psoY&t=241s" target="_blank" rel="noopener">▶ 04:01 跳轉影片</a>
+      <span class="st-tag">歷史地圖・防災都市計畫</span>
+    </div>
+    <h3>光復國小操場：攤開 1945 年美軍地圖，讀懂「公六」與 S 型鐵道</h3>
+    <div class="prose">
+      <p>移步到光復國小操場，老師請兩位學員合力拉開一張巨幅紙本老圖——<b>1945 年美國陸軍測量部（AMS）繪製的臺北市解密地圖</b>。從基隆河、松山機場、基隆路一路定位到松山菸廠那兩個醒目的藍色水池（今日松菸生態池與部分大巨蛋基地），大家立刻在圖上找到腳下這塊原本是荒地「預定地」、後來「走精（走樣）」長出光復國小的角落。</p>
+      <p>為什麼當年日治政府要在人口稀疏的臺北東區預留這麼大一塊綠地？老師用宮崎駿電影<b>《風起》</b>裡的 <b>1923 年關東大地震</b>破題：地震引發大火、市民需要疏散空間，因此 1932 年臺北市區計畫以容納 <b>60 萬人口</b>為目標，在全市均勻佈設防災疏散公園——大安森林公園、14／15 號林森公園、圓山花博、小巨蛋旁體育園區，以及眼前這塊編號<b>「公六（第六號公園）」</b>的中山公園，戰後臺北市全數沿用了這套東移藍圖。</p>
+    </div>
+    <blockquote class="quote-box">
+      「其實那時候文化局問我：『鐵道在哪裡啊？』我說：『鐵道在心裡！』開玩笑，鐵道在過去的時間裡，但是它在這裡有留下一些印記。」
+      <cite>——陳皇志老師於光復國小操場（06:58）</cite>
+    </blockquote>
+    <div class="triptych">
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_03_04m45s.jpg" data-cap="【04:45】老師與學員在光復國小操場合力展開 1945 年美軍繪製臺北市地圖。"><img src="images/shot_03_04m45s.jpg" alt="操場展開1945年美軍地圖"></button>
+        <figcaption><b>操場展圖現場（04:45）</b>：紙本巨幅地圖一攤開，學員立刻圍攏辨認自己熟悉的街道。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_04_05m45s.jpg" data-cap="【05:45】1945 年美軍地圖特寫：松山菸廠廠房、兩個藍色蓄水／消防水池與縱向鐵道。"><img src="images/shot_04_05m45s.jpg" alt="1945年地圖松菸水池特寫"></button>
+        <figcaption><b>松菸水池與鐵道（05:45）</b>：圖上兩個藍色水池對應今日生態池與大巨蛋部分基地。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_09_15m15s.jpg" data-cap="【15:15】老師筆尖指出三張犁支線避開建築物而轉出的「S 型」鐵道軌跡。"><img src="images/shot_09_15m15s.jpg" alt="筆尖指認S型鐵道"></button>
+        <figcaption><b>指認 S 型鐵道（15:15）</b>：火車原則上走直線，轉出 S 彎正是因前方建築物阻擋。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">走讀補註與點評</div>
+      <ul>
+        <li><b>數字勘誤（防災公園間隔與人口）</b>：老師口述 1932 年防災公園間隔「不超過 15 公里」屬明顯口誤（臺北市全境東西寬度亦不足 15 公里），實務上 1932 年《臺北市區計畫》大型防災公園之服務半徑／間距約為 <b>1 至 1.5 公里</b>（步行疏散可達距離）；另 1932 年臺北市實際人口約 <b>25–26 萬人</b>（老師口述三、四十萬並已自承沒背清楚）。</li>
+        <li><b>地名補註（「延吉停車場」）</b>：學員指認 S 彎北側的「延吉停車場」，其正式名稱為<b>「僑安地下停車場」</b>（位於忠孝東路四段、光復南路與延吉街之間），上方長條形綠帶正是三張犁支線舊路廊。</li>
+        <li><b>帶團技巧</b>：在操場做 10 分鐘「行前大地圖定錨」效果極佳，且出發前順道安排學員使用校園洗手間（15:25），是非常貼心的實務節奏。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CHAPTER 03 -->
+  <section class="station" id="ch3">
+    <div class="st-head">
+      <span class="st-num">03</span>
+      <span class="st-time">16:08 – 22:40</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=DWA9EP1psoY&t=968s" target="_blank" rel="noopener">▶ 16:08 跳轉影片</a>
+      <span class="st-tag">三張犁支線・實地踏查</span>
+    </div>
+    <h3>光復南路與中山公園西側：踏上園區裡唯一一條「S 型弧形步道」</h3>
+    <div class="split-rl">
+      <div style="display:flex;flex-direction:column;gap:16px">
+        <figure class="fig">
+          <button type="button" data-lb="images/shot_11_16m15s.jpg" data-cap="【16:15】光復南路側人行道：老師伸手指認三張犁支線當年斜切進入國父紀念館園區的入口。"><img src="images/shot_11_16m15s.jpg" alt="光復南路三張犁支線切入口"></button>
+          <figcaption><b>光復南路切入口（16:15）</b>：對街即僑安地下停車場綠帶，支線自此斜穿光復南路進入園區。</figcaption>
+        </figure>
+        <figure class="fig">
+          <button type="button" data-lb="images/shot_12_19m45s.jpg" data-cap="【19:45】中山公園圍牆內唯一保留 S 型鐵道曲線的弧形柏油步道。"><img src="images/shot_12_19m45s.jpg" alt="中山公園S型弧形步道"></button>
+          <figcaption><b>唯一弧形步道（19:45）</b>：進園後站在鐵門旁回望，圓滑的曲線弧度即是火車最小轉彎半徑的遺留。</figcaption>
+        </figure>
+      </div>
+      <div class="prose">
+        <p>走出光復國小、穿過光復南路，老師停在國父紀念館西側堆放樹枝的角落——這裡正是當年<b>三張犁支線</b>從僑安地下停車場、華視、市民大道縱貫線接出後，斜切穿過光復南路進入園區的入口。「火車沒辦法轉直角！」老師要大家在腦海裡想像 <b>10 到 20 節貨車</b>連掛在一起，需要多麼圓滑平順的轉彎半徑才能順暢過彎。</p>
+        <p>繞過乳牛冰淇淋店走進中山公園（途中經過翠湖邊，老師順口傳授<b>「拍台北 101 水中倒影夜景」</b>的私房點位），來到西側圍牆內鐵門旁，一條明顯彎曲的柏油路赫然眼前——這是整個方正格局的中山公園裡<b>唯一一條弧形道路</b>。當年的火車並不是從紀念館「門外」經過，而是直接行駛在圍牆之內！</p>
+        <p>往前走過 S 彎，眼前道路瞬間變得筆直、直通臺北市政府方向。隊伍裡的小朋友開心地學起火車「嘟嘟」聲，老師也順勢埋下伏筆：網路流傳這條鐵道建於 1930 年，這說法大有問題，留待終點四四南村一起揭曉。</p>
+      </div>
+    </div>
+    <figure class="fig pano-fig">
+      <button type="button" data-lb="images/shot_13_21m45s.jpg" data-cap="【21:45】轉過 S 型彎道後的園區筆直步道——昔日直通臺北市政府與三張犁陸軍倉庫的舊鐵道路廊。"><img src="images/shot_13_21m45s.jpg" alt="國父紀念館圍牆內筆直鐵道路廊"></button>
+      <figcaption><b>筆直舊鐵道路廊（21:45）</b>：過彎後一路筆直向東延伸至仁愛路與臺北市政府方向，堪稱本路線最具臨場感的鐵道遺址。</figcaption>
+    </figure>
+    <div class="fact-box">
+      <div class="fb-head">走讀補註與點評</div>
+      <ul>
+        <li><b>2024–2026 現況提醒</b>：國父紀念館自 2024 年 2 月起展開大規模整修工程（預計休館至 2026 年底），中山公園西側與周邊步道可能配合施工圍籬調整動線；未來帶團務必先確認園區步道開放區域。</li>
+        <li><b>「20 節車廂」比喻</b>：三張犁支線屬短程軍用貨運支線，實際編組多為數節至十餘節貨車，老師舉「20 節」是為了讓學員直觀理解鐵道最小曲線半徑的物理限制，教學效果極佳。</li>
+        <li><b>安全提醒</b>：光復南路側緊鄰自行車道與公車道，停點解說時（如老師於 16:10 提醒）須將隊伍收攏至人行道內側，空出自行車通行空間。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CHAPTER 04 -->
+  <section class="station" id="ch4">
+    <div class="st-head">
+      <span class="st-num">04</span>
+      <span class="st-time">22:41 – 27:46</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=DWA9EP1psoY&t=1361s" target="_blank" rel="noopener">▶ 22:41 跳轉影片</a>
+      <span class="st-tag riv">建築對照・翠湖與翠亨亭</span>
+    </div>
+    <h3>翠湖與翠亨亭：北方宮殿縮小版，與「推翻封建」的建築難題</h3>
+    <div class="prose">
+      <p>來到翠湖樹蔭下，老師指向湖畔那座黃瓦涼亭<b>「翠亨亭」</b>，學員立刻脫口而出：「縮小版的！」沒錯，標準的<b>「四落水」</b>屋頂、黃褐色屋瓦、微微翹起的屋角，正是當年「老蔣」心目中典型的中國北方宮殿式建築縮小版。</p>
+      <p>接著老師帶著大家刻意往右多走幾步，找到一個能<b>同時框見翠亨亭與國父紀念館正門</b>的黃金視角，拋出直擊核心的提問：「孫中山推翻滿清、推翻的是<b>封建制度</b>，那紀念他的建築，到底該蓋成中國宮殿式，還是現代式？」看看國父紀念館大幅向上挑高的入口，答案已經寫在屋簷上。</p>
+    </div>
+    <div class="diptych">
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_14_23m45s.jpg" data-cap="【23:45】翠湖畔「翠亨亭」特寫：四落水黃褐色屋瓦與翹角，呈現北方宮殿式傳統語彙。"><img src="images/shot_14_23m45s.jpg" alt="翠亨亭外觀特寫"></button>
+        <figcaption><b>翠亨亭特寫（23:45）</b>：四面坡屋頂（四落水）與黃瓦翹角，宛如傳統宮殿建築的縮影。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_15_24m45s.jpg" data-cap="【24:45】老師刻意安排的雙建築對照視角：左側封閉壓低的翠亨亭 vs. 右側大幅挑高的國父紀念館大門。"><img src="images/shot_15_24m45s.jpg" alt="翠亨亭與國父紀念館入口對照"></button>
+        <figcaption><b>雙建築對照視角（24:45）</b>：同一畫面對比兩者屋簷入口，立刻讀懂王大閎化解封建威權的巧思。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">走讀補註與點評</div>
+      <ul>
+        <li><b>九曲橋閒聊補註</b>：走過翠湖紅白欄杆九曲橋（香山橋）時，老師與小朋友聊起霧社事件與臺南西來庵事件，並向身旁學員補充 1929 年孫中山由北京移靈南京中山陵（奉安大典）時<b>何應欽</b>曾隨侍在旁。史實上何應欽為黃埔軍校總教官、屬國民革命軍與蔣中正嫡系核心將領，並於奉安大典擔任要職。</li>
+        <li><b>建築競圖背景補註</b>：王大閎 1965 年獲得國父紀念館競圖首獎時，原案為更具現代主義精神的平頂／簡潔設計；因蔣中正堅持須有中國傳統大屋頂，王大閎遂以飛揚起翹的雙翼屋簷與大幅挑高正門，破除傳統宮殿的封閉沉重感。</li>
+        <li><b>帶團亮點</b>：這個「同時看翠亨亭與國父紀念館入口」的停點設計極具巧思，比單看主建物更容易讓學員一秒看懂建築語彙的差異。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CHAPTER 05 -->
+  <section class="station" id="ch5">
+    <div class="st-head">
+      <span class="st-num">05</span>
+      <span class="st-time">27:47 – 32:05</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=DWA9EP1psoY&t=1667s" target="_blank" rel="noopener">▶ 27:47 跳轉影片</a>
+      <span class="st-tag riv">結構與細節・奠基石碑</span>
+    </div>
+    <h3>國父紀念館正門廣場：鋼筋混凝土仿木結構與「全館最老的元件」</h3>
+    <div class="split-lr">
+      <div class="prose">
+        <p>避開廣場上舉旗的觀光團（「旗子幫」），老師領著大家站到國父紀念館正門前，給出他最推崇的一句建築評語：<b>「善用鋼筋混凝土的強度，做出仿木質感的視覺感」</b>。抬頭細看，屋簷下層層相嵌的斗拱、藻井以及改採高聳圓柱的柱列，全是用現代鋼筋水泥去轉譯傳統木構的韻味；而屋頂側緣那道看似「ㄈ」或「C」的奇特線條，老師先賣了個關子，留待進大廳解答。</p>
+        <p>進門前，老師先帶大家轉向入口旁紅磚牆，指著一塊不起眼的石碑——<b>「國父紀念館奠基・中華民國五十四年十一月十二日 蔣中正」</b>。對照平板上蔣中正主持動土鏟土的老照片，這塊碑早在主體建築動工前便已刻妥，完工後再鑲回牆面，因此可說是整座國父紀念館<b>「最早誕生、最老的元件」</b>。</p>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:16px">
+        <figure class="fig">
+          <button type="button" data-lb="images/shot_18_28m45s.jpg" data-cap="【28:45】國父紀念館正面立面與高聳圓柱列，展現王大閎以現代鋼筋混凝土詮釋傳統木構的氣勢。"><img src="images/shot_18_28m45s.jpg" alt="國父紀念館正面與圓柱列"></button>
+          <figcaption><b>正面立面與圓柱（28:45）</b>：跳脫傳統宮殿方柱與重簷，挑高入口讓建築顯得開闊輕盈。</figcaption>
+        </figure>
+        <figure class="fig">
+          <button type="button" data-lb="images/shot_20_31m45s.jpg" data-cap="【31:45】「國父紀念館奠基」石碑近景，刻有民國五十四年（1965）十一月十二日蔣中正題字。"><img src="images/shot_20_31m45s.jpg" alt="國父紀念館奠基石碑特寫"></button>
+          <figcaption><b>全館最老元件（31:45）</b>：1965 年孫中山百年誕辰當日奠基石碑，完工後鑲回入口紅磚牆。</figcaption>
+        </figure>
+      </div>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">走讀補註與點評</div>
+      <ul>
+        <li><b>時間軸補註</b>：國父紀念館於 <b>1965 年（民國 54 年）11 月 12 日</b>（孫中山百年誕辰）舉行奠基典禮，1968 年正式開工，<b>1972 年（民國 61 年）5 月 16 日</b>落成啟用；2014 年導覽當時恰好完工滿 42 年，已於 2019 年指定為臺北市直轄市定古蹟。</li>
+        <li><b>帶團建議</b>：奠基石碑位置低調且常被遊客忽略，搭配「動土老照片」做古今對照，是極具記憶點的定點彩蛋；唯假日廣場遊客眾多，建議善用導覽耳機並留意動線禮讓。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CHAPTER 06 -->
+  <section class="station" id="ch6">
+    <div class="st-head">
+      <span class="st-num">06</span>
+      <span class="st-time">32:27 – 40:25</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=DWA9EP1psoY&t=1947s" target="_blank" rel="noopener">▶ 32:27 跳轉影片</a>
+      <span class="st-tag">大廳解密・王大閎與王寵惠</span>
+    </div>
+    <h3>國父紀念館大廳：如意凹槽、巨畫裡的父親，與平價水泥的美學挑戰</h3>
+    <div class="prose">
+      <p>步入挑高大廳，老師拿出雷射筆逐一揭謎：天花板橫架內外銜接出如加熱彎曲木構般的流暢線條，懸掛著古式宮燈；而剛剛在屋頂看到的「ㄈ」字線條，就藏在二樓陽台欄杆扶手的凹槽裡——那是中國傳統皇帝賞賜使臣的<b>「如意」</b>意象。</p>
+      <p>接著全場氣氛來到高潮！老師帶大家站到側牆巨幅辛亥革命群像油畫前：「這棟建築 1972 年完工，王大閎建築師的父親就在這張畫裡，<b>大家找到再下課！</b>」學員眼尖秒答，引來滿堂大笑。站在孫中山、宋慶齡、宋子文與蔡元培身旁的，正是開國法學家兼外交官<b>王寵惠</b>。老師感性點出：當自己的父親是孫中山早年在日本並肩革命的夥伴，王大閎接下這座紀念館設計案所肩負的使命感與壓力，絕非外人所能想像。</p>
+      <p>走出館外廣場前，老師也沒忘了帶大家看一個低調細節：國家級建築同樣面臨成本控制，王大閎採用相對平價的水泥材質，卻透過<b>水平斜紋表面處理</b>，讓水泥呈現出遠超廉價建材的空間質感。</p>
+    </div>
+    <div class="triptych">
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_21_32m45s.jpg" data-cap="【32:45】國父紀念館大廳朱紅色鋼筋混凝土仿木柱樑結構與中式古式宮燈。"><img src="images/shot_21_32m45s.jpg" alt="國父紀念館大廳柱樑與宮燈"></button>
+        <figcaption><b>大廳仿木柱樑與宮燈（32:45）</b>：以現代混凝土結構串起內外屋簷，營造莊重卻不壓迫的尺度。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_22_33m45s.jpg" data-cap="【33:45】大廳二樓陽台欄杆扶手特寫，凹槽線條源自中國傳統「如意」造型。"><img src="images/shot_22_33m45s.jpg" alt="大廳欄杆如意線條"></button>
+        <figcaption><b>欄杆「如意」凹槽（33:45）</b>：呼應屋頂側緣線條，把傳統吉祥符碼簡化為現代幾何語彙。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_23_34m45s.jpg" data-cap="【34:45】巨幅油畫前互動現場，老師指認畫中前排的王大閎之父「王寵惠」。"><img src="images/shot_23_34m45s.jpg" alt="巨幅油畫前尋找王寵惠"></button>
+        <figcaption><b>巨畫找王寵惠（34:45）</b>：極具戲劇張力的互動橋段，把建築史與民國史無縫扣在一起。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">走讀補註與點評</div>
+      <ul>
+        <li><b>學歷勘誤（劍橋非牛津）</b>：老師口述王大閎留學瑞士後考進「英國牛津大學」，實際上王大閎就讀的是<b>英國劍橋大學（University of Cambridge）</b>（原讀機械工程、後轉建築系），隨後赴<b>美國哈佛大學設計學院（GSD）</b>攻讀碩士，師承包浩斯創辦人葛羅培斯（Walter Gropius），與貝聿銘為同窗。</li>
+        <li><b>事務所用字確認</b>：王大閎於 1953 年在臺創立「<b>大洪建築師事務所</b>」（取其名「閎」之諧音「洪」字，非「閎／宏」）。</li>
+        <li><b>帶團禮儀提醒</b>：國父紀念館大廳常舉行儀隊交接（2024 整修前整點舉行）且室內回音較大，進入館內解說應壓低音量、避免使用擴音器干擾其他觀眾。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CHAPTER 07 -->
+  <section class="station" id="ch7">
+    <div class="st-head">
+      <span class="st-num">07</span>
+      <span class="st-time">40:25 – 45:59</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=DWA9EP1psoY&t=2425s" target="_blank" rel="noopener">▶ 40:25 跳轉影片</a>
+      <span class="st-tag amb">都市觀察・大巨蛋與地下道</span>
+    </div>
+    <h3>中山公園東側至仁愛基隆路口：軸線偏移、大巨蛋天際線與臺北三大地下道</h3>
+    <div class="prose">
+      <p>離開紀念館走到園區東側，老師要大家觀察三個「都市偵探線索」：這條多餘的圓弧步道、明顯偏東的中山公園正軸心，以及樹後方竟然跟著斜轉角度的鄰房——全都因為當年三張犁支線從這裡呼嘯而過！學員問起鐵道何時拆除，老師答完笑稱，研究古蹟最想要的能力就是<b>「觀落陰」</b>或小叮噹時光機，能直接找當事人問清楚。</p>
+      <p>回頭一望，正在興建中的<b>臺北大巨蛋</b>與遠雄大樓鋼構高聳入雲，直接切進國父紀念館的經典黃瓦天際線。老師沒有給標準答案，而是拋出都市美學的反思：當城市越蓋越高，我們該如何尊重既有主建築的天際線？</p>
+      <p>步出仁愛路，巧遇正在補車的 <b>YouBike 微笑單車調度貨車</b>，老師順勢即興解說 PDA 聯網監測與舊金山坡道騎車像去九份的趣談；來到車水馬龍的<b>仁愛路與基隆路口</b>，更以「走基隆路會不會到市政府？」破題，點出臺北三大為了上方廣場或機場需求而「道路地下化」的經典案例。</p>
+    </div>
+    <div class="faction-grid">
+      <div class="faction">
+        <h4>① 林森南路車行地下道</h4>
+        <p>為了保留<b>中正紀念堂</b>完整園區與廣場空間，林森南路直接潛入地下穿越，是臺北市最著名的道路退讓案例。</p>
+      </div>
+      <div class="faction b">
+        <h4>② 基隆路車行地下道</h4>
+        <p>信義計畫區「副都心」規劃市政府前廣大<b>市民廣場</b>舉辦活動，遂讓車流量龐大的基隆路轉入地下（上方二樓藍色樓梯平台可俯瞰「穿過森林」的車道）。</p>
+      </div>
+      <div class="faction g">
+        <h4>③ 復興北路車行地下道</h4>
+        <p>因遇上<b>松山機場</b>跑道阻隔，復興北路直接鑽入跑道下方直通大直橋，展現高度機能導向的臺北都市工程景觀。</p>
+      </div>
+    </div>
+    <div class="diptych">
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_26_42m15s.jpg" data-cap="【42:15】珍貴 2014 年歷史同框：國父紀念館經典黃瓦飛簷與後方正在興建中的臺北大巨蛋／遠雄大樓鋼構。"><img src="images/shot_26_42m15s.jpg" alt="2014年國父紀念館與興建中大巨蛋同框"></button>
+        <figcaption><b>2014 年天際線紀錄（42:15）</b>：興建中的大巨蛋與遠雄辦公大樓已改寫國父紀念館背後的城市輪廓。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_27_42m45s.jpg" data-cap="【42:45】仁愛路旁巧遇 YouBike 調度車，老師即興解說劉金標體系的即時聯網調撥機制。"><img src="images/shot_27_42m45s.jpg" alt="仁愛路YouBike調度車"></button>
+        <figcaption><b>街頭即興教材（42:45）</b>：信手拈來路邊的 YouBike 調度車，讓走讀充滿活生生的城市生活感。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">走讀補註與點評</div>
+      <ul>
+        <li><b>年份勘誤（三張犁支線停駛）</b>：老師回答學員提問時口述鐵道於「1982 年」拆除，疑似與四四西村改建完工年份（1982 年）混淆。依臺鐵史料，三張犁支線實際係於 <b>1986 年（民國 75 年）7 月 21 日</b>正式停駛並陸續拆除。</li>
+        <li><b>天際線議題平衡視角</b>：臺北大巨蛋已於 2023 年底正式啟用，日後帶團行經此處可對照 2014 年施工畫面與今日完工樣貌，引導學員客觀討論古蹟天際線保存、大型場館交通與都市更新之間的權衡。</li>
+        <li><b>動線取捨參考</b>：老師因考量 12 點前須抵達四四南村，果斷捨棄繞上基隆路旁「藍色樓梯二樓平台」（來回需 4–5 分鐘），是很值得學習的帶團時間控管示範。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CHAPTER 08 -->
+  <section class="station" id="ch8">
+    <div class="st-head">
+      <span class="st-num">08</span>
+      <span class="st-time">46:13 – 50:00</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=DWA9EP1psoY&t=2773s" target="_blank" rel="noopener">▶ 46:13 跳轉影片</a>
+      <span class="st-tag">眷村改建・四四西村</span>
+    </div>
+    <h3>忠駝國宅甲區（原四四西村）：軍官眷村、200 萬房價與「飛駝改忠駝」</h3>
+    <div class="split-lr">
+      <div class="prose">
+        <p>過馬路轉進安靜的社區中庭，老師揭曉腳下的前世身分——這裡是聯勤第四十四兵工廠所屬眷村裡軍階最高的<b>「四四西村」中央通道</b>。與住士兵為主、保留低矮平房的四四南村不同，住軍官的四四西村早在 <b>1982 年</b>便率先改建為 7 樓與 12 樓並列的現代國宅，也就是今天的<b>「忠駝國宅」</b>。</p>
+        <p>「猜猜看，1982 年完工時，30 坪一戶多少錢？」答案讓全場驚嘆：<b>一樓 230 萬、二樓以上 200 萬</b>！置身今日寸土寸金的信義計畫區邊緣，這組數字格外有時代震撼力。至於為何從聯勤的「飛駝」改名為「忠駝」，老師幽默八卦了一句：「蔣緯國將軍大概怕會飛的駱駝跑掉，改成『忠心』的駱駝！」學員也妙回：「軍事考量，會飛的駱駝飛得比較快！」</p>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:16px">
+        <figure class="fig">
+          <button type="button" data-lb="images/shot_29_46m15s.jpg" data-cap="【46:15】「忠駝國宅 甲區專用停車場」標誌，標記原四四西村第一期改建基地。"><img src="images/shot_29_46m15s.jpg" alt="忠駝國宅甲區標誌"></button>
+          <figcaption><b>忠駝國宅甲區（46:15）</b>：四四東、西、南村依軍階劃分，改建也由軍階最高的西村率先啟動。</figcaption>
+        </figure>
+        <figure class="fig">
+          <button type="button" data-lb="images/shot_30_47m15s.jpg" data-cap="【47:15】忠駝國宅甲區中央通道實景，兩側為 1982 年完工的 7 樓與 12 樓國宅社區。"><img src="images/shot_30_47m15s.jpg" alt="忠駝國宅甲區中央通道"></button>
+          <figcaption><b>昔日西村中央通道（47:15）</b>：穿行其間，對照稍後將抵達的四四南村，最能感受眷村階級與改建命運的差異。</figcaption>
+        </figure>
+      </div>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">走讀補註與點評</div>
+      <ul>
+        <li><b>「飛駝」與「忠駝」補註</b>：「飛駝」是中華民國聯合後勤司令部（聯勤）的隊徽與精神象徵（取駱駝負重致遠之意），並非單一部隊番號；蔣緯國將軍於 1980–1984 年任聯勤總司令期間推動四四西村改建並定名「忠駝國宅」，約於 1982–1983 年完工。老師的「怕駱駝飛跑」亦已明確自承屬字面趣味。</li>
+        <li><b>安全提醒</b>：忠駝國宅中央通道有住戶車輛進出（影片 47:05 老師即提醒「後面有車子小心」），帶團穿行社區時須靠邊單列前進並放低聲量，尊重居民安寧。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CHAPTER 09 -->
+  <section class="station" id="ch9">
+    <div class="st-head">
+      <span class="st-num">09</span>
+      <span class="st-time">50:00 – 56:26</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=DWA9EP1psoY&t=3000s" target="_blank" rel="noopener">▶ 50:00 跳轉影片</a>
+      <span class="st-tag riv">鈔票彩蛋・信義國小與四四南村</span>
+    </div>
+    <h3>世貿中心與信義國小圍牆：兩千元鈔票的秘密，走進紅門巷弄</h3>
+    <div class="prose">
+      <p>走出忠駝國宅、望向高聳的世貿建築群，老師終於揭曉開場埋下的伏筆——<b>「今天介紹的第二張鈔票」</b>！沒想到全場沒人立刻猜出眼前是哪張鈔票，老師笑稱這證明<b>新臺幣兩千元</b>發行流通率太低。老師亮出平板比對世貿中心、國貿大樓（世貿 33）與台北國際會議中心時，隊伍裡的小朋友機智搶問又搶答：<b>「為什麼沒有放台北 101？因為那個時候還沒有 101 啊！」</b>瞬間贏得滿場掌聲。</p>
+      <p>沿著基隆路、莊敬路與<b>信義國小</b>圍牆前進（老師先口誤為信義國中，隨即更正），老師補充信義國小與對面綠地幼稚園原為四十四兵工廠附屬眷村學校（四四小學），隨南村拆遷才劃為一般國小用地。穿過四四南村狹窄的紅門低矮巷弄，大家在中央草坡席地而坐，準備迎接最後 15 分鐘的壓軸大解密。</p>
+    </div>
+    <div class="triptych">
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_32_50m15s.jpg" data-cap="【50:15】老師手持平板展示新臺幣兩千元鈔票圖樣，對照現場世貿中心與國貿大樓。"><img src="images/shot_32_50m15s.jpg" alt="兩千元鈔票與世貿對照"></button>
+        <figcaption><b>兩千元鈔票對照（50:15）</b>：結合日常貨幣的街頭小彩蛋，極能提振走了近一小時的隊伍精神。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_33_50m45s.jpg" data-cap="【50:45】仰拍國貿大樓（世貿 33）與台北 101 同框，印證 2002 年發行兩千元券時 101 尚未完工。"><img src="images/shot_33_50m45s.jpg" alt="國貿大樓與台北101"></button>
+        <figcaption><b>世貿 33 與 101（50:45）</b>：小朋友一語道破鈔票上沒有 101 的時間差，成全場最可愛互動。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_34_54m45s.jpg" data-cap="【54:45】走進四四南村（信義公民會館）紅門白牆與斜屋頂巷弄，尺度瞬間從摩天大樓切換回 1950 年代。"><img src="images/shot_34_54m45s.jpg" alt="四四南村眷村巷弄"></button>
+        <figcaption><b>穿越四四南村巷弄（54:45）</b>：低矮平房與魚骨狀巷道，與背後摩天大樓形成強烈對比。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">走讀補註與點評</div>
+      <ul>
+        <li><b>兩千元鈔票年份補註</b>：老師現場表示「不知道什麼時候做的」，查核新臺幣 2,000 元券於 <b>2002 年 7 月 1 日</b>正式發行，正面為福爾摩沙衛星一號與台北世貿建築群（國貿大樓實際地上 34 層，「世貿 33」為 33 樓世貿聯誼社俗稱），確實早於 2004 年底落成的台北 101。</li>
+        <li><b>校名口誤確認</b>：緊鄰四四南村（松勤街／莊敬路）的為<b>信義國小</b>（前身四四小學），老師於 52:47 短暫口誤為信義國中後，已於 53:18 自行更正。</li>
+        <li><b>導覽邊界設定</b>：老師坦誠「我不是眷村長大的小孩，怕講眷村生活沒辦法講得完整」，明確將四四南村文物館留給學員自行參觀，自己專注講「空間與鐵道脈絡」——這正是專業導覽員拿捏主題焦點的典範。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CHAPTER 10 -->
+  <section class="station" id="ch10">
+    <div class="st-head">
+      <span class="st-num">10</span>
+      <span class="st-time">56:27 – 69:14</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=DWA9EP1psoY&t=3387s" target="_blank" rel="noopener">▶ 56:27 跳轉影片</a>
+      <span class="st-tag">壓軸解密・靶場與兩大陸軍倉庫</span>
+    </div>
+    <h3>四四南村中央草坡：日軍三張犁靶場、6,000 學生勤勞奉仕與致敬王大閎</h3>
+    <div class="prose">
+      <p>坐在四四南村綠意盎然的草坡上，巨幅 1945 年美軍地圖再度展開，將整場走讀所有伏筆一次收攏！老師先考大家：四四南村這塊地為何呈<b>「斜向長方形」</b>？學員猜測跑道或倉庫，老師逐一指認戰時臺北曾有的三座機場後揭曉答案——1945 年前，這裡是日本陸軍與中學生軍訓課的<b>實彈打靶場（175 公尺線、300 公尺線）</b>！後方中強公園一帶山坡正是用來擋子彈的自然屏障；而且這座靶場原本在公館寶藏巖山腳，當年為了興建<b>臺北水道（今自來水博物館）</b>，才遷來三張犁。</p>
+      <p>緊接著揭開<b>三張犁支線</b>的終極身世：日治末期日本為推動南進作戰，將臺灣作為後勤中繼站，在縱貫線旁建置一北一南兩大超級<b>「陸軍倉庫」</b>——北部就在三張犁（今信義計畫區），南部則在高雄鳳山<b>衛武營</b>。由於 1939 年成立的第一代<b>華山大草原</b>陸軍倉庫只有「拇指大」、腹地嚴重不足，1942 年遂在三張犁另闢大上數倍的倉庫群，並以一條 S 型軍用支線串連兩地與縱貫線。</p>
+      <p>老師更拿出珍藏的平板老報紙史料：1942 年倉庫完工卻面臨嚴重缺工（青壯兵員都上了南洋戰場），當局因而徵集臺北高等學校、北一女等高中以上學生 <b>6,000 人</b>進駐倉庫進行<b>「勤勞奉仕」</b>整備軍靴與腰帶！並據 1942–1943 年《臺灣陸軍倉庫竣工》報導，有力質疑網路流傳「三張犁支線 1930 年就興建」的說法。尾聲老師順口點出臺北醫學大學旁的日治「志願兵訓練學校」，並向王大閎建築師（特別提醒「閎」字門內一弘）致敬，為這場滿載硬核史料的走讀畫下餘韻悠長的句點。</p>
+    </div>
+    <div class="triptych">
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_37_58m15s.jpg" data-cap="【58:15】1945 年美軍地圖關鍵特寫：斜向長方形的日軍三張犁靶場與三張犁支線（軍用線）配置。"><img src="images/shot_37_58m15s.jpg" alt="1945年地圖日軍靶場與三張犁支線"></button>
+        <figcaption><b>三張犁靶場輪廓（58:15）</b>：解開四四南村基地為何斜向排列的空間密碼。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_39_61m15s.jpg" data-cap="【61:15】1945 年地圖特寫：昔日三張犁大型陸軍倉庫群（後四四兵工廠）與軌道進廠動線。"><img src="images/shot_39_61m15s.jpg" alt="三張犁陸軍倉庫群地圖特寫"></button>
+        <figcaption><b>三張犁陸軍倉庫群（61:15）</b>：與高雄鳳山衛武營一北一南，構成日治末期南進後勤樞紐。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_41_66m15s.jpg" data-cap="【66:15】老師展示 1942–1943 年《臺灣陸軍倉庫竣工》與學生勤勞奉仕老報紙史料。"><img src="images/shot_41_66m15s.jpg" alt="平板展示陸軍倉庫竣工老報紙"></button>
+        <figcaption><b>老報紙史料辯證（66:15）</b>：以第一手報紙紀錄考證三張犁支線應為 1940 年代初興建。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">走讀補註與點評</div>
+      <ul>
+        <li><b>地名勘誤（南機場與青年公園／信義快速道路）</b>：① 老師於 57:30 稱「不是南機場，是青年公園那一塊」，實際上<b>青年公園原址正是日治時期的臺北南飛行場（俗稱南機場）</b>，南機場國宅與夜市即因此得名，兩者屬同一歷史區域；② 58:50 稱「信義交流道穿過靶場下方的山」，實際穿越中強公園／象山山坡的為<b>「信義快速道路」</b>（象山隧道、文山隧道）。</li>
+        <li><b>史料進度補註</b>：① 老師 2014 年提及高雄鳳山「衛武營明後年快開放」，實際上<b>衛武營國家藝術文化中心</b>於 <b>2018 年 10 月</b>正式開幕；② 臺北醫學大學旁之「志願兵訓練學校」係指日治時期設於六張犁的<b>「臺灣總督府陸軍兵志願者訓練所」</b>（今吳興街／北醫周邊）。</li>
+        <li><b>三張犁支線興建年代</b>：老師以 1942–1943 年倉庫竣工報紙質疑網路「1930 年建線」說法極具史料批判力；現有鐵道史多推估三張犁支線配合陸軍倉庫與兵器補給設施興建於 <b>1938–1942 年間</b>（日治末期），帶團時可採「約 1938–1940 年代初」之審慎說法。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FINAL ASSESSMENT & ERRATA TABLE -->
+  <section class="review-sec" id="review">
+    <div class="sec-head">
+      <h2>走讀總評與日後帶團參考</h2>
+      <p>綜整陳皇志老師這場 69 分鐘走讀的教學結構、史料亮點與實務勘誤</p>
+    </div>
+    <div class="review-grid">
+      <article class="rev-card">
+        <h3>敘事結構：前後呼應的偵探劇</h3>
+        <p>這條路線地表上已無一吋鋼軌，老師卻用「操場展圖埋伏筆 → 實地踩上 S 彎 → 兩張鈔票彩蛋 → 四四南村草坡揭曉靶場與陸軍倉庫」的起承轉合，把枯燥的都市計畫與鐵道史講成一場緊湊的空間偵探劇。</p>
+      </article>
+      <article class="rev-card">
+        <h3>帶團道具：巨幅紙本圖勝過千言</h3>
+        <p>兩次展開的巨幅 1945 年美軍地圖（操場＋四四南村草坡）搭配雷射筆，以及平板上的老報紙與 2,000 元鈔票對照，大幅提升了團體互動感；建議日後帶團可印製 A1 防水折疊圖並備妥藍芽耳機，減少路口風切與車噪干擾。</p>
+      </article>
+      <article class="rev-card">
+        <h3>2026 實走動線微調建議</h3>
+        <p>影片攝於 2014 年，如今臺北大巨蛋已完工啟用、國父紀念館亦進行整修工程。建議行前先確認光復國小假日開放與國父紀念館園區施工圍籬範圍；全程步行約 2.2 公里、平緩好走，非常適合親子與歷史入門團。</p>
+      </article>
+    </div>
+
+    <h3 style="font-size:19px;margin:20px 0 12px;color:var(--rail)">口述內容 vs. 文史補註對照表</h3>
+    <div class="errata-wrap">
+      <table class="errata-tbl">
+        <thead>
+          <tr>
+            <th>時間／站點</th>
+            <th>現場口述內容</th>
+            <th>文史核對與帶團補註</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>03:50・光復國小</td>
+            <td>修澤蘭因花園新城破產落跑、「現在下落不明」</td>
+            <td><b>坊間誤傳</b>：修澤蘭晚年仍居臺灣（花園新城一帶），並於 <b>2016 年 2 月 27 日</b>辭世（導覽當年為 2014 年）。</td>
+          </tr>
+          <tr>
+            <td>11:34・光復國小</td>
+            <td>1932 年防災公園間隔不超過「15 公里」</td>
+            <td><b>口誤勘誤</b>：應為約 <b>1 至 1.5 公里</b>（步行疏散距離）；臺北市全境幅員遠小於 15 公里。</td>
+          </tr>
+          <tr>
+            <td>12:41・光復國小</td>
+            <td>1932 年臺北市人口大概三、四十萬</td>
+            <td><b>數據補註</b>：1932 年臺北市人口約 <b>25–26 萬人</b>，至 1937–1940 年代初才突破 30 萬人。</td>
+          </tr>
+          <tr>
+            <td>15:11・光復國小</td>
+            <td>學員指認 S 彎北端為「延吉停車場」</td>
+            <td><b>正式名稱</b>：應為<b>「僑安地下停車場」</b>（光復南路、忠孝東路四段、延吉街間），上方綠帶即舊路廊。</td>
+          </tr>
+          <tr>
+            <td>38:28・國父紀念館</td>
+            <td>王大閎考進英國「牛津大學」</td>
+            <td><b>校名勘誤</b>：王大閎就讀的是英國<b>劍橋大學（Cambridge）</b>，後赴美國哈佛大學設計學院（GSD）取得建築碩士。</td>
+          </tr>
+          <tr>
+            <td>41:11・中山公園東側</td>
+            <td>三張犁支線於「1982 年」拆除</td>
+            <td><b>年份勘誤</b>：疑與四四西村改建年份（1982）混淆；三張犁支線實際於 <b>1986 年 7 月 21 日</b>正式停駛拆除。</td>
+          </tr>
+          <tr>
+            <td>48:34・忠駝國宅</td>
+            <td>以前部隊番號「飛駝」，怕跑掉改名「忠駝」</td>
+            <td><b>史實補註</b>：「飛駝」為聯勤總部隊徽與精神象徵；蔣緯國任聯勤總司令時推動改建命名「忠駝國宅」，字面趣談宜註明為幽默說法。</td>
+          </tr>
+          <tr>
+            <td>50:22・世貿中心</td>
+            <td>不知 2,000 元鈔票何時發行（為何沒 101）</td>
+            <td><b>年份補註</b>：新臺幣 2,000 元券於 <b>2002 年 7 月 1 日</b>發行，早於 2004 年底落成的台北 101；國貿大樓為 34 層（「世貿 33」係 33 樓聯誼社俗稱）。</td>
+          </tr>
+          <tr>
+            <td>52:47・信義國小</td>
+            <td>先口誤為「信義國中」，隨即更正</td>
+            <td><b>現場已更正</b>：緊鄰四四南村者為<b>信義國小</b>（原四十四兵工廠附屬四四小學）；信義國中位於松仁路一帶。</td>
+          </tr>
+          <tr>
+            <td>57:30・四四南村</td>
+            <td>「不是南機場，是青年公園那一塊」</td>
+            <td><b>地名釐清</b>：<b>青年公園原址正是日治臺北南飛行場（俗稱南機場）</b>，南機場國宅與夜市即因緊鄰該飛行場得名。</td>
+          </tr>
+          <tr>
+            <td>58:50・四四南村</td>
+            <td>「信義交流道」穿過靶場後方的山</td>
+            <td><b>路名勘誤</b>：穿過中強公園／象山山坡（象山隧道、文山隧道）連接國道三號甲線者為<b>「信義快速道路」</b>。</td>
+          </tr>
+          <tr>
+            <td>61:22・四四南村</td>
+            <td>高雄鳳山衛武營「明後年快開放」</td>
+            <td><b>進度更新</b>：衛武營國家藝術文化中心已於 <b>2018 年 10 月</b>正式開幕，原址確為日治南部最大陸軍倉庫。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span>整理依據：2014/10/18 揪遊臺北「台鐵三張犁支線」陳皇志老師實地導覽錄影（69:14）</span>
+  <span>共 10 章節・精選 24 張現場與地圖截圖・完整 14 站逐字與 42 張圖請見<a href="../sanzhangli-branch-rail-archive/index.html">檢索資料庫版</a></span>
+</footer>
+
+<!-- LIGHTBOX -->
+<div id="lb" role="dialog" aria-modal="true" aria-label="圖片放大檢視">
+  <img id="lbImg" src="" alt="">
+  <div class="bar">
+    <button id="lbPrev" type="button" aria-label="上一張">‹</button>
+    <span id="lbCap"></span>
+    <button id="lbNext" type="button" aria-label="下一張">›</button>
+    <button id="lbClose" type="button" aria-label="關閉">✕</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  const btn = document.getElementById('themeBtn');
+  const root = document.documentElement;
+  const saved = localStorage.getItem('ws-theme');
+  if (saved) root.dataset.theme = saved;
+  btn.addEventListener('click', () => {
+    const isDark = root.dataset.theme === 'dark' || (!root.dataset.theme && matchMedia('(prefers-color-scheme:dark)').matches);
+    root.dataset.theme = isDark ? 'light' : 'dark';
+    localStorage.setItem('ws-theme', root.dataset.theme);
+  });
+
+  const triggers = [...document.querySelectorAll('[data-lb]')];
+  const lb = document.getElementById('lb');
+  const lbImg = document.getElementById('lbImg');
+  const lbCap = document.getElementById('lbCap');
+  let cur = 0;
+  function show(i){
+    cur = (i + triggers.length) % triggers.length;
+    lbImg.src = triggers[cur].dataset.lb;
+    lbImg.alt = triggers[cur].dataset.cap || '';
+    lbCap.textContent = triggers[cur].dataset.cap || '';
+    lb.classList.add('on');
+  }
+  triggers.forEach((el, idx) => el.addEventListener('click', () => show(idx)));
+  document.getElementById('lbClose').addEventListener('click', () => lb.classList.remove('on'));
+  document.getElementById('lbPrev').addEventListener('click', () => show(cur - 1));
+  document.getElementById('lbNext').addEventListener('click', () => show(cur + 1));
+  lb.addEventListener('click', (e) => { if (e.target === lb) lb.classList.remove('on'); });
+  document.addEventListener('keydown', (e) => {
+    if (!lb.classList.contains('on')) return;
+    if (e.key === 'Escape') lb.classList.remove('on');
+    if (e.key === 'ArrowLeft') show(cur - 1);
+    if (e.key === 'ArrowRight') show(cur + 1);
+  });
+})();
+</script>
+<script src="../../assets/site-data.js"></script>
+<script src="../../assets/site-nav.js"></script>
+</body>
+</html>
