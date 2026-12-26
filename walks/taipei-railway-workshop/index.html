@@ -1,0 +1,894 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-walk-key="taipei-railway-workshop" data-root-path="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>走進國定古蹟臺北機廠：跟著蘇允老師大雨實戰四大工區、1889 蒸汽錘與羅馬浴場</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;800&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* walk-study 原創走讀筆記版型：普魯士藍圖 × 訊號磚紅 */
+:root{
+  color-scheme:light dark;
+  --bg:light-dark(#f4f6f9,#0f151d);
+  --paper:light-dark(#ffffff,#17202b);
+  --panel:light-dark(#e9eef5,#202c3b);
+  --ink:light-dark(#1a2433,#e5ecf4);
+  --mute:light-dark(#58667a,#94a3b8);
+  --accent:light-dark(#c84b31,#e87a61);
+  --rail:light-dark(#1b365d,#7aa7e0);
+  --amber:light-dark(#1b365d,#7aa7e0);
+  --tint-rail:light-dark(#e8eef6,#1b2a3d);
+  --tint-amber:light-dark(#eef3fa,#182436);
+  --tint-red:light-dark(#faeae6,#2d1d19);
+  --line:light-dark(#dce2ec,#263344);
+}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.85 "Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:"Noto Sans TC",sans-serif;font-weight:900;text-wrap:balance;margin:0}
+a{color:var(--rail)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+p b,p strong,li b,li strong,.prose b,.prose strong,.clip b,.compare-col b,.fact-box b,.note-card b{color:var(--rail);font-weight:700}
+
+/* Top Switcher Bar */
+.top-bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:10px max(4vw,18px);background:var(--paper);color:var(--ink);font-size:13.5px;border-bottom:1px solid var(--line)}
+.top-bar .brand{font-weight:800;letter-spacing:.02em;color:var(--rail);text-decoration:none}
+.top-bar .nav-pills{margin-left:auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.top-bar .pill{display:inline-flex;align-items:center;gap:5px;padding:4px 12px;border-radius:6px;font-size:13px;text-decoration:none;color:var(--mute);border:1px solid var(--line);transition:all .15s;background:var(--bg);cursor:pointer;font-family:inherit}
+.top-bar .pill:hover{border-color:var(--rail);color:var(--rail)}
+.top-bar .pill.active{background:var(--rail);border-color:var(--rail);color:#fff;font-weight:700}
+
+/* Hero */
+.hero{background:#12233b;color:#f4f7fb}
+.hero .ph{position:relative;height:clamp(280px,46vh,460px);overflow:hidden}
+.hero .ph img{width:100%;height:100%;object-fit:cover;object-position:center 45%;display:block}
+.hero .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,35,59,.22) 10%,rgba(18,35,59,.92) 95%)}
+.hero .tx{position:absolute;left:max(4vw,18px);right:max(4vw,18px);bottom:28px;z-index:1;max-width:1080px;margin:0 auto}
+.hero .kick{font-size:13px;letter-spacing:.08em;color:#f5b7a8;margin:0 0 8px;font-weight:700}
+.hero h1{font-size:clamp(26px,4.5vw,44px);line-height:1.18;font-weight:900}
+.hero p{margin:.55em 0 0;font-size:16px;max-width:68ch;opacity:.92}
+.meta{display:flex;flex-wrap:wrap;gap:8px 22px;padding:14px max(4vw,18px);font-size:13.5px;background:#1b365d;color:#e5eef9;border-bottom:3px solid var(--accent)}
+.meta span{display:inline-flex;flex-wrap:wrap;gap:5px}
+.meta b{color:#fff;font-weight:700}
+.meta a{color:#ffd0c2;text-decoration:underline;text-underline-offset:3px}
+
+/* Wrap */
+.wrap{max-width:1120px;margin:0 auto;padding:0 max(4vw,18px)}
+
+/* Opening Intro */
+.intro-band{padding:30px 0 24px;border-bottom:1px solid var(--line)}
+.intro-band p{margin:0 0 1em;font-size:16.5px;line-height:1.86;max-width:76ch}
+.intro-band p:last-child{margin-bottom:0}
+
+/* Section Headings */
+.sec-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 20px;margin-bottom:18px}
+.sec-head h2{font-size:clamp(22px,3vw,29px)}
+.sec-head p{margin:0;color:var(--mute);font-size:15px}
+
+/* Fleeting Clippings */
+.fleeting{padding:34px 0 26px;border-bottom:1px solid var(--line)}
+.clip-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.clip{background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--amber);border-radius:10px;padding:18px 18px 16px}
+.clip.r{border-top-color:var(--accent)}
+.clip.g{border-top-color:var(--rail)}
+.clip-tag{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.08em;padding:2px 8px;border-radius:4px;background:var(--tint-amber);color:var(--amber);margin-bottom:8px}
+.clip.r .clip-tag{background:var(--tint-red);color:var(--accent)}
+.clip.g .clip-tag{background:var(--tint-rail);color:var(--rail)}
+.clip h3{font-size:18px;line-height:1.38;margin-bottom:8px}
+.clip p{margin:0;font-size:14.5px;line-height:1.74;color:var(--mute)}
+
+/* Route Comparison */
+.route-cmp{padding:32px 0 22px}
+.cmp-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.compare-col{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 22px}
+.compare-col.actual{border-left:5px solid var(--accent)}
+.compare-col.planned{border-left:5px solid var(--rail)}
+.compare-col h3{font-size:18px;margin-bottom:10px;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.compare-col h3 small{font:700 12px "Noto Sans TC",sans-serif;color:var(--mute)}
+.route-flow{display:flex;flex-wrap:wrap;gap:6px 8px;margin-top:8px}
+.rf-node{font-size:13.5px;padding:4px 10px;border-radius:6px;background:var(--bg);border:1px solid var(--line)}
+.rf-node.hit{border-color:var(--accent);font-weight:500}
+.rf-node.rail{border-color:var(--rail);font-weight:500}
+.cmp-note{margin:12px 0 0;font-size:14px;color:var(--mute);line-height:1.68}
+
+/* Sticky Rail Nav */
+.rail-nav{position:sticky;top:8px;z-index:10;margin:14px 0 28px;padding:10px 14px;background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(8px);border:1px solid var(--line);border-left:4px solid var(--rail);border-radius:10px;box-shadow:0 8px 20px rgba(0,0,0,.06);display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.rn-lbl{font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--rail);margin-right:4px}
+.rail-nav a{display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);text-decoration:none;font-size:13px;transition:border-color .15s}
+.rail-nav a:hover{border-color:var(--accent)}
+.rail-nav a span{color:var(--accent);font-weight:700;font-size:12px}
+
+/* Figures */
+.fig{margin:0}
+.fig button{all:unset;cursor:pointer;display:block;width:100%;border-radius:8px;overflow:hidden;background:var(--panel);box-shadow:0 6px 20px rgba(0,0,0,.07)}
+.fig img{width:100%;display:block;object-fit:cover;transition:transform .35s ease}
+.fig button:hover img{transform:scale(1.02)}
+.fig figcaption{margin-top:8px;font-size:13.8px;line-height:1.62;color:var(--mute)}
+.fig figcaption b{color:var(--ink);font-weight:700}
+
+/* Station Modules */
+.station{padding:38px 0;border-bottom:1px solid var(--line)}
+.st-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-bottom:14px}
+.st-num{font-family:"Noto Serif TC",serif;font-weight:800;font-size:14px;padding:2px 10px;border-radius:4px;background:var(--ink);color:var(--bg)}
+.st-time{font-size:13.5px;font-weight:700;color:var(--rail)}
+.st-yt{font-size:12px;font-weight:700;padding:2px 9px;border-radius:999px;background:var(--tint-red);color:var(--accent);text-decoration:none;border:1px solid rgba(200,75,49,.25)}
+.st-yt:hover{background:var(--accent);color:#fff}
+.st-tag{font-size:12px;font-weight:700;padding:2px 8px;border-radius:4px;background:var(--tint-red);color:var(--accent)}
+.st-tag.riv{background:var(--tint-rail);color:var(--rail)}
+.st-tag.amb{background:var(--tint-amber);color:var(--amber)}
+.station h3{font-size:clamp(22px,2.9vw,29px);line-height:1.3;margin-bottom:14px}
+.prose p{margin:.78em 0}
+
+/* Layout Variants */
+.split-lr{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:start}
+.split-rl{display:grid;grid-template-columns:.95fr 1.05fr;gap:30px;align-items:start}
+.split-lr .fig img,.split-rl .fig img{aspect-ratio:16/10}
+
+.pano-fig{margin:18px 0 20px}
+.pano-fig img{aspect-ratio:16/9;max-height:560px;object-fit:cover}
+
+.faction-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0}
+.faction{background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:8px;padding:14px 16px}
+.faction.b{border-top-color:var(--rail)}
+.faction.g{border-top-color:var(--amber)}
+.faction h4{font-size:16px;margin-bottom:5px}
+.faction p{margin:0;font-size:14px;line-height:1.68;color:var(--mute)}
+
+.diptych{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px}
+.diptych .fig img{aspect-ratio:16/9}
+.triptych{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:20px}
+.triptych .fig img{aspect-ratio:16/9}
+
+.era-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:18px 0}
+.era-card{background:var(--paper);border:1px solid var(--line);border-bottom:4px solid var(--accent);border-radius:8px;padding:14px 15px}
+.era-card.g{border-bottom-color:var(--rail)}
+.era-card span{font-size:11.5px;font-weight:700;letter-spacing:.08em;color:var(--accent)}
+.era-card.g span{color:var(--rail)}
+.era-card h4{font-size:16.5px;margin:3px 0 6px}
+.era-card p{margin:0;font-size:13.8px;line-height:1.66;color:var(--mute)}
+
+/* Quote Ribbon */
+.quote-box{margin:18px 0;padding:15px 20px;background:var(--paper);border-left:4px solid var(--rail);border-radius:0 10px 10px 0;font-size:15.2px;color:var(--ink)}
+.quote-box cite{display:block;margin-top:6px;font-style:normal;font-size:13px;color:var(--mute)}
+
+/* Fact Check / Supplement & Commentary Callout */
+.fact-box{margin-top:20px;padding:16px 20px;background:var(--tint-amber);border-left:4px solid var(--amber);border-radius:0 10px 10px 0;font-size:14.8px;line-height:1.76}
+.fact-box .fb-head{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;letter-spacing:.08em;color:var(--amber);margin-bottom:6px}
+.fact-box p{margin:4px 0}
+.fact-box ul{margin:6px 0 0;padding-left:1.25em}
+.fact-box li{margin:5px 0}
+
+/* Final Assessment & Supplement Table */
+.review-sec{margin:40px 0 24px;padding:28px;background:var(--paper);border:1px solid var(--line);border-top:5px solid var(--accent);border-radius:12px}
+.review-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:18px 0 24px}
+.rev-card{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:16px}
+.rev-card h3{font-size:17px;color:var(--accent);margin-bottom:7px}
+.rev-card p{margin:0;font-size:14.5px;line-height:1.72}
+
+.errata-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--bg)}
+.errata-tbl{width:100%;border-collapse:collapse;font-size:14px;line-height:1.68;min-width:680px}
+.errata-tbl th{background:var(--panel);text-align:left;padding:10px 14px;font-family:"Noto Serif TC",serif;font-size:14.5px;border-bottom:2px solid var(--line)}
+.errata-tbl td{padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+.errata-tbl tr:last-child td{border-bottom:none}
+.errata-tbl td:first-child{font-weight:700;color:var(--rail);white-space:nowrap}
+.errata-tbl td:nth-child(2){color:var(--mute)}
+.errata-tbl td:nth-child(3) b{color:var(--accent)}
+
+footer{max-width:1120px;margin:20px auto 36px;padding:18px max(4vw,18px) 10px;border-top:1px solid var(--line);color:var(--mute);font-size:14px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 18px}
+
+/* Lightbox */
+#lb{position:fixed;inset:0;z-index:40;background:rgba(12,10,8,.94);display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px}
+#lb.on{display:flex}
+#lb img{max-width:100%;max-height:calc(100vh - 110px);object-fit:contain;border-radius:6px}
+#lb .bar{display:flex;gap:12px;align-items:center;color:#eee;margin-top:12px;font-size:15px;max-width:920px;text-align:center}
+#lb button{min-width:44px;min-height:44px;border-radius:22px;border:1px solid #555;background:#222;color:#fff;font-size:18px;cursor:pointer;flex:none}
+#lb button:hover{background:#333}
+
+@media(max-width:880px){
+  .clip-grid,.cmp-grid,.split-lr,.split-rl,.faction-grid,.diptych,.triptych,.era-grid,.review-grid{grid-template-columns:1fr;gap:18px}
+}
+@media print{
+  .top-bar,.rail-nav,#lb,.st-yt{display:none!important}
+  body{background:#fff;color:#111}
+}
+</style>
+</head>
+<body>
+
+<nav class="top-bar" aria-label="版本切換">
+  <a class="brand" href="index.html">國定古蹟臺北機廠・走讀筆記</a>
+  <div class="nav-pills">
+    <a class="pill active" href="index.html" aria-current="page">敘事版・10 章節筆記與點評</a>
+    <a class="pill" href="../taipei-railway-workshop-archive/index.html">檢索版・14 站完整逐字資料庫 →</a>
+    <button class="pill" id="themeBtn" type="button" title="切換亮色／暗色模式">◐ 亮暗切換</button>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="ph">
+    <img src="images/shot_39_122m00s.jpg" alt="客車工場內並排停放的第一代自強號 EMU100 英國貴婦">
+    <div class="tx">
+      <p class="kick">2017/06/17 臺北機廠鐵道博物館園區籌備處志工培訓・蘇允先生大雨實戰導覽</p>
+      <h1>走進國定古蹟臺北機廠：四大工區、1889 蒸汽錘與羅馬浴場</h1>
+      <p>2017 年 7 月 19 日首波對外開放前一個月，一場傾盆豪雨中的志工培訓實戰課。跟著臺鐵文化志工蘇允先生，從「病人就醫」的四大工區邏輯出發，踏遍總辦公室拱廊、20.6 公尺無柱組立巨廳、沾滿納莉淹水線的柴電工場、1889 年英國蒸汽錘、EMU100 英國貴婦與舉起長木桿調水溫的 1935 年員工浴室。</p>
+    </div>
+  </div>
+  <div class="meta">
+    <span><b>主講人</b> 籌備處人員（開場簡報）＋ 蘇允先生（臺鐵文化志工隊）</span>
+    <span><b>實拍日期</b> 2017 年 6 月 17 日（六）（原片說明欄誤植 5/17）</span>
+    <span><b>影片全長</b> 145:26（2 小時 25 分 26 秒）</span>
+    <span><b>實走範圍</b> 市民大道五段 50 號・17 公頃國定古蹟全區核心工場</span>
+    <span><b>原片連結</b> <a href="https://www.youtube.com/watch?v=Wcq8oyWZLXE" target="_blank" rel="noopener">YouTube 1080p 完整紀錄 ↗</a></span>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="intro-band">
+    <p>「最壞的狀況都已經碰到了！」2017 年 6 月中旬梅雨季的一場豪大雨裡，臺北機廠鐵道博物館園區籌備處志工隊正進行對外開放前最關鍵的一次實戰培訓。就在這場培訓前一天，文化部剛正式發布新聞稿，宣告這座沉睡五年、佔地 17 公頃的國定古蹟，將於 <strong>7 月 19 日</strong> 迎來史上第一波預約導覽。</p>
+    <p>這支長達 2 小時 25 分鐘的珍貴紀錄，完整保存了臺北機廠「尚未動工修復、最原始粗獷」的工場面貌：前 27 分鐘由籌備處人員詳解「第一波導覽菜單」與揪團規定；後兩小時則由臺鐵文化志工 <strong>蘇允先生</strong> 領軍冒雨實走，把冰冷的廠房動線比喻為「去醫院掛號看診」，從速水和彥銅像基座、14 分鐘 360 鏟的蒸汽鍋爐、納莉淹水線與牆上師傅黑板，一路講到 EMU100 車尾燈翻牌與員工浴室長木桿。本篇筆記除還原現場臨場感，更於每章對照 <strong>2025 年國家鐵道博物館第一階段正式開館</strong> 後的最新現況，作為今日實地帶團的最佳備課指南。</p>
+  </section>
+
+  <!-- THREE HIGHLIGHTS -->
+  <section class="fleeting">
+    <div class="sec-head">
+      <h2>三個最難忘的現場亮點</h2>
+      <p>褪去觀光包裝的百年鐵道重鎮，處處藏著勞動者的智慧、階級與體溫</p>
+    </div>
+    <div class="clip-grid">
+      <article class="clip">
+        <span class="clip-tag">亮點 01・活的工場教室</span>
+        <h3>納莉淹水線與「牆壁就是黑板」</h3>
+        <p>走進油垢厚重的柴電工場，柱子上淡淡的<b>「納莉」</b>淹水線見證 2001 年水深逾 1.5 公尺、全廠一個月內搶修復工的奇蹟；轉角牆面上更留有老師傅親手繪製的 R20、R170 柴電機車構造圖——怕徒弟健忘，乾脆把整面牆當黑板！</p>
+      </article>
+      <article class="clip r">
+        <span class="clip-tag">亮點 02・百年鎮廠之寶</span>
+        <h3>1889 年英國蒸汽錘與「英國貴婦」翻牌</h3>
+        <p>鍛冶工場內從清代機器局一路打到 2012 年的 <b>1889 年英國蒸汽錘</b>，第一錘宣告開工、收工餘熱送往澡堂；客車工場裡三列並排的 <b>EMU100 英國貴婦</b>，蘇允老師親手扳動車尾紅色翻牌，讓鐵道迷與志工瞬間看懂前進與車尾的差別。</p>
+      </article>
+      <article class="clip g">
+        <span class="clip-tag">亮點 03・師徒浴場實演</span>
+        <h3>舉起沉重長木桿，替泡澡師傅調水溫</h3>
+        <p>走進媲美羅馬浴場的 1935 年員工浴室，蘇允老師不照本宣科談建築，而是直接抄起池邊那根沉甸甸的<b>長木桿</b>，伸向圓池中央示範菜鳥徒弟如何替泡澡中的師傅旋開冷水閥，全場笑聲不斷、把師徒倫理演得活靈活現。</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ROUTE COMPARISON -->
+  <section class="route-cmp">
+    <div class="sec-head">
+      <h2>2017 年首波試營運路線 vs. 2025–2026 鐵博開館現況</h2>
+      <p>從「戴安全帽走工地」到「國家鐵道博物館第一階段正式開館」的華麗轉身</p>
+    </div>
+    <div class="cmp-grid">
+      <div class="compare-col planned">
+        <h3>2017 年本片實走動線（修復前原貌） <small>10–40 人團預約・需戴安全帽</small></h3>
+        <div class="route-flow">
+          <span class="rf-node rail">小禮堂願景展</span>
+          <span class="rf-node hit">總辦公室／廠長室</span>
+          <span class="rf-node hit">組立工場（蒸汽鍋爐）</span>
+          <span class="rf-node hit">柴電工場（油垢原貌）</span>
+          <span class="rf-node">原動室外觀／水塔</span>
+          <span class="rf-node hit">鍛冶工場（1889 蒸汽錘）</span>
+          <span class="rf-node">新車工場（美援碑）</span>
+          <span class="rf-node hit">客車工場（EMU100）</span>
+          <span class="rf-node">露天移車臺／食堂</span>
+          <span class="rf-node hit">員工浴室（長木桿）</span>
+        </div>
+        <p class="cmp-note">2017 年 7 月 19 日起僅每週三、六開放共四團；廠區尚未全面修繕，地面滿是油垢積水與散落機具，原汁原味保留「剛停工五年」的工業現場氣息。</p>
+      </div>
+      <div class="compare-col actual">
+        <h3>2025/07/31 起第一階段開館現況 <small>常態開放北側 6 處古蹟建築</small></h3>
+        <div class="route-flow">
+          <span class="rf-node hit">總辦公室（常設展）</span>
+          <span class="rf-node hit">柴電工場（24 輛典藏車）</span>
+          <span class="rf-node hit">員工澡堂（氤氳時代展）</span>
+          <span class="rf-node rail">技工養成所</span>
+          <span class="rf-node rail">材料試驗所</span>
+          <span class="rf-node rail">大禮堂（職工生活展）</span>
+          <span class="rf-node hit">335m 南北通道</span>
+          <span class="rf-node hit">假日藍皮柴油車乘車</span>
+        </div>
+        <p class="cmp-note">2025 年 7 月 31 日「國家鐵道博物館」第一階段正式開館，民眾免湊團即可購票／入場參觀已修復的北側 6 棟古蹟；南側組立、鍛冶、客車工場則依修復期程陸續推進。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- STICKY NAV -->
+  <nav class="rail-nav" aria-label="章節快速導覽">
+    <span class="rn-lbl">章節直達</span>
+    <a href="#ch1"><span>01</span>首波開放與四大工區</a>
+    <a href="#ch2"><span>02</span>總辦公室與速水和彥</a>
+    <a href="#ch3"><span>03</span>組立工場與蒸汽鍋爐</a>
+    <a href="#ch4"><span>04</span>柴電工場與納莉淹水線</a>
+    <a href="#ch5"><span>05</span>鋼軌課、水塔與原動室</a>
+    <a href="#ch6"><span>06</span>鍛冶工場 1889 蒸汽錘</a>
+    <a href="#ch7"><span>07</span>新車工場與養成所史</a>
+    <a href="#ch8"><span>08</span>客車工場 EMU100 實車</a>
+    <a href="#ch9"><span>09</span>露天移車臺與員工食堂</a>
+    <a href="#ch10"><span>10</span>員工浴室與通勤小月台</a>
+  </nav>
+
+  <!-- CHAPTER 01 -->
+  <section class="station" id="ch1">
+    <div class="st-head">
+      <span class="st-num">CH 01</span>
+      <span class="st-time">00:00 – 39:57</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=Wcq8oyWZLXE&t=0s" target="_blank" rel="noopener">▶ 從 00:00 觀看</a>
+      <span class="st-tag">營運簡報</span>
+      <span class="st-tag riv">工區邏輯</span>
+    </div>
+    <h3>雨中登廠：2017 年首波開放前夕的志工實戰課</h3>
+    <div class="split-lr">
+      <div class="prose">
+        <p>鏡頭從大雨滂沱的市民大道入口揭開序幕：門旁立著《臺北機廠鐵道博物館園區願景展（06.09–12.31）》看板，轉角可見用退役鋼軌彎製鉚接而成的老雨棚，小禮堂展櫃裡則整齊陳列著標有 <b>CK120 擋火磚模</b>、代燃水箱專用杯的珍貴鑄造木模。</p>
+        <p>籌備處人員先向志工宣布熱騰騰的政策：文化部前一天剛發新聞稿，宣告 <strong>2017 年 7 月 19 日（星期三）</strong> 起每週三、六上下午開放四團，門檻放寬至 10–40 人民間自行揪團，6 月 20 日起電話受理；40 人大團進廠拆兩梯「向左走、向右走」，並預告找回在客車工場服務 <strong>34 年的退休員工</strong> 駐點解說。</p>
+        <p>接著臺鐵文化志工 <b>蘇允老師</b> 接棒，用一句極好懂的比喻替全場破冰：「臺北機廠的廠房位置不是哪裡有空地就亂蓋，就像人去醫院看病，掛號、分科檢查、開藥繳費都有順序！」他提醒大家先記「四大工區」再記工場，並點出北廠不同於專修客貨車的高雄機廠，重心全在 <strong>動力機車（蒸汽、柴電、電力）與電聯車</strong>；同時特別交代志工盯緊眼尖鐵道迷，因為油漆工場的 1315 車牌、原動室門口的煤炭渣，一草一木都是無價古蹟遺跡。</p>
+      </div>
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_08_28m30s.jpg" data-cap="28:30｜蘇允老師於小禮堂手持空拍工區圖開場，以「病人就醫」妙喻臺北機廠四大工區動線邏輯。">
+          <img src="images/shot_08_28m30s.jpg" alt="蘇允老師手持空拍地圖講解四大工區">
+        </button>
+        <figcaption><b>28:30</b> 蘇允老師手持自製空拍工區圖，先建立「工區功能＋空間位置」合體的導覽心法。</figcaption>
+      </figure>
+    </div>
+    <div class="triptych">
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_02_00m30s.jpg" data-cap="00:30｜雨中的舊鋼軌雨棚，由退役鋼軌彎製搭建而成，展現鐵道工場就地取材的實用美學。">
+          <img src="images/shot_02_00m30s.jpg" alt="舊鋼軌雨棚">
+        </button>
+        <figcaption><b>00:30</b> 退役鋼軌彎製而成的雨棚，是全廠最容易被忽略的鐵道細節。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_06_04m30s.jpg" data-cap="04:30｜小禮堂願景展櫃內陳列的蒸汽機車鑄造木模（ZA1-8 C12 CK120 擋火磚模）。">
+          <img src="images/shot_06_04m30s.jpg" alt="CK120 擋火磚木模">
+        </button>
+        <figcaption><b>04:30</b> 願景展櫃中的 CK120 擋火磚木模，見證北廠自行鑄造零件的實力。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_07_06m30s.jpg" data-cap="06:30｜籌備處人員詳解 7/19 首波開放預約辦法與八大導覽菜單。">
+          <img src="images/shot_07_06m30s.jpg" alt="籌備處人員簡報">
+        </button>
+        <figcaption><b>06:30</b> 籌備處人員簡報 7/19 首波「導覽菜單」與 10–40 人揪團規範。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">📌 走讀補註與點評</div>
+      <ul>
+        <li><b>拍攝日期勘誤</b>：YouTube 影片說明欄寫「2017.5.17」，但簡報中明確提到「6 月 14 日受訓、15 日媒體披露、昨天（6/16）文化部發新聞稿、6 月 20 日公告、7 月 19 日（三）開放」，且蘇允老師在 42:12 提及「今天是鐵路特考」（2017 年鐵路特考為 6 月 17–19 日），故本片實際拍攝日為 <b>2017 年 6 月 17 日（星期六）</b>。</li>
+        <li><b>帶團建議</b>：2025 年 7 月 31 日國家鐵道博物館第一階段開館後，一般散客即可購票入場，不再受 2017 年「10–40 人團預約、戴安全帽」限制；但蘇允老師的「醫院掛號分科」比喻至今仍是向一般大眾講解 17 公頃大廠最秒懂的開場白。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CHAPTER 02 -->
+  <section class="station" id="ch2">
+    <div class="st-head">
+      <span class="st-num">CH 02</span>
+      <span class="st-time">39:57 – 59:26</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=Wcq8oyWZLXE&t=2397s" target="_blank" rel="noopener">▶ 從 39:57 觀看</a>
+      <span class="st-tag riv">現代主義建築</span>
+      <span class="st-tag amb">人物典故</span>
+    </div>
+    <h3>總辦公室與廠長室：白領藍領的分門打卡與「臺北機廠之父」</h3>
+    <div class="split-rl">
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_11_43m30s.jpg" data-cap="43:30｜總辦公室一樓 1935 年原貌圓拱長廊，為鐵道部建築技師宇敷赳夫的代表作。">
+          <img src="images/shot_11_43m30s.jpg" alt="總辦公室一樓拱廊">
+        </button>
+        <figcaption><b>43:30</b> 1935 年原貌的一樓圓拱長廊，與 1966 年增建的方正二樓形成鮮明對比。</figcaption>
+      </figure>
+      <div class="prose">
+        <p>撐起雨傘走出廣場，蘇允老師先點出臺鐵「安全、準確、服務、創新」四字箴言與昔日用報廢零件焊製的 <b>「鐵甲武士」</b> 機器人，隨即指著草坪上兩組綠色火車輪軸笑道：以前新婚男員工報到，同事會拱他躺上輪軸練腹肌，證明你是體魄強健的男子漢！</p>
+        <p>步入 1935 年落成的 <b>總辦公室</b>，一樓優雅的圓拱長廊盡顯日治初期現代主義氣韻。這裡藏著鮮明的職場階級：<b>員級、高員級白領職員</b> 從正門警衛室旁小桌打卡，<b>藍領技工</b> 則從側門騎車進廠另處打卡；門前階梯原依北廠慣例為單數，卻因歷年淹水墊高地面變成兩階。一旁的戰時記憶更令人動容：1945 年臺北大轟炸時，盟軍炸彈擊中花園、組立工場與丁等防空洞，夜間留守搶修受創火車的職工，只能嚼著夾鹹菜的飯糰果腹。</p>
+        <p>進入木質護牆板的 <b>廠長室</b>，隔著雨窗望向左前方庭院中的臺鐵局徽基座——那正是 1936 年運轉課員工感念 <b>「臺北機廠之父」速水和彥</b> 所立銅像的原址。老師細數速水和彥（全廠規劃與帝大兼課）與 <b>宇敷赳夫</b>（建築設計）的雙雄功績，並唏噓提及速水戰後中風、引揚返日途中病逝海葬。走出花圃，火炬造型的 <b>「薪火相傳」碑</b> 靜靜立在雨中，呼應著鍛冶場徒弟晚上偷加班打拐杖送給退休師傅的深厚情誼。</p>
+      </div>
+    </div>
+    <div class="triptych">
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_10_42m30s.jpg" data-cap="42:30｜草坪上的綠色火車輪軸，留有新婚男員工躺上練腹肌的廠區趣聞。">
+          <img src="images/shot_10_42m30s.jpg" alt="新婚員工練腹肌雙輪軸">
+        </button>
+        <figcaption><b>42:30</b> 總辦公室前雙輪軸：新婚男員工的「男子漢腹肌考驗」。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_15_56m30s.jpg" data-cap="56:30｜從廠長室窗外遠眺庭院中的臺鐵局徽基座——原為 1936 年所立速水和彥銅像座基。">
+          <img src="images/shot_15_56m30s.jpg" alt="速水和彥銅像舊基座">
+        </button>
+        <figcaption><b>56:30</b> 廠長室窗外的臺鐵局徽基座，原為 1936 年速水和彥銅像所在。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_16_59m00s.jpg" data-cap="59:00｜以報廢轉向架零件焊製的火炬造型「薪火相傳 臺北機廠」紀念碑。">
+          <img src="images/shot_16_59m00s.jpg" alt="薪火相傳紀念碑">
+        </button>
+        <figcaption><b>59:00</b> 花圃中「薪火相傳」火炬碑，象徵百年技術與師徒精神。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">📌 走讀補註與點評</div>
+      <ul>
+        <li><b>年份勘誤兩處</b>：(1) 蘇允老師於 50:26 口述富岡基地於「2002 年」搬遷，實為口誤，臺北機廠係於 <b>2012 年 1 月（2012–2013 年）</b> 正式斷軌遷廠至桃園楊梅富岡車輛基地。(2) 總辦公室二樓增建年份，老師口述「民國 54 年（1965）」，籌備處簡報與史實均為 <b>民國 55 年（1966）</b>。</li>
+        <li><b>人物與現況補註</b>：速水和彥（1887–1946）原任總督府鐵道部工作課長兼運轉課長，1931 年擇定現址規劃「臺北鐵道工場」（1935 年 10 月 30 日落成）；宇敷赳夫則任鐵道部改良課建築技師。2025 年開館後，總辦公室已修復並現地重現正副廠長室、出納股與會議室原貌。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CHAPTER 03 -->
+  <section class="station" id="ch3">
+    <div class="st-head">
+      <span class="st-num">CH 03</span>
+      <span class="st-time">59:26 – 71:01</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=Wcq8oyWZLXE&t=3566s" target="_blank" rel="noopener">▶ 從 59:26 觀看</a>
+      <span class="st-tag">電力工區</span>
+      <span class="st-tag riv">蒸汽心臟</span>
+    </div>
+    <h3>組立工場：挑高 20.6 公尺無柱巨廳裡的蒸汽心臟與殉職忠魂</h3>
+    <figure class="fig pano-fig">
+      <button type="button" data-lb="images/shot_17_60m30s.jpg" data-cap="60:30｜組立工場挑高 20.6 公尺、長 168 公尺的鋼桁架大跨距無柱大廳，兩側大窗全採南北向避開東西曬。">
+        <img src="images/shot_17_60m30s.jpg" alt="組立工場無柱大廳全景">
+      </button>
+      <figcaption><b>60:30</b> 步入全廠最壯觀的組立工場：長 168 公尺、挑高 20.6 公尺無柱巨廳，兩側高窗全朝南北向開窗以防眩光。</figcaption>
+    </figure>
+    <div class="prose">
+      <p>跨進隸屬電力工區的 <b>組立工場</b>，所有人忍不住仰頭屏息：長 168 公尺、高 20.6 公尺的鋼桁架無柱空間，左右進廠股道可同時容納約 10 輛動力機車，上方高懸的大噸位天車負責在三、四級大保養時，將沉重車體與轉向架整個吊起分離。</p>
+      <p>場中央並排著兩座渾厚黝黑的蒸汽機車鍋爐（日治稱「汽罐」）：<b>CT273</b>（本車存花蓮）與 <b>DT668</b>（本車存彰化）。蘇允老師站到火箱口前，生動比劃昔日司爐員 <b>「14 分鐘鏟 360 鏟煤」</b> 的硬功夫——煤要鋪得均勻火才旺，水經小煙管燒成飽和蒸汽、再入大煙管去水升溫為每平方公分 15 公斤壓力的過熱蒸汽，才拉得動百噸列車。</p>
+      <p>走到側線股道旁，老師語氣轉為肅穆。廠內流傳一條不成文禁忌：側線永遠要留一輛車，車一清空就會有下一輛事故車進來！北廠搬遷前最後留守的，正是 2012 年 <b>太魯閣號 TEMU1000 埔心平交道事故車</b>。為保住全車乘客性命，司機員 <b>蔡崇輝</b> 死命拉煞車未曾離開駕駛座，當場因公殉職；經家屬與臺鐵力爭，最終獲准入祀忠烈祠，民國 103 年同日全線列車並同步鳴笛五秒致敬。</p>
+    </div>
+    <div class="diptych">
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_18_63m00s.jpg" data-cap="63:00｜組立工場內並陳的 CT273 與 DT668 蒸汽機車鍋爐，見證外燃機時代的厚重工藝。">
+          <img src="images/shot_18_63m00s.jpg" alt="CT273 與 DT668 蒸汽鍋爐">
+        </button>
+        <figcaption><b>63:00</b> CT273 與 DT668 蒸汽鍋爐並陳，厚實鋼板與鉚釘近在咫尺。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_19_65m00s.jpg" data-cap="65:00｜蒸汽機車鍋爐火箱端特寫，司爐員當年須於行駛間均勻投煤維持 15 kg/cm² 蒸氣壓。">
+          <img src="images/shot_19_65m00s.jpg" alt="蒸汽鍋爐火箱特寫">
+        </button>
+        <figcaption><b>65:00</b> 火箱爐口特寫：「14 分鐘 360 鏟」就是從這裡把煤甩進熊熊火海。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">📌 走讀補註與點評</div>
+      <ul>
+        <li><b>事故日期勘誤</b>：蘇允老師於 68:31 口述埔心平交道太魯閣號事故為「民國 101 年 1 月 19 日」，史實正確日期為 <b>民國 101 年（2012）1 月 17 日</b> 上午 8 時 42 分（278 次太魯閣號撞擊違規闖越幸福水泥廠平交道之砂石車）；殉職司機員為 <b>蔡崇輝</b>，獲銓敘部認定最高等級「冒險犯難」因公撫卹並入祀忠烈祠。</li>
+        <li><b>尺寸補註</b>：組立工場長約 168 公尺、挑高約 20.6 公尺（屋脊最高處逾 20 公尺，中央寬度約 20–24 公尺），為臺北機廠最雄偉的無柱鋼結構空間；2025 年第一階段開館時屬南側修復區尚未常態開放，待第二階段開放後必是震撼全場的王牌站點。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CHAPTER 04 -->
+  <section class="station" id="ch4">
+    <div class="st-head">
+      <span class="st-num">CH 04</span>
+      <span class="st-time">71:01 – 84:18</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=Wcq8oyWZLXE&t=4261s" target="_blank" rel="noopener">▶ 從 71:01 觀看</a>
+      <span class="st-tag">柴電工區</span>
+      <span class="st-tag amb">防災奇蹟</span>
+    </div>
+    <h3>柴電工場：木煉瓦、納莉淹水線與「牆壁就是黑板」的師傅教室</h3>
+    <div class="split-lr">
+      <div class="prose">
+        <p>從明亮高聳的組立工場踏入 <b>柴電工場</b>，空氣裡頓時多了一股沉厚的機油味，光線也明顯幽暗許多。蘇允老師解釋：蒸汽機車是外燃機，柴電機車則是內燃機，柴油油垢極重，地板上原本一塊塊拼鋪於 RC 混凝土上的 <b>「木煉瓦」</b>（用以緩衝重物墜落），早已被一層厚實難刮的油垢覆蓋，工場每年都得像洗廚房抽油煙機般徹底刮洗一次。</p>
+        <p>走到一根斑駁水泥柱前，老師壓低聲音指著一道快褪色的手寫線條——上面寫著 <b>「納莉」</b> 兩個字。臺北機廠經歷兩次大水災：民國 76 年 10 月 25 日 <b>琳恩颱風</b> 淹水逾 1 公尺，民國 90 年 <b>納莉風災</b> 更淹到 1.2 至 1.6 公尺，柴油浮滿全場。當年臺鐵立下軍令狀連夜加班，竟在 <strong>一個月內</strong> 將所有泡水機具與車輛全數洗淨復工！</p>
+        <p>秘訣之一，就在工場內外兩座 <b>「蘇打水池」</b>：將拆解的引擎與轉向架以蒸汽加溫浸泡 24 小時，隔天撈起來宛如新品，馬達再送電二廠進烤箱烘乾。臨走前，老師停在一面黑板牆前，上面滿是老師傅手繪的 <b>R20、R170 柴電機車</b> 引擎與燃油馬達構造圖——因為徒弟老是問了又忘，師傅索性畫在牆上。老師動情總結：「牆壁就是黑板，工廠就是教室！」</p>
+      </div>
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_27_82m30s.jpg" data-cap="82:30｜蘇允老師指著柴電工場牆上師傅親手繪製的 R20／R170 柴電機車構造圖：「牆壁就是黑板，工廠就是教室」。">
+          <img src="images/shot_27_82m30s.jpg" alt="柴電工場牆上師傅手繪黑板">
+        </button>
+        <figcaption><b>82:30</b> 師傅把 R20／R170 柴電機車構造直接畫在牆上，成為最動人的工場教室。</figcaption>
+      </figure>
+    </div>
+    <div class="diptych">
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_25_78m00s.jpg" data-cap="78:00｜水泥柱上極為珍貴的「納莉」淹水線手寫標記特寫，見證 2001 年風災逾一米半水深。">
+          <img src="images/shot_25_78m00s.jpg" alt="納莉風災淹水線標記">
+        </button>
+        <figcaption><b>78:00</b> 柱上淡淡的「納莉」淹水線，記錄 2001 年水淹柴電工場的驚心高度。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_26_80m30s.jpg" data-cap="80:30｜柴電工場長條檢修壕溝與厚重油垢地板，當年地下鐵道施工也曾導致 40 噸天車位移異音。">
+          <img src="images/shot_26_80m30s.jpg" alt="柴電工場檢修溝道">
+        </button>
+        <figcaption><b>80:30</b> 2017 年尚未修復前的柴電工場實況，長條檢修溝與厚重油垢清晰可見。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">📌 走讀補註與點評</div>
+      <ul>
+        <li><b>2025 開館華麗變身</b>：柴電工場正是 2025 年 7 月 31 日國家鐵道博物館第一階段開館的核心展館！館方推出常設展《動力・火車－柴電工場》，靜態陳列 <b>24 輛經嚴謹考據修復的典藏車輛</b>，並以大型滑軌螢幕與「柴電劇場」重現牽引馬達（電樞）檢修流程。帶團時不妨秀出本頁 2017 年「滿地油垢」的對照照片，觀眾會立刻驚嘆修復團隊的功力！</li>
+        <li><b>納莉風災日期</b>：民國 90 年（2001）9 月 17 日納莉颱風重創臺北盆地，基隆河溢堤與忠孝東路排水不及導致北廠與臺北捷運同步淹水。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CHAPTER 05 -->
+  <section class="station" id="ch5">
+    <div class="st-head">
+      <span class="st-num">CH 05</span>
+      <span class="st-time">84:18 – 91:30</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=Wcq8oyWZLXE&t=5058s" target="_blank" rel="noopener">▶ 從 84:18 觀看</a>
+      <span class="st-tag riv">鋼軌力學</span>
+      <span class="st-tag">全廠心臟</span>
+    </div>
+    <h3>鋼軌演進課、原動室與丁等防空洞：撐起全廠脈動的蒸汽源頭</h3>
+    <div class="prose">
+      <p>走出柴電工場，暴雨傾盆而下，整隊志工擠在舊鋼軌雨棚下躲雨。蘇允老師信手拈來，指著腳下鋼軌開起一堂超硬核的 <b>「鋼軌演進課」</b>，從清代劉銘傳一路講到當代高鐵時代的 60 公斤軌；接著又以「人高腿長跑得快」妙喻蒸汽機車動輪——直徑近 1.8 至 2 公尺的大輪專跑客運快車，小而多輪則增加黏著力與牽引力，專拉沉重貨運列車。</p>
+    </div>
+    <div class="era-grid">
+      <div class="era-card">
+        <span>清代劉銘傳時期</span>
+        <h4>36 磅輕軌</h4>
+        <p>每碼約 36 磅（換算每公尺約 18 公斤），承載清代早期小型蒸汽機車。</p>
+      </div>
+      <div class="era-card g">
+        <span>日治改軌至美援</span>
+        <h4>37 公斤軌</h4>
+        <p>日治改線重築，戰後透過美援全面換裝 37 公斤重軌提升運能。</p>
+      </div>
+      <div class="era-card">
+        <span>民國 60 年代電氣化</span>
+        <h4>50 公斤軌</h4>
+        <p>西部幹線鐵路電氣化後車重與車速倍增，全面升級 50 公斤軌。</p>
+      </div>
+      <div class="era-card g">
+        <span>近年幹線升級</span>
+        <h4>60 公斤軌</h4>
+        <p>因應高速自強號與重載列車需求，正線逐步換裝最高等級 60 公斤軌。</p>
+      </div>
+    </div>
+    <div class="diptych">
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_29_88m30s.jpg" data-cap="88:30｜80 噸高架水塔、綠草漫生的廠區軌道與後方市民大道高架橋。">
+          <img src="images/shot_29_88m30s.jpg" alt="80 噸水塔與股道">
+        </button>
+        <figcaption><b>88:30</b> 供應全廠清洗與鍋爐用水的 80 噸高架水塔，與綠意盎然的舊股道。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_30_89m30s.jpg" data-cap="89:30｜原動室外觀特寫：向下斜開的百葉窗（二戰防空遮光設計）與門前卸煤廠小牆。">
+          <img src="images/shot_30_89m30s.jpg" alt="原動室與向下百葉窗">
+        </button>
+        <figcaption><b>89:30</b> 原動室向下斜開的防空百葉窗與卸煤廠小牆，內設三座大鍋爐供應全廠蒸汽。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">📌 走讀補註與點評</div>
+      <ul>
+        <li><b>換算微調</b>：清代劉銘傳鐵路 36 磅軌係指「每碼（0.9144 公尺）重 36 磅」，換算公制約為 <b>17.86 公斤／公尺</b>（老師現場心算約 22 公斤略高）。</li>
+        <li><b>原動室能源循環</b>：原動室猶如北廠的肺與心臟，燃煤燒出高壓蒸汽，先送往鍛冶工場驅動蒸汽錘，再將尾段餘熱蒸汽送至員工浴室加熱洗澡水，展現 1930 年代極具環保思維的工業能源循環。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CHAPTER 06 -->
+  <section class="station" id="ch6">
+    <div class="st-head">
+      <span class="st-num">CH 06</span>
+      <span class="st-time">91:30 – 97:44</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=Wcq8oyWZLXE&t=5490s" target="_blank" rel="noopener">▶ 從 91:30 觀看</a>
+      <span class="st-tag">鎮廠之寶</span>
+      <span class="st-tag amb">百年機具</span>
+    </div>
+    <h3>鍛冶工場：1889 年英國蒸汽錘與震天價響的打鐵人生</h3>
+    <div class="split-rl">
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_31_93m00s.jpg" data-cap="93:00｜鍛冶工場鎮廠之寶——1889 年英國製 1/4 噸蒸汽錘（臺工 145 號），從清代機器局一路服役至 2012 年。">
+          <img src="images/shot_31_93m00s.jpg" alt="1889 年英國蒸汽錘">
+        </button>
+        <figcaption><b>93:00</b> 鎮廠之寶 1889 年英國製蒸汽錘，上方雙蒸汽管一拉一送，操作座前設有護腿擋板。</figcaption>
+      </figure>
+      <div class="prose">
+        <p>路過二戰列為「丁等防空洞」的掩體，眾人終於踏進全廠最具歷史分量的 <b>鍛冶工場</b>。映入眼簾的，正是讓無數文史與鐵道迷朝聖的 <b>1889 年英國製蒸汽錘</b>！這座從清末一路打到 2012 年停工的活古蹟，靠上方兩根蒸汽管一拉一送往復重擊，操作員面對鐵砧就座、雙腿前還裝有一塊鐵擋板，以防打鐵瞬間火星噴濺傷腿。</p>
+        <p>鍛冶工場專責把燒紅的鋼胚敲出「粗胚」，精修再交後續工場；現場高溫如火爐，旁側架著巨大電扇，滿地與滿牆擺著數不清的鍛造夾鉗 <b>「給西」</b>。蘇允老師盛讚這群打鐵師傅手藝神乎其技——不只造火車零件，連熨斗、刀具都能自己打出來！現場他也誠實比對兩派文獻對這座最老蒸汽錘的噸位爭議（1/2 噸 vs. 1/4 噸），並指認旁側另兩座 1 噸、2 噸日本製蒸汽錘與電動錘。</p>
+      </div>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">📌 走讀補註與點評</div>
+      <ul>
+        <li><b>蒸汽錘規格核對</b>：這座鎮廠之寶財產編號為 <b>「臺工 145 號」</b>，為英國 1889 年製造（Rigby's Patent 型式），確切規格為 <b>1/4 噸（0.25 噸）</b>，由清代劉銘傳「臺北機器局」購入（1900 年日治鐵道部接管登帳），一路服役超過 120 年至 2012 年北廠停工！廠內另存 1 噸與 2 噸蒸汽錘（含日本製機具）。</li>
+        <li><b>帶團故事點</b>：講鍛冶工場時，最能打動觀眾的正是籌備處簡報提過的「一天作息起迄」——清晨第一錘震天價響宣告全廠開工，黃昏最後一錘落下、餘熱蒸汽送進澡堂，洗去一身煤灰與疲憊。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CHAPTER 07 -->
+  <section class="station" id="ch7">
+    <div class="st-head">
+      <span class="st-num">CH 07</span>
+      <span class="st-time">97:44 – 117:47</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=Wcq8oyWZLXE&t=5864s" target="_blank" rel="noopener">▶ 從 97:44 觀看</a>
+      <span class="st-tag">美援建廠</span>
+      <span class="st-tag riv">人才培育</span>
+    </div>
+    <h3>車輛工區與新車工場：外銷泰國榮光、虎斑印記與技工養成所</h3>
+    <div class="prose">
+      <p>踏進車輛工區，第一代自強號 <b>EMU100「英國貴婦」</b> 赫然現身！蘇允老師先教看車身密碼（104 是第 4 輛、50 是車重、T 代表拖車兼有廁所），隨即帶出改變臺灣鐵道安全史的 <b>民國 70 年（1981）3 月 8 日婦女節新竹頭前溪橋事故</b>：1002 次自強號撞上闖越平交道砂石車翻落溪底，促成臺鐵全面取消無人看守的 <b>「第四種平交道」</b>，並在優雅的英國貴婦車頭漆上橘黃相間 <b>「虎斑警戒色」</b>（「貴婦變紋身」）。</p>
+      <p>轉進 <b>民國 48 年（1959）美援基金興建的新車工場</b>（柱子較組立工場稀疏寬敞），門牆鑲著臺鐵光復後在位最久（12 年）的 <b>莫衡局長奠基紀念碑</b> 與第六任省主席 <b>周至柔題匾</b>。蘇允老師形容：其他工場是「修衣服、改衣服」，新車工場是「做新衣服」，當年甚至成功外銷列車至泰國！隨後老師更完整梳理臺鐵百年人才培育史——從 1930 年代上埤頭教習所、1938 年北廠 <b>技工養成所</b>（招收 15–17 歲國中畢業生住校、兩年半學制：半年預科＋兩年本科，成績好分發客車工場、差一點進鍛冶場「接受火的考驗」），直到民國 71 年停招改國家考試與北投員訓中心，最後指認地上 8 點 20 分出勤站隊編號與 <b>鈑金工場派工大黑板</b>。</p>
+    </div>
+    <div class="triptych">
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_35_105m00s.jpg" data-cap="105:00｜新車工場入口牆上的民國 48 年臺鐵局長莫衡奠基紀念碑與臺灣省主席周至柔題匾。">
+          <img src="images/shot_35_105m00s.jpg" alt="莫衡與周至柔紀念碑">
+        </button>
+        <figcaption><b>105:00</b> 民國 48 年莫衡局長奠基碑與周至柔題匾，見證美援造車里程碑。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_36_106m00s.jpg" data-cap="106:00｜雨中露天股道上的橘色 S200／S400 柴電調車機車（S＝Switch），背景為市民大道高架。">
+          <img src="images/shot_36_106m00s.jpg" alt="S200/S400 調車機車">
+        </button>
+        <figcaption><b>106:00</b> 露天股道上的 S200／S400 柴電調車機車（S＝Switch）。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_38_116m30s.jpg" data-cap="116:30｜「鈑金工場常態值班人員派工紀錄」大黑板，凝結北廠遷廠前最後的日常工作秩序。">
+          <img src="images/shot_38_116m30s.jpg" alt="鈑金工場派工紀錄黑板">
+        </button>
+        <figcaption><b>116:30</b> 鈑金工場常態值班派工黑板與 8 點 20 分站隊點名編號。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">📌 走讀補註與點評</div>
+      <ul>
+        <li><b>外銷泰國史實補註</b>：臺鐵於 <b>1964 年</b> 標得泰國鐵路局 <b>100 輛守車（Brake Van，俗稱迷你守車）</b> 國際採購案，1965 年於臺北機廠新車工場製造完成並海運外銷，開創臺灣鐵道車輛外銷先河；周至柔題字為「經建始基」、莫衡題字為「台北機廠新車製造廠奠基紀念」。</li>
+        <li><b>頭前溪橋事故補註</b>：1981 年 3 月 8 日 1002 次 EMU100 自強號出軌翻落頭前溪河床，造成 30 人死亡、130 人輕重傷，成為臺鐵全面淘汰第四種平交道與增設車頭虎斑警戒塗裝的分水嶺。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CHAPTER 08 -->
+  <section class="station" id="ch8">
+    <div class="st-head">
+      <span class="st-num">CH 08</span>
+      <span class="st-time">117:47 – 127:05</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=Wcq8oyWZLXE&t=7067s" target="_blank" rel="noopener">▶ 從 117:47 觀看</a>
+      <span class="st-tag">實車互動</span>
+      <span class="st-tag riv">八國聯軍</span>
+    </div>
+    <h3>客車工場 EMU100 實車課：尾燈翻牌、臺鐵八國聯軍與 30–38 度漏斗角</h3>
+    <div class="split-lr">
+      <div class="prose">
+        <p>步入「安全第一」大橫樑下的 <b>客車工場</b>，三列 <b>EMU100「英國貴婦」</b> 並排而立，畫面震撼得像電影場景。蘇允老師站在 ED 駕駛車前（D＝駕駛艙、沒有廁所，水喝太多要去隔壁車廂），伸手把車頭前端的 <b>紅色尾燈標誌牌</b> 一上一下扳給全場看：「當車頭就翻下來不亮，變最後一節車尾就翻起來全紅亮尾燈——下次看火車照片就知道是前進還是後退！」</p>
+        <p>趁著躲雨，老師抬頭介紹長形工場專屬的 <b>鋸齒狀屋頂與太子樓</b> 通風設計，接著一口氣幫大家把 <b>「臺鐵八國聯軍」</b> 點完名：英國 EMU100、南非 EMU200/1200、義大利 EMU300（門旁冷氣孔超明顯）、韓國＋南非 PP 自強號 E1000、美國柴電、日本太魯閣／普悠瑪，再加上湖口站南下左手邊的臺灣車輛公司（EMU800 與淡海、高雄輕軌）！</p>
+        <p>最後他拋出一個鮮為人知的冷知識：佔地 17 公頃的臺北機廠遷廠前，其實曾認真評估過 <b>臺東池上 90 餘公頃</b> 臺糖與退輔會用地，最終才落腳 57 公頃的富岡基地；而且所有臺鐵機廠進廠股道都呈 <b>「漏斗型」</b>、與正線保持 <strong>30 至 38 度</strong> 的最佳夾角。</p>
+      </div>
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_39_122m00s.jpg" data-cap="122:00｜客車工場「安全第一」橫樑下三列並排的 EMU100 英國貴婦，蘇允老師現場示範尾燈翻牌。">
+          <img src="images/shot_39_122m00s.jpg" alt="客車工場三列 EMU100 並排">
+        </button>
+        <figcaption><b>122:00</b> 客車工場「安全第一」橫樑下並排的 EMU100 英國貴婦，全片最具代表性的鐵道構圖。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">📌 走讀補註與點評</div>
+      <ul>
+        <li><b>「八國聯軍」國別補註</b>：若細數臺鐵歷代引進主力車輛，除老師點名的英、南非、義、韓、美、日、臺外，尚有早期德國／瑞典／瑞士機電元件（如 EMU100 英國 GEC、PP 推拉式機車頭為南非 UCW 造車體＋英國 GEC 機電、客車為韓國現代製造），民間常戲稱臺鐵維修團隊是「全世界最會修萬國牌火車的超級技師」。</li>
+        <li><b>帶團亮點</b>：EMU100 空氣彈簧轉向架（見 103:00 截圖）造就了公認「最平穩舒適的自強號」口碑，帶長輩團時一提「英國貴婦」與「頭前溪橋後加塗貓頭鷹虎斑紋」，往往能瞬間喚起大家搭第一代自強號的青春回憶。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CHAPTER 09 -->
+  <section class="station" id="ch9">
+    <div class="st-head">
+      <span class="st-num">CH 09</span>
+      <span class="st-time">127:05 – 133:29</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=Wcq8oyWZLXE&t=7625s" target="_blank" rel="noopener">▶ 從 127:05 觀看</a>
+      <span class="st-tag riv">空間神設計</span>
+      <span class="st-tag amb">食堂人情味</span>
+    </div>
+    <h3>東側露天吊車臺、橫向移車臺與免費加飯的員工食堂</h3>
+    <div class="split-rl">
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_40_131m00s.jpg" data-cap="131:00｜雨中行經高聳的東側露天吊車鋼桁架與橫向移車臺廊道，左側為木模室與舊廠房。">
+          <img src="images/shot_40_131m00s.jpg" alt="東側露天吊車臺與橫向移車臺">
+        </button>
+        <figcaption><b>131:00</b> 解決腹地縱深不足的「神設計」：高聳鋼桁架露天吊車臺與橫向移車臺。</figcaption>
+      </figure>
+      <div class="prose">
+        <p>冒雨轉進東側廊道，兩排高聳鋼桁架撐起的 <b>露天吊車臺與橫向移車臺</b> 氣勢驚人。籌備處開場時曾盛讚這是解決垂直縱深不足的「神設計」；蘇允老師實地走到軌道旁，更指出一處巧妙細節：移車臺邊緣保留了微幅坡度，讓車體或轉向架推到坡度上，不必開動力就能靠重力自動 <b>「流放」</b> 滑入定位！</p>
+        <p>隨行的資深前輩也忍不住話匣子大開：早年有一位專責老師傅操作移車臺，早上順便開兩門小車幫大家收便當去蒸、中午再送回來；他退休後才改成各領班輪值、各廠自設蒸飯箱。轉過昔日下班揮拍的 <b>員工網球場</b>，停在 <b>員工食堂</b> 門前，老師笑談北廠便當跟一般臺鐵排骨便當不同，全是有溫度的家常菜，員工早年就有環保概念自帶便當盒掛牌，飯跟湯免費加到飽——「阿姨看我年輕一直往我碗裡加一大坨！」對照富岡基地便當，則多了一股道地客家味。</p>
+      </div>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">📌 走讀補註與點評</div>
+      <ul>
+        <li><b>帶團安全提醒</b>：移車臺高架桁架在未全面修復前曾有局部鏽蝕剝落風險（影片中老師不斷提醒「靠右走」）；日後導覽此區時，可引導觀眾先看地面垂直交錯的軌道，再想像百噸車體橫著滑過眼前的壯觀畫面。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CHAPTER 10 -->
+  <section class="station" id="ch10">
+    <div class="st-head">
+      <span class="st-num">CH 10</span>
+      <span class="st-time">133:29 – 145:26</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=Wcq8oyWZLXE&t=8009s" target="_blank" rel="noopener">▶ 從 133:29 觀看</a>
+      <span class="st-tag">羅馬浴場</span>
+      <span class="st-tag amb">職工生活</span>
+    </div>
+    <h3>員工浴室：羅馬浴場圓池、長木桿調水溫與天橋下的通勤小月台</h3>
+    <div class="prose">
+      <p>全身幾乎淋透的志工們笑著衝進壓軸終點——1935 年落成、人氣最高的 <b>「員工浴室」</b>。入口長排洗手台的水龍頭全由北廠技工自己車製，外面花錢也買不到；當年下午 4 點一到便開放男性職工泡澡洗去滿身油汗（全廠一兩千名員工中，女性僅任職辦公室與會計室）。</p>
+      <p>在半圓拱頂與高挑拱窗灑落的天光下，蘇允老師抄起池邊一根沉甸甸的 <b>長木桿</b>，把全場氣氛推向最高潮：「以前師徒階級分明，都是師傅先進圓池泡，菜鳥徒弟就拿這根木桿站池邊——師傅喊太燙了，就伸進池中央戳、轉動冷水閥門（可別把師傅煮熟啦！）。」志工們輪番試舉驚呼好重，還打趣尋找角落裡躲起來的展覽「洗澡假人」。</p>
+      <p>結尾老師補上鮮為人知的下班交通史：洗得香噴噴的職工穿過柴電工場、走到今市民大道天橋下的 <b>「員工通勤小月台」</b>，搭下午 4 點 20／30 分員工通勤列車回家；1930 年代後期甚至還有每天兩班專車巴士送員工去西門町採買！而在連線松山站的年代，清晨五點多進維修車、下午送回松山，構成臺北機廠生生不息的百年日常。</p>
+    </div>
+    <div class="diptych">
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_41_138m30s.jpg" data-cap="138:30｜1935 年落成的員工浴室中央圓形大浴池、半圓拱頂與高挑拱窗，被譽為臺北機廠的羅馬浴場。">
+          <img src="images/shot_41_138m30s.jpg" alt="員工浴室羅馬浴場圓池">
+        </button>
+        <figcaption><b>138:30</b> 媲美羅馬浴場的 1935 年員工浴室圓形浴池，池壁仍清晰可見昔日水位痕跡。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_42_139m30s.jpg" data-cap="139:30｜現場志工實地舉起沉重長木桿伸向池中央，模擬昔日徒弟替泡澡師傅調節冷熱水閥門。">
+          <img src="images/shot_42_139m30s.jpg" alt="長木桿調節水溫示範">
+        </button>
+        <figcaption><b>139:30</b> 現場試舉長木桿替師傅調水溫，讓建築空間瞬間活出職人溫度。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">📌 走讀補註與點評</div>
+      <ul>
+        <li><b>2025 開館新亮點</b>：員工澡堂為臺北機廠最早指定古蹟的明星建築，2025 年 7 月 31 日第一階段開館推出常設展 <b>《氤氳時代－員工澡堂》</b>，結合 1930 年代模型、現地展與藝術家廖建忠《蒸汽體 X》水霧光影裝置，重現當年熱氣蒸騰的澡堂情境；週末假日還可搭配園區 <b>藍皮柴油客車動態乘車體驗</b>！</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FINAL ASSESSMENT & ERRATA TABLE -->
+  <section class="review-sec">
+    <div class="sec-head">
+      <h2>走讀總評與文史核對表</h2>
+      <p>2017 年大雨 145 分鐘志工培訓的歷史價值、導覽借鏡與 12 項口述核對</p>
+    </div>
+    <div class="review-grid">
+      <article class="rev-card">
+        <h3>不可複製的「修復前原貌」史料</h3>
+        <p>這支影片珍貴之處在於凝結了 2017 年 7 月首波開放前夕「最原汁原味」的北廠：滿地油垢的柴電工場、淡淡的納莉淹水線、鈑金派工黑板與未經修飾的圓池浴場，是 2025 年開館後絕佳的「今昔對照」教材。</p>
+      </article>
+      <article class="rev-card">
+        <h3>雙重視角：官方菜單＋職人溫度</h3>
+        <p>前段籌備處人員交代公共治理、揪團門檻與導覽菜單；後段蘇允老師則用「醫院看診」「牆壁就是黑板」「長木桿調水溫」把艱深工業遺產轉化為有笑有淚的職人故事，堪稱導覽敘事典範。</p>
+      </article>
+      <article class="rev-card">
+        <h3>2025–2026 實地帶團動線建議</h3>
+        <p>目前國家鐵道博物館第一階段已常態開放北側 6 棟古蹟（總辦公室、柴電工場、員工澡堂、大禮堂、技工養成所、材料試驗所）與 335 公尺南北通道；帶團宜善用本頁 2017 原貌截圖對照修復後展場，並預留假日藍皮柴油車體驗時間。</p>
+      </article>
+    </div>
+
+    <h3 style="font-size:19px;margin:20px 0 12px;color:var(--rail)">口述內容 vs. 文史補註對照表</h3>
+    <div class="errata-wrap">
+      <table class="errata-tbl">
+        <thead>
+          <tr>
+            <th>時間／站點</th>
+            <th>影片標記或現場口述內容</th>
+            <th>文史核對與帶團補註</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>片頭說明欄</td>
+            <td>YouTube 說明欄標記日期「2017.5.17」</td>
+            <td><b>日期勘誤</b>：對照片中 6/14 受訓、6/16 文化部發新聞稿、6/20 公告、7/19 開放與「今天鐵路特考」，實拍日期應為 <b>2017 年 6 月 17 日（六）</b>。</td>
+          </tr>
+          <tr>
+            <td>43:35・總辦公室</td>
+            <td>蘇允老師口述總辦公室「民國 54 年」加蓋二樓</td>
+            <td><b>年份微調</b>：總辦公室 1935 年落成原為一層樓，依官方文史與籌備處簡報，二樓增建於 <b>民國 55 年（1966 年）</b>。</td>
+          </tr>
+          <tr>
+            <td>50:26・總辦公室</td>
+            <td>口述富岡基地「在 2002 年搬過去」</td>
+            <td><b>年份口誤</b>：臺北機廠係於 <b>2012 年 1 月（2012–2013 年）</b> 正式斷軌遷廠至桃園楊梅富岡車輛基地。</td>
+          </tr>
+          <tr>
+            <td>55:55・廠長室</td>
+            <td>ASR 字幕誤識為「宿水核硬／宇夫舊夫」</td>
+            <td><b>人名正字</b>：分別為「臺北機廠之父」<b>速水和彥</b>（總規劃，1887–1946）與鐵道部改良課建築技師 <b>宇敷赳夫</b>（建築設計）。</td>
+          </tr>
+          <tr>
+            <td>68:31・組立工場</td>
+            <td>太魯閣號埔心平交道事故「民國 101 年 1 月 19 日」</td>
+            <td><b>日期勘誤</b>：278 次太魯閣號事故實際發生於 <b>民國 101 年（2012）1 月 17 日</b> 上午 8 時 42 分，殉職司機員為 <b>蔡崇輝</b>。</td>
+          </tr>
+          <tr>
+            <td>72:32・柴電工場</td>
+            <td>民國 76 年琳恩颱風、民國 90 年納莉風災</td>
+            <td><b>日期補註</b>：琳恩颱風侵臺致災為 <b>1987 年 10 月 24–25 日</b>；納莉風災淹沒臺北盆地為 <b>2001 年 9 月 17 日</b>。</td>
+          </tr>
+          <tr>
+            <td>84:50・鋼軌演進</td>
+            <td>清代 36 磅鋼軌換算「差不多 22 公斤左右」</td>
+            <td><b>換算微調</b>：英制 36 磅／碼換算公制應約為 <b>17.86 公斤／公尺</b>（每磅 0.4536 kg ÷ 0.9144 m）。</td>
+          </tr>
+          <tr>
+            <td>94:46・鍛冶工場</td>
+            <td>1889 年最老蒸汽錘書上寫 1/2 噸、聯盟資料寫 1/4 噸</td>
+            <td><b>規格確認</b>：該座 1889 年英國製「臺工 145 號」蒸汽錘確為 <b>1/4 噸（0.25 噸）</b>，係清代臺北機器局遺珍，沿用至 2012 年。</td>
+          </tr>
+          <tr>
+            <td>101:03・車輛工區</td>
+            <td>民國 70 年 3 月 8 日新竹頭前溪橋 EMU100 事故</td>
+            <td><b>史實核對</b>：日期與車次（1002 次）完全正確，造成 30 死 130 傷，直接促成淘汰「第四種平交道」與加塗虎斑警戒色。</td>
+          </tr>
+          <tr>
+            <td>105:13・新車工場</td>
+            <td>民國 48 年美援新車工場造車「外銷到泰國」</td>
+            <td><b>史實補註</b>：1964 年標得泰國鐵路局 <b>100 輛守車（迷你守車）</b> 訂單，1965 年製造外銷，為臺灣鐵道車輛出口首例。</td>
+          </tr>
+          <tr>
+            <td>125:45・客車工場</td>
+            <td>北廠 17 公頃、舊高雄機廠 27 公頃、富岡基地 57 公頃</td>
+            <td><b>現況補註</b>：臺北機廠 2015 年全區指定國定古蹟，2019 年成立籌備處，已於 <b>2025 年 7 月 31 日</b> 第一階段正式開館。</td>
+          </tr>
+          <tr>
+            <td>134:11・員工浴室</td>
+            <td>開放時間與 2017 年團進團出限制</td>
+            <td><b>現況更新</b>：2025 年起員工澡堂常態開放並設常設展《氤氳時代》，結合《蒸汽體 X》水霧藝術裝置，無須再受限於 2017 年每週三、六預約團。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span>整理依據：2017/06/17 臺北機廠鐵道博物館園區籌備處志工培訓・蘇允先生導覽錄影（145:26）</span>
+  <span>共 10 章節・精選 24 張現場截圖・完整 14 站逐字與 42 張圖請見<a href="../taipei-railway-workshop-archive/index.html">檢索資料庫版</a></span>
+</footer>
+
+<!-- LIGHTBOX -->
+<div id="lb" role="dialog" aria-modal="true" aria-label="圖片放大檢視">
+  <img id="lbImg" src="" alt="">
+  <div class="bar">
+    <button id="lbPrev" type="button" aria-label="上一張">‹</button>
+    <span id="lbCap"></span>
+    <button id="lbNext" type="button" aria-label="下一張">›</button>
+    <button id="lbClose" type="button" aria-label="關閉">✕</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  const btn = document.getElementById('themeBtn');
+  const root = document.documentElement;
+  const saved = localStorage.getItem('ws-theme');
+  if (saved) root.dataset.theme = saved;
+  btn.addEventListener('click', () => {
+    const isDark = root.dataset.theme === 'dark' || (!root.dataset.theme && matchMedia('(prefers-color-scheme:dark)').matches);
+    root.dataset.theme = isDark ? 'light' : 'dark';
+    localStorage.setItem('ws-theme', root.dataset.theme);
+  });
+
+  const triggers = [...document.querySelectorAll('[data-lb]')];
+  const lb = document.getElementById('lb');
+  const lbImg = document.getElementById('lbImg');
+  const lbCap = document.getElementById('lbCap');
+  let cur = 0;
+  function show(i){
+    cur = (i + triggers.length) % triggers.length;
+    lbImg.src = triggers[cur].dataset.lb;
+    lbImg.alt = triggers[cur].dataset.cap || '';
+    lbCap.textContent = triggers[cur].dataset.cap || '';
+    lb.classList.add('on');
+  }
+  triggers.forEach((el, idx) => el.addEventListener('click', () => show(idx)));
+  document.getElementById('lbClose').addEventListener('click', () => lb.classList.remove('on'));
+  document.getElementById('lbPrev').addEventListener('click', () => show(cur - 1));
+  document.getElementById('lbNext').addEventListener('click', () => show(cur + 1));
+  lb.addEventListener('click', (e) => { if (e.target === lb) lb.classList.remove('on'); });
+  document.addEventListener('keydown', (e) => {
+    if (!lb.classList.contains('on')) return;
+    if (e.key === 'Escape') lb.classList.remove('on');
+    if (e.key === 'ArrowLeft') show(cur - 1);
+    if (e.key === 'ArrowRight') show(cur + 1);
+  });
+})();
+</script>
+<script src="../../assets/site-data.js"></script>
+<script src="../../assets/site-nav.js"></script>
+</body>
+</html>

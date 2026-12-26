@@ -21,6 +21,38 @@ window.SITE_CONFIG = {
 
 window.SITE_SERIES = [
   {
+    id: "taipei-railway-workshop",
+    d: "2017-06-17",
+    wd: "六",
+    title: "走進國定古蹟臺北機廠：跟著蘇允老師大雨實戰四大工區、1889 蒸汽錘與羅馬浴場",
+    short: "國定古蹟臺北機廠志工培訓",
+    org: "臺北機廠籌備處志工隊 × 臺鐵文化志工隊・蘇允先生",
+    meta: "全片 145:26・1080p 大雨全區實戰紀錄",
+    thumb: "thumbs/taipei-railway-workshop.jpg",
+    summary: "2017 年 7 月 19 日首波開放前夕的志工實戰培訓：前 27 分鐘由籌備處詳解第一波導覽菜單與 10–40 人預約辦法，後兩小時由蘇允先生以「病人就醫」妙喻四大工區，冒雨踏遍總辦公室拱廊與速水和彥銅像基座、20.6m 組立工場蒸汽鍋爐、納莉淹水線與牆上師傅黑板、1889 年英國蒸汽錘、美援新車工場、客車工場 EMU100 尾燈翻牌、東側露天移車臺與 1935 年員工浴室長木桿。",
+    c: ["infra", "heri", "craft", "arch", "rights"],
+    versions: [
+      {
+        k: "taipei-railway-workshop",
+        type: "narrative",
+        badge: "敘事筆記版",
+        title: "10 章節敘事筆記與文史點評",
+        desc: "以親身走讀筆調串聯 10 章節，附每站文史補註、12 項口述核對勘誤與 2025 國家鐵道博物館開館對照。",
+        n: 10,
+        p: 24
+      },
+      {
+        k: "taipei-railway-workshop-archive",
+        type: "archive",
+        badge: "逐字資料庫",
+        title: "14 站完整逐字檢索資料庫",
+        desc: "完整校訂 14 站籌備處簡報、蘇允老師導覽解說與現場問答，收錄 42 張高畫質截圖與 YouTube 秒數直連。",
+        n: 14,
+        p: 42
+      }
+    ]
+  },
+  {
     id: "xindian-line-rail",
     d: "2016-02-28",
     wd: "日",
