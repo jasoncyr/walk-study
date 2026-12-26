@@ -1,0 +1,873 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-walk-key="xindian-line-rail" data-root-path="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>消失的台鐵新店線（萬新鐵路）：跟著蘇允老師，沿汀州路從公館走回古亭與紀州庵</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;800&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* walk-study 原創走讀筆記版型：普魯士藍圖 × 訊號磚紅 */
+:root{
+  color-scheme:light dark;
+  --bg:light-dark(#f4f6f9,#0f151d);
+  --paper:light-dark(#ffffff,#17202b);
+  --panel:light-dark(#e9eef5,#202c3b);
+  --ink:light-dark(#1a2433,#e5ecf4);
+  --mute:light-dark(#58667a,#94a3b8);
+  --accent:light-dark(#c84b31,#e87a61);
+  --rail:light-dark(#1b365d,#7aa7e0);
+  --amber:light-dark(#1b365d,#7aa7e0);
+  --tint-rail:light-dark(#e8eef6,#1b2a3d);
+  --tint-amber:light-dark(#eef3fa,#182436);
+  --tint-red:light-dark(#faeae6,#2d1d19);
+  --line:light-dark(#dce2ec,#263344);
+}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.85 "Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:"Noto Sans TC",sans-serif;font-weight:900;text-wrap:balance;margin:0}
+a{color:var(--rail)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+p b,p strong,li b,li strong,.prose b,.prose strong,.clip b,.compare-col b,.fact-box b,.note-card b{color:var(--rail);font-weight:700}
+
+/* Top Switcher Bar */
+.top-bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:10px max(4vw,18px);background:var(--paper);color:var(--ink);font-size:13.5px;border-bottom:1px solid var(--line)}
+.top-bar .brand{font-weight:800;letter-spacing:.02em;color:var(--rail);text-decoration:none}
+.top-bar .nav-pills{margin-left:auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.top-bar .pill{display:inline-flex;align-items:center;gap:5px;padding:4px 12px;border-radius:6px;font-size:13px;text-decoration:none;color:var(--mute);border:1px solid var(--line);transition:all .15s;background:var(--bg);cursor:pointer;font-family:inherit}
+.top-bar .pill:hover{border-color:var(--rail);color:var(--rail)}
+.top-bar .pill.active{background:var(--rail);border-color:var(--rail);color:#fff;font-weight:700}
+
+/* Hero */
+.hero{background:#12233b;color:#f4f7fb}
+.hero .ph{position:relative;height:clamp(280px,46vh,460px);overflow:hidden}
+.hero .ph img{width:100%;height:100%;object-fit:cover;object-position:center 45%;display:block}
+.hero .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,35,59,.22) 10%,rgba(18,35,59,.92) 95%)}
+.hero .tx{position:absolute;left:max(4vw,18px);right:max(4vw,18px);bottom:28px;z-index:1;max-width:1080px;margin:0 auto}
+.hero .kick{font-size:13px;letter-spacing:.08em;color:#f5b7a8;margin:0 0 8px;font-weight:700}
+.hero h1{font-size:clamp(26px,4.5vw,44px);line-height:1.18;font-weight:900}
+.hero p{margin:.55em 0 0;font-size:16px;max-width:68ch;opacity:.92}
+.meta{display:flex;flex-wrap:wrap;gap:8px 22px;padding:14px max(4vw,18px);font-size:13.5px;background:#1b365d;color:#e5eef9;border-bottom:3px solid var(--accent)}
+.meta span{display:inline-flex;flex-wrap:wrap;gap:5px}
+.meta b{color:#fff;font-weight:700}
+.meta a{color:#ffd0c2;text-decoration:underline;text-underline-offset:3px}
+
+/* Wrap */
+.wrap{max-width:1120px;margin:0 auto;padding:0 max(4vw,18px)}
+
+/* Opening Intro */
+.intro-band{padding:30px 0 24px;border-bottom:1px solid var(--line)}
+.intro-band p{margin:0 0 1em;font-size:16.5px;line-height:1.86;max-width:76ch}
+.intro-band p:last-child{margin-bottom:0}
+
+/* Section Headings */
+.sec-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 20px;margin-bottom:18px}
+.sec-head h2{font-size:clamp(22px,3vw,29px)}
+.sec-head p{margin:0;color:var(--mute);font-size:15px}
+
+/* Fleeting Clippings */
+.fleeting{padding:34px 0 26px;border-bottom:1px solid var(--line)}
+.clip-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.clip{background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--amber);border-radius:10px;padding:18px 18px 16px}
+.clip.r{border-top-color:var(--accent)}
+.clip.g{border-top-color:var(--rail)}
+.clip-tag{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.08em;padding:2px 8px;border-radius:4px;background:var(--tint-amber);color:var(--amber);margin-bottom:8px}
+.clip.r .clip-tag{background:var(--tint-red);color:var(--accent)}
+.clip.g .clip-tag{background:var(--tint-rail);color:var(--rail)}
+.clip h3{font-size:18px;line-height:1.38;margin-bottom:8px}
+.clip p{margin:0;font-size:14.5px;line-height:1.74;color:var(--mute)}
+
+/* Route Comparison */
+.route-cmp{padding:32px 0 22px}
+.cmp-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.compare-col{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 22px}
+.compare-col.actual{border-left:5px solid var(--accent)}
+.compare-col.planned{border-left:5px solid var(--rail)}
+.compare-col h3{font-size:18px;margin-bottom:10px;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.compare-col h3 small{font:700 12px "Noto Sans TC",sans-serif;color:var(--mute)}
+.route-flow{display:flex;flex-wrap:wrap;gap:6px 8px;margin-top:8px}
+.rf-node{font-size:13.5px;padding:4px 10px;border-radius:6px;background:var(--bg);border:1px solid var(--line)}
+.rf-node.hit{border-color:var(--accent);font-weight:500}
+.rf-node.rail{border-color:var(--rail);font-weight:500}
+.cmp-note{margin:12px 0 0;font-size:14px;color:var(--mute);line-height:1.68}
+
+/* Sticky Rail Nav */
+.rail-nav{position:sticky;top:8px;z-index:10;margin:14px 0 28px;padding:10px 14px;background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(8px);border:1px solid var(--line);border-left:4px solid var(--rail);border-radius:10px;box-shadow:0 8px 20px rgba(0,0,0,.06);display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.rn-lbl{font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--rail);margin-right:4px}
+.rail-nav a{display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);text-decoration:none;font-size:13px;transition:border-color .15s}
+.rail-nav a:hover{border-color:var(--accent)}
+.rail-nav a span{color:var(--accent);font-weight:700;font-size:12px}
+
+/* Figures */
+.fig{margin:0}
+.fig button{all:unset;cursor:pointer;display:block;width:100%;border-radius:8px;overflow:hidden;background:var(--panel);box-shadow:0 6px 20px rgba(0,0,0,.07)}
+.fig img{width:100%;display:block;object-fit:cover;transition:transform .35s ease}
+.fig button:hover img{transform:scale(1.02)}
+.fig figcaption{margin-top:8px;font-size:13.8px;line-height:1.62;color:var(--mute)}
+.fig figcaption b{color:var(--ink);font-weight:700}
+
+/* Station Modules */
+.station{padding:38px 0;border-bottom:1px solid var(--line)}
+.st-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-bottom:14px}
+.st-num{font-family:"Noto Serif TC",serif;font-weight:800;font-size:14px;padding:2px 10px;border-radius:4px;background:var(--ink);color:var(--bg)}
+.st-time{font-size:13.5px;font-weight:700;color:var(--rail)}
+.st-yt{font-size:12px;font-weight:700;padding:2px 9px;border-radius:999px;background:var(--tint-red);color:var(--accent);text-decoration:none;border:1px solid rgba(155,54,34,.22)}
+.st-yt:hover{background:var(--accent);color:#fff}
+.st-tag{font-size:12px;font-weight:700;padding:2px 8px;border-radius:4px;background:var(--tint-red);color:var(--accent)}
+.st-tag.riv{background:var(--tint-rail);color:var(--rail)}
+.st-tag.amb{background:var(--tint-amber);color:var(--amber)}
+.station h3{font-size:clamp(22px,2.9vw,29px);line-height:1.3;margin-bottom:14px}
+.prose p{margin:.78em 0}
+
+/* Layout Variants */
+.split-lr{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:start}
+.split-rl{display:grid;grid-template-columns:.95fr 1.05fr;gap:30px;align-items:start}
+.split-lr .fig img,.split-rl .fig img{aspect-ratio:16/10}
+
+.pano-fig{margin:18px 0 20px}
+.pano-fig img{aspect-ratio:16/9;max-height:560px;object-fit:cover}
+
+.faction-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0}
+.faction{background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:8px;padding:14px 16px}
+.faction.b{border-top-color:var(--rail)}
+.faction.g{border-top-color:var(--amber)}
+.faction h4{font-size:16px;margin-bottom:5px}
+.faction p{margin:0;font-size:14px;line-height:1.68;color:var(--mute)}
+
+.diptych{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px}
+.diptych .fig img{aspect-ratio:16/9}
+.triptych{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:20px}
+.triptych .fig img{aspect-ratio:16/9}
+
+.era-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:18px 0}
+.era-card{background:var(--paper);border:1px solid var(--line);border-bottom:4px solid var(--accent);border-radius:8px;padding:14px 15px}
+.era-card.g{border-bottom-color:var(--rail)}
+.era-card span{font-size:11.5px;font-weight:700;letter-spacing:.08em;color:var(--accent)}
+.era-card.g span{color:var(--rail)}
+.era-card h4{font-size:16.5px;margin:3px 0 6px}
+.era-card p{margin:0;font-size:13.8px;line-height:1.66;color:var(--mute)}
+
+/* Quote Ribbon */
+.quote-box{margin:18px 0;padding:15px 20px;background:var(--paper);border-left:4px solid var(--rail);border-radius:0 10px 10px 0;font-size:15.2px;color:var(--ink);font-style:normal}
+.quote-box cite{display:block;margin-top:6px;font-style:normal;font-size:13px;color:var(--mute)}
+
+/* Fact Check / Supplement & Commentary Callout */
+.fact-box{margin-top:20px;padding:16px 20px;background:var(--tint-amber);border-left:4px solid var(--amber);border-radius:0 10px 10px 0;font-size:14.8px;line-height:1.76}
+.fact-box .fb-head{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;letter-spacing:.08em;color:var(--amber);margin-bottom:6px}
+.fact-box p{margin:4px 0}
+.fact-box ul{margin:6px 0 0;padding-left:1.25em}
+.fact-box li{margin:5px 0}
+
+/* Final Assessment & Supplement Table */
+.review-sec{margin:40px 0 24px;padding:28px;background:var(--paper);border:1px solid var(--line);border-top:5px solid var(--accent);border-radius:12px}
+.review-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:18px 0 24px}
+.rev-card{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:16px}
+.rev-card h3{font-size:17px;color:var(--accent);margin-bottom:7px}
+.rev-card p{margin:0;font-size:14.5px;line-height:1.72}
+
+.errata-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--bg)}
+.errata-tbl{width:100%;border-collapse:collapse;font-size:14px;line-height:1.68;min-width:680px}
+.errata-tbl th{background:var(--panel);text-align:left;padding:10px 14px;font-family:"Noto Serif TC",serif;font-size:14.5px;border-bottom:2px solid var(--line)}
+.errata-tbl td{padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+.errata-tbl tr:last-child td{border-bottom:none}
+.errata-tbl td:first-child{font-weight:700;color:var(--rail);white-space:nowrap}
+.errata-tbl td:nth-child(2){color:var(--mute)}
+.errata-tbl td:nth-child(3) b{color:var(--accent)}
+
+footer{max-width:1120px;margin:20px auto 36px;padding:18px max(4vw,18px) 10px;border-top:1px solid var(--line);color:var(--mute);font-size:14px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 18px}
+
+/* Lightbox */
+#lb{position:fixed;inset:0;z-index:40;background:rgba(12,10,8,.94);display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px}
+#lb.on{display:flex}
+#lb img{max-width:100%;max-height:calc(100vh - 110px);object-fit:contain;border-radius:6px}
+#lb .bar{display:flex;gap:12px;align-items:center;color:#eee;margin-top:12px;font-size:15px;max-width:920px;text-align:center}
+#lb button{min-width:44px;min-height:44px;border-radius:22px;border:1px solid #555;background:#222;color:#fff;font-size:18px;cursor:pointer;flex:none}
+#lb button:hover{background:#333}
+
+@media(max-width:880px){
+  .clip-grid,.cmp-grid,.split-lr,.split-rl,.faction-grid,.diptych,.triptych,.era-grid,.review-grid{grid-template-columns:1fr;gap:18px}
+}
+@media print{
+  .top-bar,.rail-nav,#lb,.st-yt{display:none!important}
+  body{background:#fff;color:#111}
+}
+</style>
+</head>
+<body>
+
+<nav class="top-bar" aria-label="版本切換">
+  <a class="brand" href="index.html">消失的台鐵新店線・走讀筆記</a>
+  <div class="nav-pills">
+    <a class="pill active" href="index.html" aria-current="page">敘事版・10 章節筆記與點評</a>
+    <a class="pill" href="../xindian-line-rail-archive/index.html">檢索版・14 站完整逐字資料庫 →</a>
+    <button class="pill" id="themeBtn" type="button" title="切換亮色／暗色模式">◐ 亮暗切換</button>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="ph">
+    <img src="images/shot_28_85m30s.jpg" alt="螢橋國中沿汀州路綿延的實體鐵道枕木圍牆">
+    <div class="tx">
+      <p class="kick">2016/02/28 臺鐵文化志工隊 × 紀州庵「走讀新店線」・實地導覽筆記</p>
+      <h1>消失的台鐵新店線：沿汀州路從公館走回古亭與紀州庵</h1>
+      <p>1921 年通車、1965 年拆除，比《文化資產保存法》早走了十七年。跟著臺鐵文化志工蘇允先生，先在公館用講義與老照片重組 10.4 公里萬新鐵路，再一步步踩上墊高的汀州路路基，尋回僅存的臺鐵宿舍、泥塑呂仙祖、千分之九坡道與古亭庄百年老榕。</p>
+    </div>
+  </div>
+  <div class="meta">
+    <span><b>主講人</b> 蘇允先生（臺鐵文化志工隊）</span>
+    <span><b>走讀日期</b> 2016 年 2 月 28 日（日）</span>
+    <span><b>影片全長</b> 121:23（2 小時 1 分 23 秒）</span>
+    <span><b>實走範圍</b> 公館站舊址 → 汀州路三、二段 → 紀州庵（約 2.3 公里）</span>
+    <span><b>原片連結</b> <a href="https://www.youtube.com/watch?v=rzhT6FDIhZQ" target="_blank" rel="noopener">YouTube 4K 完整紀錄 ↗</a></span>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="intro-band">
+    <p>「新店線的資料在網路上幾乎非常非常稀少，因為它是民國 54 年就拆掉了，我們的《文化資產保存法》民國 71 年才開始實行。」二二八連假微涼的午後，臺鐵文化志工隊的蘇允先生站在公館集合點，用這句充滿遺憾的開場，替近兩小時的「走讀新店線」定調。</p>
+    <p>這場由臺鐵文化志工隊與紀州庵文學森林合辦的踏查，結構相當紮實：前 50 分鐘先以手繪老圖、剪報與路線表「紙上行旅」，從明治維新日本私鐵浪潮一路講到澤井市造、臺北鐵道株式會社與全線 12 座車站；後 70 分鐘則手握復刻日治車票，實際踏上汀州路四段至二段的昔日路基，穿過公館商圈、水源地臺鐵舊宿舍、聖靈寺、螢橋國中枕木圍牆、客家公園、長慶廟古亭庄碑，在紀州庵的櫻花樹下劃下句點。本篇筆記除還原現場語氣與精彩典故，也在每章補上文史核對、口誤勘誤與日後帶團的實務建議。</p>
+  </section>
+
+  <!-- THREE HIGHLIGHTS -->
+  <section class="fleeting">
+    <div class="sec-head">
+      <h2>三個最難忘的現場亮點</h2>
+      <p>鐵道已拆一甲子，線索卻藏在路基高差、校園圍牆與長輩記憶裡</p>
+    </div>
+    <div class="clip-grid">
+      <article class="clip">
+        <span class="clip-tag">亮點 01・史料重構</span>
+        <h3>先看懂「澤井市造」與兩家鐵道會社</h3>
+        <p>多數導覽只提「萬新鐵路 1921 年通車」，蘇允老師卻把時間軸拉回 1895 年：切開「臺灣鐵道株式會社（縱貫線）」與「臺北鐵道株式會社（支線）」，並挖出承建西門紅樓、鋪設「屈尺輕便鐵道」的營造商<b>澤井市造</b>，讓路基與經營者兩條脈絡一次到位。</p>
+      </article>
+      <article class="clip r">
+        <span class="clip-tag">亮點 02・鐵道活現場</span>
+        <h3>千分之九下坡，蒸汽火車「噴開水」</h3>
+        <p>走到螢橋國中枕木圍牆旁，老師攤開臺鐵內部施工縱斷面圖，指出腳下正是全線最陡的「千分之九」坡道。前一天老司機員才口述：當年下坡排氣減壓，滾燙開水意外噴到菜園阿桑，害他被停職半年，全場聽得哄堂大笑。</p>
+      </article>
+      <article class="clip g">
+        <span class="clip-tag">亮點 03・歷史溫度</span>
+        <h3>二二八當日的八堵事件與三位捨身英雄</h3>
+        <p>因走讀適逢 2 月 28 日，行經客家公園至王貫英圖書館時，老師先沉重追憶 1947 年臺鐵「八堵事件」，再平衡講述憲兵楊榮華、現代武訓王貫英與看柵工高施傳的捨身事蹟，讓鐵道史不只剩鋼軌與數據，更有血肉與同理心。</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ROUTE COMPARISON -->
+  <section class="route-cmp">
+    <div class="sec-head">
+      <h2>昔日全線脈絡 vs. 今日實走動線</h2>
+      <p>10.4 公里全線 12 站（紙上行旅）與 2.3 公里精華路廊（公館北上至古亭紀州庵）</p>
+    </div>
+    <div class="cmp-grid">
+      <div class="compare-col planned">
+        <h3>昔日台鐵新店線（戰後 12 站） <small>1921–1965・全長 10.4 km</small></h3>
+        <div class="route-flow">
+          <span class="rf-node rail">萬華（後站起點）</span>
+          <span class="rf-node">堀江（純貨運）</span>
+          <span class="rf-node">和平</span>
+          <span class="rf-node rail">螢橋（三等站）</span>
+          <span class="rf-node hit">古亭</span>
+          <span class="rf-node hit">（日治仙公廟）</span>
+          <span class="rf-node hit">水源地（卸煤）</span>
+          <span class="rf-node hit">公館</span>
+          <span class="rf-node">萬隆</span>
+          <span class="rf-node rail">景美（四股裝煤）</span>
+          <span class="rf-node">大坪林</span>
+          <span class="rf-node">七張</span>
+          <span class="rf-node rail">新店（裝煤終點）</span>
+        </div>
+        <p class="cmp-note">日治時期曾設 17 站、含終點後「郡役所前站」達 10.7 公里；民國 54 年 3 月 24–25 日停駛拆除後，汀州路與羅斯福路五、六段、北新路承接其路廊。</p>
+      </div>
+      <div class="compare-col actual">
+        <h3>本次實地走讀動線（由南往北） <small>50 分鐘講義＋70 分鐘踏查</small></h3>
+        <div class="route-flow">
+          <span class="rf-node hit">公館集合點（紙上行旅）</span>
+          <span class="rf-node hit">公館站舊址／蟾蜍山</span>
+          <span class="rf-node">寶藏巖／軍營舊址</span>
+          <span class="rf-node">高砂紡織廠（金石堂）</span>
+          <span class="rf-node hit">水源地站臺鐵宿舍</span>
+          <span class="rf-node hit">聖靈寺（仙公廟）</span>
+          <span class="rf-node hit">螢橋國中枕木圍牆</span>
+          <span class="rf-node">客家公園／王貫英圖書館</span>
+          <span class="rf-node">河堤國小／古亭站</span>
+          <span class="rf-node hit">十普寺／長慶廟古亭庄</span>
+          <span class="rf-node hit">紀州庵終點</span>
+        </div>
+        <p class="cmp-note">全程沿汀州路四段、三段、二段北上，剛好涵蓋「僅存實景遺構最密集」的公館至古亭精華段，坡度平緩、適合兩小時深度慢走。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- STICKY NAV -->
+  <nav class="rail-nav" aria-label="章節快速導覽">
+    <span class="rn-lbl">章節直達</span>
+    <a href="#ch1"><span>01</span>明治私鐵與兩會社</a>
+    <a href="#ch2"><span>02</span>澤井市造與屈尺輕鐵</a>
+    <a href="#ch3"><span>03</span>12 站與閘柄轉轍器</a>
+    <a href="#ch4"><span>04</span>萬華至新店紙上行旅</a>
+    <a href="#ch5"><span>05</span>公館蟾蜍山與高砂紡織</a>
+    <a href="#ch6"><span>06</span>水源地宿舍與三總</a>
+    <a href="#ch7"><span>07</span>聖靈寺與林口仙公廟</a>
+    <a href="#ch8"><span>08</span>螢橋國中千分之九坡</a>
+    <a href="#ch9"><span>09</span>客家情、八堵與三英雄</a>
+    <a href="#ch10"><span>10</span>古亭庄、轟炸與紀州庵</a>
+  </nav>
+
+  <!-- CHAPTER 01 -->
+  <section class="station" id="ch1">
+    <div class="st-head">
+      <span class="st-num">01</span>
+      <span class="st-time">00:00 – 10:39</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=rzhT6FDIhZQ&t=0s" target="_blank" rel="noopener">▶ 00:00 跳轉影片</a>
+      <span class="st-tag riv">時代背景・明治私鐵與官營轉折</span>
+    </div>
+    <h3>公館集合開場：從日本明治私鐵熱潮，看臺灣鐵道株式會社興衰</h3>
+    <div class="split-lr">
+      <div class="prose">
+        <p>導覽一開始，蘇允老師並不急著報站名，而是邀請大家先「冥想回到日治初期的時代背景」。19 世紀末明治維新後，日本視鐵道為「工業發展之母」，私營鐵道（民鐵）以驚人速度膨脹：1889 年民鐵里程超越國鐵，1895 年已達國鐵三倍，到了 1896 年鐵道株式會社更佔全日本股份公司規模三分之一，宛如今日股市裡的電子股。</p>
+        <p>1895 年日本領臺之初，總督府原想把臺灣鐵道收歸官營，無奈人才全被日本本土民鐵吸光，財力也捉襟見肘。於是 1896 年起，「臺灣興業會」企業家先後發起<b>「臺灣鐵道株式會社」</b>：先由渡邊洪基、大倉喜八郎提出 800 萬日圓（新竹香山至打狗），遭總督府精算需 2,400 萬擱置；再由安場保和領軍提 1,800 萬日圓（臺北至打狗含安平支線）獲准籌資，最後仍因日本景氣反轉、資金募集不順，於 1899 年解散。</p>
+        <p>同年，第四任總督<b>兒玉源太郎</b>果斷修訂<b>《臺灣事業公債法》</b>，收購民間籌備設施改由總督府鐵道部官營縱貫線，也就是今天臺北北門旁那座華麗都鐸式鐵道部園區的前身。</p>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:16px">
+        <figure class="fig">
+          <button type="button" data-lb="images/shot_01_00m30s.jpg" data-cap="【00:30】蘇允先生於公館集合點開場，感嘆新店線民國 54 年拆除、早於民國 71 年文資法，史料稀少。"><img src="images/shot_01_00m30s.jpg" alt="蘇允老師公館開場導覽"></button>
+          <figcaption><b>公館開場（00:30）</b>：蘇允老師將新店線置於日本近代鐵道產業史的大框架下切入。</figcaption>
+        </figure>
+        <figure class="fig">
+          <button type="button" data-lb="images/shot_02_01m00s.jpg" data-cap="【01:00】講義雙欄對照特寫：左欄為澤井市造與輕鐵路基，右欄為臺灣鐵道株式會社與臺北鐵道株式會社。"><img src="images/shot_02_01m00s.jpg" alt="雙欄鐵道史講義特寫"></button>
+          <figcaption><b>雙軌講義結構（01:00）</b>：清楚拆開「路基由來」與「經營公司」兩條主線，邏輯非常清晰。</figcaption>
+        </figure>
+      </div>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">走讀補註與點評</div>
+      <ul>
+        <li><b>日本第一家民鐵勘誤</b>：老師口述 1882 年「東京鐵道株式會社」為日本第一家民鐵；依鐵道史料，日本首家民營鐵道公司應為 <b>1881 年 11 月成立的「日本鐵道株式會社」</b>（1883 年上野至熊谷間通車）。</li>
+        <li><b>文資法間隔年數</b>：新店線於民國 54 年（1965）拆除，《文化資產保存法》於民國 71 年（1982）5 月公布施行，兩者相隔 <b>17 年</b>（老師口頭概算為 18 年）。</li>
+        <li><b>帶團節奏提醒</b>：公館集合點靜態講解長達 50 分鐘，雖知識密度極高，但現場站立容易疲累；日後帶團可將「日本私鐵背景」精簡為 8–10 分鐘，把部分車站老圖移至行進途中定點解說。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CHAPTER 02 -->
+  <section class="station" id="ch2">
+    <div class="st-head">
+      <span class="st-num">02</span>
+      <span class="st-time">10:39 – 18:29</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=rzhT6FDIhZQ&t=639s" target="_blank" rel="noopener">▶ 10:39 跳轉影片</a>
+      <span class="st-tag">幕後推手・臺北鐵道株式會社與澤井市造</span>
+    </div>
+    <h3>從「屈尺輕便鐵道」到萬新鐵路：揭開澤井市造的營造傳奇</h3>
+    <div class="split-rl">
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_04_12m00s.jpg" data-cap="【12:00】老師舉起講義說明臺北鐵道株式會社如何於 1919 年受平溪線（石底線）啟發重啟新店線計畫。"><img src="images/shot_04_12m00s.jpg" alt="臺北鐵道株式會社與澤井市造解說"></button>
+        <figcaption><b>重啟關鍵年 1919（12:00）</b>：臺陽礦業獲准興建平溪線，成為臺北鐵道株式會社爭取開闢新店線運煤的最佳契機。</figcaption>
+      </figure>
+      <div class="prose">
+        <p>切開縱貫線後，主角登場：經營新店線的<b>「臺北鐵道株式會社」</b>。早年它曾在 1897 年試圖籌資 90 萬日圓承接公館、新店至南門的輕便鐵道路基，卻因資金不足與 1904–1905 年日俄戰爭而長期沉寂。直到 <b>1919 年</b>，臺陽煤礦公司獲准修築<b>平溪線（石底線）</b>，臺北鐵道株式會社立刻以「新店沿線同樣盛產煤礦」為由爭取開發，終於在 <b>1921 年</b>分段通車萬華至公館、公館至新店，並將總部設於緊鄰萬華後站的<b>新富町</b>（今剝皮寮、新富市場一帶）。</p>
+        <p>而這條鐵道的前身路基，則要歸功於一位常被建築史忽略的土木猛將：<b>澤井市造</b>（1849–1912）。原屬「有馬組」的他於 1895 年奉派來臺監工，隨即自立門戶創辦<b>「澤井組」</b>。老師感嘆，大家參觀西門紅樓（新起街市場）或建中紅樓，只記得建築師野村一郎、近藤十郎，卻少有人知道背後承造營造商就是澤井組！因為承包新店溪上游龜山、小粗坑等水利發電工程，澤井組接手經營<b>「屈尺輕便鐵道」</b>，鋪出的軌道走廊正是後來萬新鐵路的雛形。1912 年澤井病逝臺灣、葬於三板橋（與第七任總督明石元二郎同眠該處）。</p>
+      </div>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">走讀補註與點評</div>
+      <ul>
+        <li><b>兩代「臺北鐵道株式會社」釐清</b>：1897 年籌設未果者與 1919 年正式成立、興建萬新鐵路之「臺北鐵道株式會社」（由古賀三千人、林熊徵、辜顯榮等人合資，資本額 100 萬日圓）實為不同時期重組之公司；1921 年 1 月 22 日萬華－公館通車、同年 3 月 24 日全線通車至新店。</li>
+        <li><b>澤井組 1923 年改組補註</b>：澤井市造 1912 年過世後，澤井組由繼承人與團隊續營並曾轉為合資會社，1923 年前後資產與事業歷經重整改組（老師口述音近「歸屋組」，史料亦見舊部衍生之鬼武組等脈絡）。</li>
+        <li><b>帶團連結點</b>：若團員熟悉西門紅樓與建中紅樓，用「大家記得建築師，卻忘了蓋它的營造商澤井組」破題，最能快速拉近輕便鐵道與臺北日常地標的距離。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CHAPTER 03 -->
+  <section class="station" id="ch3">
+    <div class="st-head">
+      <span class="st-num">03</span>
+      <span class="st-time">18:29 – 26:51</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=rzhT6FDIhZQ&t=1109s" target="_blank" rel="noopener">▶ 18:29 跳轉影片</a>
+      <span class="st-tag amb">全線總覽・平溪線兄弟緣與閉塞號誌</span>
+    </div>
+    <h3>12 站 vs. 17 站、未竟的「臺北裏線」，以及單線閉塞與轉轍器</h3>
+    <div class="prose">
+      <p>展開全線路線圖，蘇允老師先幫大家釐清最常混淆的數字：戰後國民政府時期的新店線共計 <b>12 站（含萬華站）、全長 10.4 公里</b>；但日治時期曾陸續增設仙公廟、馬場町等站，最多達 <b>17 站</b>，若加上新店站之後的終點<b>「郡役所前站」</b>則為 <b>10.7 公里</b>。此外，在民國 57 年臺北市擴大併入景美、木柵前，公館以南（萬隆至新店）全屬臺北縣。</p>
+      <p>談到 1921 年同年完工的兄弟線<b>平溪線</b>，老師分享了一段鮮為人知的鐵道夢：日治時期曾規劃從菁桐拉一條鐵路直通景美銜接新店線，名為<b>「臺北裏線」</b>，惜因山區地形施工困難而胎死腹中。如今平溪線挺過廢線危機蛻變為觀光名線，新店線卻為都市開發拆除，命運大相逕庭。老師也藉平溪線講解單線鐵道的核心運轉知識：列車會車須依賴<b>閉塞區間</b>與不同形狀（圓形、三角形）的<b>路牌交換</b>，再搭配站務員扳動與號誌聯動的<b>「閘柄式轉轍器」</b>，確保對向列車絕不撞車。</p>
+    </div>
+    <div class="diptych">
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_05_19m30s.jpg" data-cap="【19:30】新店線全線路線圖特寫，清楚對照萬華至新店各站與羅斯福路、汀州路相對關係。"><img src="images/shot_05_19m30s.jpg" alt="新店線全線路線圖特寫"></button>
+        <figcaption><b>全線 12 站路線圖（19:30）</b>：一張簡明的對照圖，讓聽眾立刻掌握萬華後站至新店的空間骨架。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_06_23m30s.jpg" data-cap="【23:30】老師展示平溪線與新店線關聯圖卡，解說未成線「臺北裏線」與單線閉塞運轉。"><img src="images/shot_06_23m30s.jpg" alt="平溪線與臺北裏線圖卡解說"></button>
+        <figcaption><b>兄弟線命運對比（23:30）</b>：同為 1921 年通車的運煤私鐵，平溪線留下來了，新店線卻消失在柏油路下。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">走讀補註與點評</div>
+      <ul>
+        <li><b>專有名詞勘誤（「閘」非「甲」）</b>：老師於 25:05 與 42:58 說明轉轍器寫法為「一個門裡面一個甲」，口讀為「甲柄／甲丙式轉轍器」；該字實為<b>「閘（ㄓㄚˊ）」</b>，正確鐵道術語為<b>「閘柄式轉轍器」</b>（聯動閘柄）。</li>
+        <li><b>收歸國營時間補註</b>：平溪線於 1929 年由總督府鐵道部收購；新店線則一路維持民營至戰後，直到 <b>1949 年（民國 38 年）6 月 1 日</b>才由臺灣鐵路管理局正式收購改為國營。</li>
+        <li><b>臺北改制直轄市年份</b>：臺北市於 <b>1967 年（民國 56 年）7 月 1 日</b>升格直轄市，景美、木柵、南港、內湖、士林、北投六鄉鎮則於 <b>1968 年（民國 57 年）7 月 1 日</b>正式併入臺北市。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CHAPTER 04 -->
+  <section class="station" id="ch4">
+    <div class="st-head">
+      <span class="st-num">04</span>
+      <span class="st-time">26:51 – 50:40</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=rzhT6FDIhZQ&t=1611s" target="_blank" rel="noopener">▶ 26:51 跳轉影片</a>
+      <span class="st-tag">紙上行旅・萬華到新店全線亮點</span>
+    </div>
+    <h3>火車不走直角：從萬華弧線、堀江貨運站、螢橋木造站到景美四股道</h3>
+    <div class="prose">
+      <p>既然兩小時走不完 10.4 公里，蘇允老師乾脆拿出厚厚一疊 A3 老照片與剪報，帶大家「紙上神遊」整條新店線。他先教大家一個都市鐵道偵探口訣：<b>「火車不會走直角！」</b>就像淡水線在京站後方轉彎，新店線則在萬華後站的<b>艋舺大道與汀州路交叉口</b>劃出一道優美弧線（想體驗路線可搭 <b>253、671 公車</b>）。</p>
+      <p>接著每一站都藏著故事：<b>堀江站</b>（正確讀音「枯江」，位於莒光路、汀州路口）是全線唯一 100% 純貨運站，周邊木材行林立，竟是最晚拆除的車站，民國 71 年臺鐵收費表仍有其名；<b>和平站</b>在南海路永義宮對面，緊鄰植物園建功神社與樟腦工廠；<b>螢橋站</b>是三等站，民國 46 年高峰日進出 2,200 人次，採標準日式木造站體；越過公館往南，<b>萬隆站</b>藏在汀州路四段 23 巷接羅斯福路五段 150 巷，<b>景美站</b>（車前路）更是擁有「四股道」的運煤大站，專收木柵萬芳、芳川煤礦煤炭，連同終點<b>新店站</b>（光明街 47 號附近）一同裝煤運往水源地卸貨。</p>
+      <p>最後老師記下新店線的謝幕時刻：<b>民國 54 年（1965）3 月 24 日晚間 10 點</b>開出末班客車，<b>3 月 25 日下午 3 點</b>開出末班貨車，<b>3 月 26 日</b>動工拆除，運煤任務則由早幾天通車的臺鐵<b>中和線</b>接手。</p>
+    </div>
+    <div class="triptych">
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_08_33m00s.jpg" data-cap="【33:00】老師展示老報紙「萬新鐵路」剪報與堀江站資料，強調鐵路局官方正名為「新店線」。"><img src="images/shot_08_33m00s.jpg" alt="萬新鐵路老報紙與堀江站資料"></button>
+        <figcaption><b>萬新鐵路 vs. 新店線（33:00）</b>：報紙常稱萬新鐵路，但臺鐵老前輩堅持依終點正名為「新店線」。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_09_40m30s.jpg" data-cap="【40:30】超清晰手繪老圖特寫：日治木造「螢橋站」站體與月臺旁轉轍器。"><img src="images/shot_09_40m30s.jpg" alt="螢橋站木造站體手繪老圖"></button>
+        <figcaption><b>木造螢橋站老圖（40:30）</b>：對照 1923 年關東大地震後建築轉折，並指認圖中的閘柄式轉轍器。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_11_45m00s.jpg" data-cap="【45:00】珍貴老照片特寫：「萬新鐵路 公館站」鐵軌、月臺與背後山景。"><img src="images/shot_11_45m00s.jpg" alt="萬新鐵路公館站老照片"></button>
+        <figcaption><b>公館站老照片（45:00）</b>：正是這張背倚蟾蜍山的老照片，決定了今天踏查從公館出發的起點。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">走讀補註與點評</div>
+      <ul>
+        <li><b>中和線 ≠ 板南線（重要勘誤）</b>：影片 49:58 學員問「中和線就是板南線嗎？」，老師隨口答「對」。史實上，臺鐵<b>中和線</b>（1965/3/5 通車，1990/9/19 停駛）是從板橋舊站分岔往中和（今中和站貨場一帶）的純貨運支線，與臺北捷運<b>板南線</b>（土城－板橋－南港）路線並不相同。</li>
+        <li><b>臺鐵車站總數更新</b>：老師引用民國 103 年資料稱臺鐵有 225 站（4 特等站：臺北、臺中、高雄、花蓮）；隨著捷運化新站增設，目前臺鐵營運車站已達 <b>241–242 站</b>，帶團引用時可順手更新。</li>
+        <li><b>堀江站冷知識加分</b>：堀江站（原稱堀江町乘降場，戰後專辦貨運）一路運作到 1980 年代初期，是新店線最後熄燈的火種，日後若規畫「萬華－螢橋」北段走讀，非常適合作為獨立壓軸站。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CHAPTER 05 -->
+  <section class="station" id="ch5">
+    <div class="st-head">
+      <span class="st-num">05</span>
+      <span class="st-time">50:40 – 63:12</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=rzhT6FDIhZQ&t=3040s" target="_blank" rel="noopener">▶ 50:40 跳轉影片</a>
+      <span class="st-tag riv">實地起走・公館、寶藏巖與高砂紡織</span>
+    </div>
+    <h3>對望蟾蜍山出發：寶藏巖、金石堂前身高砂紡織廠與高玉樹市長往事</h3>
+    <div class="prose">
+      <p>紙上熱身完畢，隊伍終於正式邁步！走出公館路口，老師立刻舉起公館站老照片比對眼前山形：右側如青蛙、帽子般隆起的是<b>蟾蜍山</b>（山腰昔日為俗稱「八號分機」的空軍作戰司令部雷達設施），左側則是<b>虎空山（觀音山）與市定古蹟寶藏巖</b>。早年官方在此設隘口與物流辦公處，正是「公館」地名的由來。</p>
+      <p>踏上汀州路舊路基北行，老師一邊提醒新店線當年時速僅 30 公里（限速 50 公里），一邊像翻開老相簿般點名沿街前世：左側曾是抽中「金馬獎」新兵集中候船的軍營，右側是臺電與公教宿舍及民國 50–60 年代常見的<b>小口磚</b>公寓；行經熱鬧的<b>金石堂書店（金石文化廣場）</b>時，更揭露其前身正是民國 30 年代依附新店線設廠、以高級燈芯絨與牛仔褲代理聞名的<b>「高砂紡織廠」</b>，後來多角化經營開創了臺灣首家複合式書店！</p>
+      <p>這一段日治時期屬臺北市 64 町之一的<b>「富田町」</b>，拆除新店線時正逢無黨籍臺北市長<b>高玉樹</b>主政（兩任民選市長，1967 年改制直轄市後任首任官派市長），任內大力拓寬羅斯福路等幹道。老師也順勢延伸他日後出任交通部長的悲劇轉折：因民國 65 年（1976）4 月 21 日彰化<b>大村平交道事故</b>（大村國中專車 40 餘死、建<b>淑女祠</b>安奉 16 名女學生）與隔月 5 月 30 日<b>談文火車對撞事故</b>相繼發生，高玉樹黯然卸下交通部長一職。</p>
+    </div>
+    <div class="triptych">
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_14_52m30s.jpg" data-cap="【52:30】公館路口實地比對老照片與現場蟾蜍山方位，印證公館車站就在山腳下。"><img src="images/shot_14_52m30s.jpg" alt="公館路口比對老照片與蟾蜍山"></button>
+        <figcaption><b>老照片現場對位（52:30）</b>：把 A3 黑白照片對準現場地景，是零鋼軌鐵道走讀最迷人的瞬間。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_16_55m00s.jpg" data-cap="【55:00】停駐公館導覽地圖看板前，對照新店線如何與羅斯福路漸漸岔開。"><img src="images/shot_16_55m00s.jpg" alt="公館導覽地圖看板解說"></button>
+        <figcaption><b>街頭導覽圖借力（55:00）</b>：善用現有公館地圖看板，讓隊伍一眼看懂新店溪、羅斯福路與汀州路的三角關係。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_17_57m30s.jpg" data-cap="【57:30】汀州路三段公館商圈：昔日為依附新店線的高砂紡織廠（今金石堂書店）與富田町稻田。"><img src="images/shot_17_57m30s.jpg" alt="汀州路三段高砂紡織廠與金石堂商圈"></button>
+        <figcaption><b>從織布機到書店（57:30）</b>：繁忙的公館商圈下，藏著高砂紡織廠轉型金石堂的臺灣商業傳奇。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">走讀補註與點評</div>
+      <ul>
+        <li><b>高玉樹與 1976 年雙事故核對</b>：1976 年 4 月 21 日彰化大村過溝平交道事故確造成 <b>41 死、41 傷</b>（含 16 名女學生合葬「淑女祠」，促使行政院動用 15 億專款改善平交道）；同年 5 月 30 日海線竹南－談文間 56 次對號快車與 107 次平快車迎面相撞造成 <b>29 死、141 傷</b>。高玉樹於同年 6 月調任政務委員。</li>
+        <li><b>金石堂汀州店現況更新</b>：金石堂創辦人周正剛家族確實出自高砂紡織；位於汀州路三段 184 號的「金石堂汀州店（瑪德蓮書店咖啡）」已於 <b>2018 年 6 月歇業</b>，帶團行經該街口時可改指原址位置並說明歷史變遷。</li>
+        <li><b>路口安全提醒</b>：公館汀州路三段、羅斯福路四段人車極度密集，老師此段特別加快腳步「不妨礙行人動線」，建議帶團穿過商圈時先收起地圖，待過思源街後再集合解說。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CHAPTER 06 -->
+  <section class="station" id="ch6">
+    <div class="st-head">
+      <span class="st-num">06</span>
+      <span class="st-time">63:12 – 69:24</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=rzhT6FDIhZQ&t=3792s" target="_blank" rel="noopener">▶ 63:12 跳轉影片</a>
+      <span class="st-tag">碩果僅存・水源地站宿舍與集煤場</span>
+    </div>
+    <h3>水源地站舊址：全線唯一留存的臺鐵宿舍、兩層樓高煤堆與三總前世</h3>
+    <div class="split-lr">
+      <div class="prose">
+        <p>「大家已經走掉一站了！以前如果趕不上車，真的可以跑著追到下一站喔！」穿過思源街與派出所，我們抵達昔日<b>「水源地站」</b>場區。老師伸手指向右前方兩棟一層樓高的尖頂老屋：這就是整條消失的新店線上，<b>碩果僅存的臺鐵員工宿舍</b>！宿舍旁紅磚牆下還鑲著一塊斑駁的鐵道遺跡解說牌，因年久缺乏保養字跡已有些模糊。</p>
+        <p>比起今日的咖啡館與車流，老師更要我們想像左側這片空地當年的黑金景象：從景美站與新店站裝載上車的大量煤炭，全都會在水源地站左側卸貨，長達三、四十公尺、堆高一至兩層樓的巨大<b>集煤場</b>，主要供應鄰近軍方使用。</p>
+        <p>再往前走便是日治時期編列的<b>「八號公園預定地」</b>，戰後改作國防醫學院與<b>三軍總醫院</b>舊址。老師細數三總的遷徙史：它源自日治小南門的「日本臺灣病院南門病室」（今聯合醫院和平院區一帶），戰後歷經陸軍醫院、聯勤第一醫院、陸軍 801 醫院，直到<b>民國 57 年（1968）</b>才遷至水源地並定名三軍總醫院，與國防醫學院連成完整的軍醫聚落。</p>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:16px">
+        <figure class="fig">
+          <button type="button" data-lb="images/shot_18_64m00s.jpg" data-cap="【64:00】汀州路三段水源地站舊址：遠望碩果僅存的兩棟臺鐵員工舊宿舍斜頂輪廓。"><img src="images/shot_18_64m00s.jpg" alt="水源地站臺鐵員工舊宿舍"></button>
+          <figcaption><b>最後的實體見證（64:00）</b>：兩棟低矮斜頂的臺鐵員工宿舍，成為整條新店線最珍貴的地上遺構。</figcaption>
+        </figure>
+        <figure class="fig">
+          <button type="button" data-lb="images/shot_19_66m00s.jpg" data-cap="【66:00】汀州路三段昔日水源地站卸煤場周邊與臺鐵老屋街景。"><img src="images/shot_19_66m00s.jpg" alt="水源地站集煤場周邊街景"></button>
+          <figcaption><b>從兩層樓煤山到商圈（66:00）</b>：對照今日貳樓咖啡周邊街景，很難想像半世紀前曾堆滿軍用煤炭。</figcaption>
+        </figure>
+      </div>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">走讀補註與點評</div>
+      <ul>
+        <li><b>文資身分精準稱呼</b>：老師現場口頭稱兩棟宿舍為「古蹟」，依臺北市文化局公告，位於羅斯福路三段 316 巷／汀州路三段旁的<b>「汀州路臺鐵舊宿舍」</b>建於 <b>1962 年（民國 51 年）</b>，於 <b>2004 年底登錄為「歷史建築」</b>（非古蹟），帶團時宜精準區分文資位階。</li>
+        <li><b>三總搬遷現況補註</b>：三軍總醫院與國防醫學院已於 1999–2000 年陸續遷往內湖民權東路六段現址，汀州路三段舊址現留存為「三軍總醫院汀州院區」。</li>
+        <li><b>拍照取景建議</b>：汀州路三段車流量大，觀賞臺鐵舊宿舍時建議站在對側騎樓（如同影片 64:00 視角）才能完整收進屋頂輪廓，切勿讓團員直接退到慢車道拍照。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CHAPTER 07 -->
+  <section class="station" id="ch7">
+    <div class="st-head">
+      <span class="st-num">07</span>
+      <span class="st-time">69:24 – 80:50</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=rzhT6FDIhZQ&t=4164s" target="_blank" rel="noopener">▶ 69:24 跳轉影片</a>
+      <span class="st-tag amb">尋幽探勝・仙公廟站與聖靈寺</span>
+    </div>
+    <h3>走進「無相門」聖靈寺：林口仙公廟爭地奇蹟、泥塑呂仙祖與靈貓</h3>
+    <div class="prose">
+      <p>過了三總舊址，我們來尋找日治時期 1930 年代增設、戰後裁撤的短命小站<b>「仙公廟站」</b>。車站早已無蹤，但讓它得名的主角就矗立在左前方：高掛著<b>「無相門」</b>牌樓、如今正式登記為佛教道場的<b>「聖靈寺」</b>。</p>
+      <p>櫻花樹下微風拂面，蘇允老師娓娓道來這座古廟的前世今生：它原名<b>「維善堂」</b>，俗稱<b>「林口仙公廟」</b>（別驚訝，此地早年確實叫「林口」，緊鄰新店溪沼澤雜木林），主祀五文昌與八仙之一的<b>呂仙祖（呂洞賓）</b>。民國 50 年代廟方籌劃改建時，恰逢三軍總醫院南遷擴張、有意徵收土地，所幸居民與廟方據理力爭談判成功，最終保住了廟地。老師不禁感嘆：「它的命運比新店線好太多，新店線就是沒人幫它爭取！」</p>
+      <p>步入正殿，雖已改奉釋迦牟尼佛與觀音，中央仍巍然留存一尊<b>以當地泥土塑造的黑鬚呂仙祖</b>，後方小壇亦供奉多尊小仙公像（部分據傳曾請至指南宮）。老師還笑談先前踏勘時遇見廟裡一隻「會帶路找香爐的靈貓」；臨走前更不忘拋出一個空間彩蛋：<b>「你們看牌樓面向哪裡？它面向水源路，而不是面向汀州路鐵道！」</b>一句話點破早年聚落先沿水路發展、鐵道後來的空間先後順序。</p>
+    </div>
+    <div class="triptych">
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_22_72m30s.jpg" data-cap="【72:30】聖靈寺外盛開的櫻花樹下，老師細說「林口仙公廟／維善堂」與三總爭地往事。"><img src="images/shot_22_72m30s.jpg" alt="聖靈寺櫻花樹下導覽"></button>
+        <figcaption><b>櫻花樹下說林口（72:30）</b>：在安靜的寺外空地集合講解，既避開大馬路車噪，又坐擁絕美花景。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_23_77m30s.jpg" data-cap="【77:30】聖靈寺正殿入口牌匾，由清代維善堂轉型佛教道場仍保留主祀呂仙祖脈絡。"><img src="images/shot_23_77m30s.jpg" alt="聖靈寺正殿入口"></button>
+        <figcaption><b>從維善堂到聖靈寺（77:30）</b>：一殿之內見證清代齋堂、民間仙公信仰與戰後佛教道場的疊層。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_25_80m30s.jpg" data-cap="【80:30】聖靈寺「無相門」牌樓正面朝向水源路，證明早年信徒皆由水路與水源路前來。"><img src="images/shot_25_80m30s.jpg" alt="聖靈寺無相門面向水源路"></button>
+        <figcaption><b>朝向水源路的牌樓（80:30）</b>：讀懂建築開門的方向，就能讀懂清代到日治的交通主軸演變。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">走讀補註與點評</div>
+      <ul>
+        <li><b>建廟年份精準補註</b>：老師口述聖靈寺約於「嘉慶年間」創立；依寺史與文獻記載，前身「維善堂」係於<b>清道光 15 年（1835 年）</b>創立的齋教龍華派齋堂，<b>大正 15 年（1926 年）</b>遷建至汀州路三段現址，1971 年更名「聖靈宮」，1979 年迎請今能法師進駐管理並正名「聖靈寺」。</li>
+        <li><b>「仙公廟站」與「林口」地名</b>：此處舊稱「古亭村林口庄」（或林口），與新北市林口區無關；日治「仙公廟乘降場」設於 1931 年，1942 年因戰時物資節約停用，故戰後臺鐵 12 站名單中未再復設。</li>
+        <li><b>寺廟參訪禮儀</b>：聖靈寺現為清幽佛教道場，進殿瞻仰泥塑呂仙祖像時應放輕腳步、關閉擴音器，並在寺外櫻花樹下完成主要口述（老師此段動線安排堪稱典範）。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CHAPTER 08 -->
+  <section class="station" id="ch8">
+    <div class="st-head">
+      <span class="st-num">08</span>
+      <span class="st-time">80:50 – 89:53</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=rzhT6FDIhZQ&t=4850s" target="_blank" rel="noopener">▶ 80:50 跳轉影片</a>
+      <span class="st-tag">鐵道地景・螢橋國中枕木與千分之九坡</span>
+    </div>
+    <h3>螢橋國中枕木圍牆：攤開臺鐵施工縱斷面圖，聽老司機員「噴開水」</h3>
+    <div class="prose">
+      <p>離開聖靈寺，老師一邊介紹今天送給大家的<b>日治復刻車票</b>（詳解日本民鐵委託印刷廠刻版印製的「RJ」細密底紋，以及現今中壢火車站旁的臺鐵票務中心），一邊把大家領到全線最具視覺震撼力的紀念地景：<b>螢橋國中</b>。</p>
+      <p>「這大概是整條新店線做得最漂亮的紀念設計！」只見沿著汀州路綿延的校園圍牆，全由一根根厚實的<b>實體鐵道枕木</b>排成；校門口更直接砌出一座呼應 <b>CK101</b> 的蒸汽火車頭造型，氣缸銘文清楚記錄著萬新鐵路的歲月。</p>
+      <p>就在大家忙著拍照時，老師突然問：「你們走這段路，有沒有覺得腳下有點坡度？」隨即攤開一份珍貴的<b>臺鐵內部新店線施工路線縱斷面圖</b>（日治時期採英尺標高，1 英尺約 0.3048 公尺），指著圖上數字揭曉：從水源地往古亭這一段，正是全線最陡的<b>「千分之九」</b>坡道（雖遠不及舊山線勝興千分之二十幾或阿里山線千分之六十幾，對蒸汽機車已足夠考驗）。老師順勢轉述前一天紀州庵說明會上老司機員的親身笑料：當年往臺北開到這段下坡時，氣包蒸氣飽和必須排壓，滾燙的開水就這麼「噗哧」噴向路旁菜園，直接澆了種菜的歐巴桑一身，害他被告上鐵路局停職半年！</p>
+    </div>
+    <div class="quote-box">
+      「上坡需要動力，下坡氣包已經飽和要放蒸氣減壓，一放壓力就噴出滾燙開水，剛好噴到路旁邊種菜的歐巴桑！人家被潑了一身開水，一狀告到鐵路局，害他被停職半年！」
+      <cite>蘇允老師轉述前一日萬新鐵路老司機員口述往事（88:10）</cite>
+    </div>
+    <div class="triptych">
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_26_84m30s.jpg" data-cap="【84:30】螢橋國中校門口的蒸汽火車頭意象與枕木圍牆，成為汀州路上最鮮明的新店線地標。"><img src="images/shot_26_84m30s.jpg" alt="螢橋國中校門蒸汽火車頭"></button>
+        <figcaption><b>校門蒸汽火車頭（84:30）</b>：呼應當年奔馳於新店線的 CK101–CK108 系列蒸汽機車。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_27_85m00s.jpg" data-cap="【85:00】螢橋國中校門萬新鐵路紀念銘文特寫。"><img src="images/shot_27_85m00s.jpg" alt="螢橋國中萬新鐵路紀念銘文"></button>
+        <figcaption><b>萬新鐵路銘文（85:00）</b>：把消失的鐵道寫進校園公共藝術，是絕佳的在地教材。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_29_87m00s.jpg" data-cap="【87:00】老師於螢橋國中旁攤開臺鐵內部施工縱斷面圖，講解千分之九坡度與蒸汽排氣原理。"><img src="images/shot_29_87m00s.jpg" alt="攤開臺鐵內部施工縱斷面圖"></button>
+        <figcaption><b>工程縱斷面圖解密（87:00）</b>：拿工程圖配口述趣聞，把生硬的坡度千分比變得生動難忘。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">走讀補註與點評</div>
+      <ul>
+        <li><b>CK101 蒸汽機車小檔案</b>：CK101 為日本汽車製造株式會社於 1917 年製造之水櫃式蒸汽機車（與 CK102–CK108 同型），確實曾長期活躍於新店線與北淡線；1998 年修復復駛後成為臺鐵首輛動態保存蒸汽機車。</li>
+        <li><b>「千分之九」坡度概念</b>：鐵道坡度以「‰（千分比）」表示，千分之九即前進 1,000 公尺高度變化 9 公尺；舊山線勝興段最陡達 25‰、阿里山林鐵最陡達 62.5‰。</li>
+        <li><b>帶團實景互動</b>：此站人行道寬敞且陰涼，非常適合停下 10 分鐘讓團員親手觸摸枕木、閱讀校門銘文，再展示坡度圖與復刻硬票，是整趟行程記憶點最強的「黃金中繼站」。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CHAPTER 09 -->
+  <section class="station" id="ch9">
+    <div class="st-head">
+      <span class="st-num">09</span>
+      <span class="st-time">89:53 – 99:50</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=rzhT6FDIhZQ&t=5393s" target="_blank" rel="noopener">▶ 89:53 跳轉影片</a>
+      <span class="st-tag riv">人文群像・客家情、八堵事件與三英雄</span>
+    </div>
+    <h3>客家公園至王貫英圖書館：從鐵路便當、二二八八堵事件到三位捨身英雄</h3>
+    <div class="prose">
+      <p>過了師大路，左手邊紅磚建築是<b>臺北市客家文化主題公園</b>（前身為許多人童年回憶的「兒童交通博物館」）。老師順勢聊起臺鐵與客家族群的深厚情緣：早期道班工、司機員、司爐有極高比例出身刻苦勤儉的客籍家庭，除了臺鐵歷任局長多達七任姓陳外，還有首位客家籍局長<b>范植谷</b>，以及徹底改造臺鐵便當、衝出日銷三萬多個神話的餐旅總所總經理<b>李玉霞</b>。行進間他也提醒大家低頭觀察：<b>「汀州路是不是明顯比兩旁民宅高一截？」</b>那正是當年填築新店線路基留下的地形印記。</p>
+      <p>由於導覽當日正逢 <b>2 月 28 日</b>，老師語氣轉為莊重，講述 1947 年發生在臺鐵的<b>「八堵事件」</b>：3 月 1 日澳底駐軍於列車上發生衝突、槍枝遺失，3 月 11 日軍隊闖入八堵車站就地處決五名當班站務員，再按名冊追捕另十餘名未上班員工押往基隆山區遇害；臺鐵於 1990 年代在八堵站出口左側立下二二八紀念碑，碑上蒸汽火車頭仍朝著當年行駛的臺北方向。</p>
+      <p>「但這不代表每個國軍都不好。」老師隨即以寬厚平衡的視角，接連講述三位與鐵道及古亭息息相關的外省軍人／退伍軍人捨身事蹟，串起一路走過王貫英紀念圖書館的動人風景。</p>
+    </div>
+    <div class="faction-grid">
+      <div class="faction">
+        <h4>① 憲兵楊榮華（1949）</h4>
+        <p>民國 38 年 12 月 13 日於臺北車站執勤，為救跌落軌道的女童奮力將其抱上月臺，自己卻遭進站列車重創殉職。至今臺北車站 B1 仍嵌有憲兵每日擦拭的紀念銅牌。</p>
+      </div>
+      <div class="faction b">
+        <h4>② 現代武訓王貫英（古亭）</h4>
+        <p>外省退伍軍人，終生拾荒興學、救助貧童。汀州路二段這座原為民國 46 年臺北市立圖書館總館的建築，在總館遷往建國南路後改名「王貫英紀念圖書館」（原正門朝金門街，新店線拆除後才改向汀州路）。</p>
+      </div>
+      <div class="faction g">
+        <h4>③ 看柵工高施傳（1970）</h4>
+        <p>退伍軍人轉任臺鐵淡水線雙連站錦西街平交道看柵工，見 46 路公車闖越卡住柵欄，奮不顧身撐起鋼索助公車脫險，自己卻遭火車撞擊殉職，雙連文昌宮前至今立有銅像。</p>
+      </div>
+    </div>
+    <div class="diptych">
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_30_91m00s.jpg" data-cap="【91:00】臺北市客家文化主題公園（原兒童交通博物館）紅磚館舍。"><img src="images/shot_30_91m00s.jpg" alt="臺北市客家文化主題公園"></button>
+        <figcaption><b>客家文化主題公園（91:00）</b>：由園區自然切入臺鐵客籍員工、局長與鐵路便當推手故事。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_31_93m00s.jpg" data-cap="【93:00】汀州路二段林蔭大道地勢明顯高於兩側巷弄民宅，為昔日墊高鐵道路基遺跡。"><img src="images/shot_31_93m00s.jpg" alt="汀州路二段高起路基"></button>
+        <figcaption><b>高出半截的汀州路（93:00）</b>：不用老照片，單看人行道與旁邊民宅的高低落差，就能讀出舊鐵道存在。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">走讀補註與點評</div>
+      <ul>
+        <li><b>局長姓名與籍貫勘誤</b>：老師口述臺鐵首位客家籍局長為「范子偉、苗栗人」；依臺鐵官史應為第 19 任局長<b>范植谷</b>（2007–2013 年在任），係<b>新竹縣竹東鎮</b>客家人。</li>
+        <li><b>高施傳殉職年份勘誤</b>：老師口述發生於民國 46 年；史實上高施傳義士殉職於<b>民國 59 年（1970 年）10 月 31 日</b>傍晚。</li>
+        <li><b>八堵事件人物補註</b>：八堵事件中遇難的副站長<b>許朝宗</b>即為藝人許效舜之祖父；1994 年立碑紀念，該處並經促轉會審定為不義遺址。老師於二二八當日能同時呈現國家暴力悲劇與基層軍人救人義舉，展現極佳的歷史包容度，唯講述時宜精準核對年份與人名。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CHAPTER 10 -->
+  <section class="station" id="ch10">
+    <div class="st-head">
+      <span class="st-num">10</span>
+      <span class="st-time">99:50 – 121:23</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=rzhT6FDIhZQ&t=5990s" target="_blank" rel="noopener">▶ 99:50 跳轉影片</a>
+      <span class="st-tag">終點收束・古亭庄、大轟炸與紀州庵</span>
+    </div>
+    <h3>走進古亭窄巷看十普寺與長慶廟，在紀州庵櫻花下聽躲車底與逃票往事</h3>
+    <div class="prose">
+      <p>走過昔日與鐵道為鄰、聽汽笛聲上下課的<b>河堤國小</b>（原川端國小分校），來到同安街與汀州路口，腳下便是<b>古亭站舊址</b>。老師先賣個關子不急著進紀州庵，反而帶隊右轉鑽進日治舊住宅區的窄巷，串聯兩座見證族群並存的廟宇：右前方的<b>「十普寺」</b>，前身是日本淨土真宗本願寺派的<b>「了覺寺」</b>（與中華路西本願寺同派，印證昔日古亭日人聚落密集）；緊鄰的<b>「長慶廟」</b>則是兩百多年歷史、主祀石頭公的臺人信仰中心。</p>
+      <p>繞到長慶廟後方，一棵巨大的<b>百年老榕樹</b>遮天蔽日，樹下立著臺北市文獻會的<b>「古亭庄舊址」</b>石碑，記載清代泉州先民設「鼓亭」打鼓示警防範侵擾的地名由來。碑前正對著一棟低矮的黑瓦日式老屋，老師要大家在腦中把周圍公寓一鍵清空：「想像蒸汽火車正要緩緩開進古亭站，大概就是眼前這幅模樣！」</p>
+      <p>最後一段邁向終點<b>紀州庵文學森林</b>的路上，老師講出全場最戲劇化的戰爭口述：1944–1945 年<b>臺北大轟炸</b>時，盟軍空襲跟新店線班車一樣準時！火車開到螢橋附近警報響起，列車長便急忙停車叫乘客與學童全躲進火車底盤下，有次轟炸猛烈持久，解除後同學竟嚇到尿褲子被拖出來！抵達紀州庵櫻花樹下，老師用兩個趣味彩蛋替兩小時走讀畫下完美句點：一是鐵路局抓逃票不好意思親手抓鄰居小孩，乾脆請外面「刺龍刺鳳的大哥」嚇阻；二是完整交代新店線<b>三階段票價演變</b>，呼籲大家共同搶救長輩手上的老照片與口述記憶。</p>
+    </div>
+    <div class="era-grid">
+      <div class="era-card g">
+        <span>民國 46 年前</span>
+        <h4>均一票價 1 元</h4>
+        <p>不分遠近單一票價 1 元，雖受學生與通勤族歡迎，但營運成本高、長期入不敷出。</p>
+      </div>
+      <div class="era-card">
+        <span>民國 49 年</span>
+        <h4>調整為 1.5 元</h4>
+        <p>改分長短程，全票調升至 1.5 元、半票維持 1 元，試圖挽救虧損。</p>
+      </div>
+      <div class="era-card g">
+        <span>民國 52 年</span>
+        <h4>萬隆為界分段</h4>
+        <p>乘客持續流失，改以萬隆站為界分兩段：半程 1.5 元、全程 2.5 元，直至停駛。</p>
+      </div>
+      <div class="era-card">
+        <span>民國 54 年 3 月</span>
+        <h4>停駛拆除謝幕</h4>
+        <p>3 月 24 日末班客車、25 日末班貨車、26 日開拆，44 年鐵道歲月走入歷史。</p>
+      </div>
+    </div>
+    <div class="triptych">
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_34_105m00s.jpg" data-cap="【105:00】老師於長慶廟香爐前對照日人「了覺寺（十普寺）」與臺人「長慶廟（石頭公）」的族群地景。"><img src="images/shot_34_105m00s.jpg" alt="長慶廟前解說十普寺與長慶廟"></button>
+        <figcaption><b>雙寺見證古亭（105:00）</b>：一巷之隔，保留了日治時期臺日居民各自的精神寄託。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_36_108m30s.jpg" data-cap="【108:30】臺北市文獻會「古亭庄舊址」石碑全文特寫，碑旁即長慶廟百年老榕樹。"><img src="images/shot_36_108m30s.jpg" alt="古亭庄舊址石碑特寫"></button>
+        <figcaption><b>古亭庄舊址碑（108:30）</b>：從打鼓示警的「鼓亭」音轉為「古亭」，碑前黑瓦老屋猶存舊時代尺度。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button type="button" data-lb="images/shot_39_117m30s.jpg" data-cap="【117:30】終點紀州庵文學森林櫻花樹下總結：抓逃票軼事、票價演變與搶救口述歷史呼籲。"><img src="images/shot_39_117m30s.jpg" alt="紀州庵櫻花樹下終點總結"></button>
+        <figcaption><b>紀州庵終點總結（117:30）</b>：走讀的結束，正是大家記錄新店線口述記憶的開始。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">走讀補註與點評</div>
+      <ul>
+        <li><b>河堤國小獨立年份補註</b>：河堤國小係由螢橋國小（原川端國校）於<b>民國 47 年（1958 年）2 月 1 日</b>設立分校，同年 <b>8 月 1 日</b>獨立設校（影片語音轉錄出現「15 年」應為口齒連讀誤差）。</li>
+        <li><b>十普寺（了覺寺）沿革補註</b>：了覺寺始於 1905 年淨土真宗本願寺派布教所、1914 年定名城南山了覺寺；戰後 1945 年由白聖法師等接收改名「十普寺」，成為戰後臺灣漢傳佛教與中國佛教會的重要據點。</li>
+        <li><b>終點延伸玩法</b>：紀州庵古蹟離岸邊與古亭河濱公園僅數步之遙，日後帶團若時間充裕，可在結語後順遊紀州庵古蹟館舍（建於 1917 年，與新店線幾乎同齡），讓「鐵道＋料亭」的城南水岸記憶更加立體。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FINAL REVIEW & ERRATA TABLE -->
+  <section class="review-sec">
+    <div class="sec-head">
+      <h2>走讀總評與文史核對表</h2>
+      <p>蘇允老師 121 分鐘實地導覽的備課價值、帶團借鏡與 12 項口述核對</p>
+    </div>
+    <div class="review-grid">
+      <article class="rev-card">
+        <h3>史料深度：補齊教科書沒寫的「前傳」</h3>
+        <p>坊間談新店線常只從 1921 年通車講起，蘇允老師卻從日本明治私鐵熱潮、兩家株式會社興衰，一路深挖到澤井市造與屈尺輕便鐵道，並帶出臺鐵內部縱斷面圖、RJ 底紋復刻車票與三階段票價，備課含金量極高。</p>
+      </article>
+      <article class="rev-card">
+        <h3>現場魅力：老圖對位＋有溫度的口述史</h3>
+        <p>在地表已無一吋鋼軌的汀州路上，老師善用「公館老照片對蟾蜍山」「螢橋國中枕木配下坡噴開水」「長慶廟黑瓦老屋想像火車進站」等視覺與故事錨點，加上二二八當日兼容並蓄的歷史情懷，讓整場走讀有笑有淚。</p>
+      </article>
+      <article class="rev-card">
+        <h3>實地帶團時間與動線優化建議</h3>
+        <p>原行程在公館起點靜態講解達 50 分鐘，導致後段略顯趕路且誤點；建議日後帶團將開場壓縮至 15 分鐘，將萬華至新店其餘車站拆為「邊走邊說」或折疊講義，並留意金石堂汀州店已歇業、三總已遷內湖等現況更新。</p>
+      </article>
+    </div>
+
+    <h3 style="font-size:19px;margin:20px 0 12px;color:var(--rail)">口述內容 vs. 文史補註對照表</h3>
+    <div class="errata-wrap">
+      <table class="errata-tbl">
+        <thead>
+          <tr>
+            <th>時間／站點</th>
+            <th>現場口述內容</th>
+            <th>文史核對與帶團補註</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>00:22・公館開場</td>
+            <td>民國 54 年拆除到民國 71 年文資法「隔了 18 年」</td>
+            <td><b>年數微調</b>：1965 年至 1982 年實為相隔 <b>17 年</b>。</td>
+          </tr>
+          <tr>
+            <td>02:15・公館開場</td>
+            <td>1882 年日本第一家民鐵「東京鐵道株式會社」</td>
+            <td><b>公司名與年份勘誤</b>：日本首家民營鐵道應為 <b>1881 年成立之「日本鐵道株式會社」</b>（1883 年通車）。</td>
+          </tr>
+          <tr>
+            <td>25:05／42:58・紙上行旅</td>
+            <td>門裡面一個甲，口讀「甲柄／甲丙式轉轍器」</td>
+            <td><b>讀音勘誤</b>：門內一甲為<b>「閘（ㄓㄚˊ）」</b>，正確臺鐵術語為<b>「閘柄式轉轍器」</b>。</td>
+          </tr>
+          <tr>
+            <td>37:14・紙上行旅</td>
+            <td>民國 103 年臺鐵共 225 個車站</td>
+            <td><b>數據更新</b>：隨鐵路捷運化增站，目前臺鐵營運車站已達 <b>241–242 站</b>（4 特等站不變）。</td>
+          </tr>
+          <tr>
+            <td>49:58・紙上行旅</td>
+            <td>學員問中和線「就是板南線嗎？」，老師答「對」</td>
+            <td><b>路線勘誤</b>：臺鐵<b>中和線</b>（1965–1990）為板橋舊站分岔往中和的貨運支線，與捷運<b>板南線</b>路線不同。</td>
+          </tr>
+          <tr>
+            <td>57:08・汀州路三段</td>
+            <td>前方「金石文化廣場（金石堂書店）」原為高砂紡織廠</td>
+            <td><b>現況更新</b>：原址確為高砂紡織廠，惟金石堂汀州店已於 <b>2018 年 6 月歇業</b>，帶團宜改指原址解說。</td>
+          </tr>
+          <tr>
+            <td>64:15・水源地站</td>
+            <td>水源地站兩棟臺鐵員工宿舍稱「古蹟」</td>
+            <td><b>文資身分釐清</b>：「汀州路臺鐵舊宿舍」建於 1962 年，2004 年底登錄為<b>「歷史建築」</b>，非古蹟。</td>
+          </tr>
+          <tr>
+            <td>72:37・聖靈寺</td>
+            <td>聖靈寺（仙公廟）「差不多在嘉慶年間就有」</td>
+            <td><b>年份補註</b>：前身「維善堂」創立於<b>清道光 15 年（1835 年）</b>，大正 15 年（1926）遷至現址，1979 年正名聖靈寺。</td>
+          </tr>
+          <tr>
+            <td>90:15・客家公園</td>
+            <td>臺鐵第一位客家籍局長「范子偉、苗栗人」</td>
+            <td><b>姓名與籍貫勘誤</b>：應為第 19 任局長<b>范植谷</b>（2007–2013 在任），係<b>新竹竹東</b>客家人。</td>
+          </tr>
+          <tr>
+            <td>91:48・客家公園</td>
+            <td>去年度（104 年）便當「預計賣一千多個、賣了九百多個」</td>
+            <td><b>量級口誤</b>：應為全年目標 <b>1,000 萬個</b>、實際銷量逾 <b>900 多萬個</b>（與前句「一天賣三萬多個」相符）。</td>
+          </tr>
+          <tr>
+            <td>99:05・王貫英圖書館</td>
+            <td>雙連錦西街看柵工高施傳「民國 46 年」殉職</td>
+            <td><b>年份勘誤</b>：高施傳義士實際殉職於<b>民國 59 年（1970 年）10 月 31 日</b>。</td>
+          </tr>
+          <tr>
+            <td>100:21・河堤國小</td>
+            <td>河堤國小原為川端國小分校，後獨立設校</td>
+            <td><b>年份補註</b>：河堤國小於<b>民國 47 年（1958 年）2 月</b>設分校、同年 <b>8 月 1 日</b>正式獨立。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span>整理依據：2016/02/28 臺鐵文化志工隊 × 紀州庵《走讀新店線》蘇允先生實地導覽錄影（121:23）</span>
+  <span>共 10 章節・精選 24 張現場與老圖截圖・完整 14 站逐字與 39 張圖請見<a href="../xindian-line-rail-archive/index.html">檢索資料庫版</a></span>
+</footer>
+
+<!-- LIGHTBOX -->
+<div id="lb" role="dialog" aria-modal="true" aria-label="圖片放大檢視">
+  <img id="lbImg" src="" alt="">
+  <div class="bar">
+    <button id="lbPrev" type="button" aria-label="上一張">‹</button>
+    <span id="lbCap"></span>
+    <button id="lbNext" type="button" aria-label="下一張">›</button>
+    <button id="lbClose" type="button" aria-label="關閉">✕</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  const btn = document.getElementById('themeBtn');
+  const root = document.documentElement;
+  const saved = localStorage.getItem('ws-theme');
+  if (saved) root.dataset.theme = saved;
+  btn.addEventListener('click', () => {
+    const isDark = root.dataset.theme === 'dark' || (!root.dataset.theme && matchMedia('(prefers-color-scheme:dark)').matches);
+    root.dataset.theme = isDark ? 'light' : 'dark';
+    localStorage.setItem('ws-theme', root.dataset.theme);
+  });
+
+  const triggers = [...document.querySelectorAll('[data-lb]')];
+  const lb = document.getElementById('lb');
+  const lbImg = document.getElementById('lbImg');
+  const lbCap = document.getElementById('lbCap');
+  let cur = 0;
+  function show(i){
+    cur = (i + triggers.length) % triggers.length;
+    lbImg.src = triggers[cur].dataset.lb;
+    lbImg.alt = triggers[cur].dataset.cap || '';
+    lbCap.textContent = triggers[cur].dataset.cap || '';
+    lb.classList.add('on');
+  }
+  triggers.forEach((el, idx) => el.addEventListener('click', () => show(idx)));
+  document.getElementById('lbClose').addEventListener('click', () => lb.classList.remove('on'));
+  document.getElementById('lbPrev').addEventListener('click', () => show(cur - 1));
+  document.getElementById('lbNext').addEventListener('click', () => show(cur + 1));
+  lb.addEventListener('click', (e) => { if (e.target === lb) lb.classList.remove('on'); });
+  document.addEventListener('keydown', (e) => {
+    if (!lb.classList.contains('on')) return;
+    if (e.key === 'Escape') lb.classList.remove('on');
+    if (e.key === 'ArrowLeft') show(cur - 1);
+    if (e.key === 'ArrowRight') show(cur + 1);
+  });
+})();
+</script>
+<script src="../../assets/site-data.js"></script>
+<script src="../../assets/site-nav.js"></script>
+</body>
+</html>

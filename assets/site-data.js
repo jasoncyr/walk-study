@@ -21,6 +21,38 @@ window.SITE_CONFIG = {
 
 window.SITE_SERIES = [
   {
+    id: "xindian-line-rail",
+    d: "2016-02-28",
+    wd: "日",
+    title: "消失的台鐵新店線（萬新鐵路）：沿汀州路從公館走回古亭與紀州庵",
+    short: "消失的台鐵新店線走讀",
+    org: "臺鐵文化志工隊 × 紀州庵・蘇允先生",
+    meta: "全片 121:23・4K 實景＋老圖講義對照",
+    thumb: "thumbs/xindian-line-rail.jpg",
+    summary: "由臺鐵文化志工蘇允先生領路，前 50 分鐘從明治私鐵浪潮、澤井市造屈尺輕便鐵道一路紙上行旅 10.4 公里 12 站，後 70 分鐘沿汀州路實地踏查公館蟾蜍山、高砂紡織廠（金石堂）、水源地僅存臺鐵宿舍、聖靈寺林口仙公廟、螢橋國中枕木圍牆與千分之九坡道、古亭庄百年老榕，終點於紀州庵重溫臺北大轟炸躲車底與逃票往事。",
+    c: ["infra", "heri", "street", "rel", "home", "rights"],
+    versions: [
+      {
+        k: "xindian-line-rail",
+        type: "narrative",
+        badge: "敘事筆記版",
+        title: "10 章節敘事筆記與文史點評",
+        desc: "以親身走讀筆調串聯 10 章節，附每站文史補註、12 項口述核對勘誤與帶團建議。",
+        n: 10,
+        p: 25
+      },
+      {
+        k: "xindian-line-rail-archive",
+        type: "archive",
+        badge: "逐字資料庫",
+        title: "14 站完整逐字檢索資料庫",
+        desc: "完整校訂 14 站蘇允老師導覽解說與現場問答，收錄 39 張高畫質截圖、老照片翻拍與 YouTube 秒數直連。",
+        n: 14,
+        p: 39
+      }
+    ]
+  },
+  {
     id: "taipei-dome-backstage",
     d: "2024-08-25",
     wd: "日",
