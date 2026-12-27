@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-walk-key="taichung-rail-underpass" data-root-path="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>在鐵道高架化前夕，穿過臺中百年「火車路空」：台中文史復興組合 2014 走讀筆記</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;800&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* walk-study 原創走讀筆記版型：普魯士藍圖 × 訊號磚紅 */
+:root{
+  color-scheme:light dark;
+  --bg:light-dark(#f4f6f9,#0f151d);
+  --paper:light-dark(#ffffff,#17202b);
+  --panel:light-dark(#e9eef5,#202c3b);
+  --ink:light-dark(#1a2433,#e5ecf4);
+  --mute:light-dark(#58667a,#94a3b8);
+  --accent:light-dark(#c84b31,#e87a61);
+  --rail:light-dark(#1b365d,#7aa7e0);
+  --amber:light-dark(#1b365d,#7aa7e0);
+  --tint-rail:light-dark(#e8eef6,#1b2a3d);
+  --tint-amber:light-dark(#eef3fa,#182436);
+  --tint-red:light-dark(#faeae6,#2d1d19);
+  --line:light-dark(#dce2ec,#263344);
+}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.85 "Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:"Noto Sans TC",sans-serif;font-weight:900;text-wrap:balance;margin:0}
+a{color:var(--rail)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+p b,p strong,li b,li strong,.prose b,.prose strong,.clip b,.compare-col b,.fact-box b,.note-card b{color:var(--rail);font-weight:700}
+
+/* Top Switcher Bar */
+.top-bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:10px max(4vw,18px);background:var(--paper);color:var(--ink);font-size:13.5px;border-bottom:1px solid var(--line)}
+.top-bar .brand{font-weight:800;letter-spacing:.02em;color:var(--rail);text-decoration:none}
+.top-bar .nav-pills{margin-left:auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.top-bar .pill{display:inline-flex;align-items:center;gap:5px;padding:4px 12px;border-radius:6px;font-size:13px;text-decoration:none;color:var(--mute);border:1px solid var(--line);transition:all .15s;background:var(--bg);cursor:pointer;font-family:inherit}
+.top-bar .pill:hover{border-color:var(--rail);color:var(--rail)}
+.top-bar .pill.active{background:var(--rail);border-color:var(--rail);color:#fff;font-weight:700}
+
+/* Hero */
+.hero{background:#12233b;color:#f4f7fb}
+.hero .ph{position:relative;height:clamp(280px,46vh,460px);overflow:hidden}
+.hero .ph img{width:100%;height:100%;object-fit:cover;object-position:center 50%;display:block}
+.hero .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,35,59,.22) 10%,rgba(18,35,59,.92) 95%)}
+.hero .tx{position:absolute;left:max(4vw,18px);right:max(4vw,18px);bottom:28px;z-index:1;max-width:1080px;margin:0 auto}
+.hero .kick{font-size:13px;letter-spacing:.08em;color:#f5b7a8;margin:0 0 8px;font-weight:700}
+.hero h1{font-size:clamp(26px,4.5vw,44px);line-height:1.18;font-weight:900}
+.hero p{margin:.55em 0 0;font-size:16px;max-width:68ch;opacity:.92}
+.meta{display:flex;flex-wrap:wrap;gap:8px 22px;padding:14px max(4vw,18px);font-size:13.5px;background:#1b365d;color:#e5eef9;border-bottom:3px solid var(--accent)}
+.meta span{display:inline-flex;flex-wrap:wrap;gap:5px}
+.meta b{color:#fff;font-weight:700}
+.meta a{color:#ffd0c2;text-decoration:underline;text-underline-offset:3px}
+
+/* Wrap */
+.wrap{max-width:1120px;margin:0 auto;padding:0 max(4vw,18px)}
+
+/* Opening Intro */
+.intro-band{padding:30px 0 24px;border-bottom:1px solid var(--line)}
+.intro-band p{margin:0 0 1em;font-size:16.5px;line-height:1.86;max-width:78ch}
+.intro-band p:last-child{margin-bottom:0}
+
+/* Section Headings */
+.sec-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 20px;margin-bottom:18px}
+.sec-head h2{font-size:clamp(22px,3vw,29px)}
+.sec-head p{margin:0;color:var(--mute);font-size:15px}
+
+/* Fleeting Clippings */
+.fleeting{padding:34px 0 26px;border-bottom:1px solid var(--line)}
+.clip-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.clip{background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--amber);border-radius:10px;padding:18px 18px 16px}
+.clip.r{border-top-color:var(--accent)}
+.clip.g{border-top-color:var(--rail)}
+.clip-tag{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.08em;padding:2px 8px;border-radius:4px;background:var(--tint-amber);color:var(--amber);margin-bottom:8px}
+.clip.r .clip-tag{background:var(--tint-red);color:var(--accent)}
+.clip.g .clip-tag{background:var(--tint-rail);color:var(--rail)}
+.clip h3{font-size:18px;line-height:1.38;margin-bottom:8px}
+.clip p{margin:0;font-size:14.5px;line-height:1.74;color:var(--mute)}
+
+/* Route Comparison */
+.route-cmp{padding:32px 0 22px}
+.cmp-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.compare-col{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 22px}
+.compare-col.actual{border-left:5px solid var(--accent)}
+.compare-col.planned{border-left:5px solid var(--rail)}
+.compare-col h3{font-size:18px;margin-bottom:10px;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.compare-col h3 small{font:700 12px "Noto Sans TC",sans-serif;color:var(--mute)}
+.route-flow{display:flex;flex-wrap:wrap;gap:6px 8px;margin-top:8px}
+.rf-node{font-size:13.5px;padding:4px 10px;border-radius:6px;background:var(--bg);border:1px solid var(--line)}
+.rf-node.hit{border-color:var(--accent);font-weight:500}
+.rf-node.rail{border-color:var(--rail);font-weight:500}
+.cmp-note{margin:12px 0 0;font-size:14px;color:var(--mute);line-height:1.68}
+
+/* Sticky Rail Nav */
+.rail-nav{position:sticky;top:8px;z-index:10;margin:14px 0 28px;padding:10px 14px;background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(8px);border:1px solid var(--line);border-left:4px solid var(--rail);border-radius:10px;box-shadow:0 8px 20px rgba(0,0,0,.06);display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.rn-lbl{font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--rail);margin-right:4px}
+.rail-nav a{display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);text-decoration:none;font-size:13px;transition:border-color .15s}
+.rail-nav a:hover{border-color:var(--accent)}
+.rail-nav a span{color:var(--accent);font-weight:700;font-size:12px}
+
+/* Figures */
+.fig{margin:0}
+.fig button{all:unset;cursor:pointer;display:block;width:100%;border-radius:8px;overflow:hidden;background:var(--panel);box-shadow:0 6px 20px rgba(0,0,0,.07)}
+.fig img{width:100%;display:block;object-fit:cover;transition:transform .35s ease}
+.fig button:hover img{transform:scale(1.02)}
+.fig figcaption{margin-top:8px;font-size:13.8px;line-height:1.62;color:var(--mute)}
+.fig figcaption b{color:var(--ink);font-weight:700}
+
+/* Station Modules */
+.station{padding:38px 0;border-bottom:1px solid var(--line)}
+.st-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-bottom:14px}
+.st-num{font-family:"Noto Serif TC",serif;font-weight:800;font-size:14px;padding:2px 10px;border-radius:4px;background:var(--ink);color:var(--bg)}
+.st-time{font-size:13.5px;font-weight:700;color:var(--rail)}
+.st-yt{font-size:12px;font-weight:700;padding:2px 9px;border-radius:999px;background:var(--tint-red);color:var(--accent);text-decoration:none;border:1px solid rgba(155,54,34,.22)}
+.st-yt:hover{background:var(--accent);color:#fff}
+.st-tag{font-size:12px;font-weight:700;padding:2px 8px;border-radius:4px;background:var(--tint-red);color:var(--accent)}
+.st-tag.riv{background:var(--tint-rail);color:var(--rail)}
+.st-tag.amb{background:var(--tint-amber);color:var(--amber)}
+.station h3{font-size:clamp(22px,2.9vw,29px);line-height:1.3;margin-bottom:14px}
+.prose p{margin:.78em 0}
+
+/* Layout Variants */
+.split-lr{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:start}
+.split-rl{display:grid;grid-template-columns:.95fr 1.05fr;gap:30px;align-items:start}
+.split-lr .fig img,.split-rl .fig img{aspect-ratio:16/10}
+
+.pano-fig{margin:18px 0 20px}
+.pano-fig img{aspect-ratio:16/9;max-height:520px;object-fit:cover}
+
+.tri-notes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:16px}
+.note-card{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:15px 16px}
+.note-card h4{font-size:16.5px;color:var(--rail);margin-bottom:6px}
+.note-card p{margin:0;font-size:14.5px;line-height:1.72}
+
+.diptych{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px}
+.diptych .fig img{aspect-ratio:16/9}
+.triptych{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:20px}
+.triptych .fig img{aspect-ratio:16/9}
+
+.era-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:18px 0}
+.era-card{background:var(--paper);border:1px solid var(--line);border-bottom:4px solid var(--accent);border-radius:8px;padding:14px 15px}
+.era-card.g{border-bottom-color:var(--rail)}
+.era-card span{font-size:11.5px;font-weight:700;letter-spacing:.08em;color:var(--accent)}
+.era-card.g span{color:var(--rail)}
+.era-card h4{font-size:16.5px;margin:3px 0 6px}
+.era-card p{margin:0;font-size:13.8px;line-height:1.66;color:var(--mute)}
+
+/* Quote Ribbon */
+.quote-box{margin:18px 0;padding:15px 20px;background:var(--paper);border-left:4px solid var(--rail);border-radius:0 10px 10px 0;font-size:15.2px;color:var(--ink)}
+.quote-box cite{display:block;margin-top:6px;font-style:normal;font-size:13px;color:var(--mute)}
+
+/* Fact Check / Supplement & Commentary Callout */
+.fact-box{margin-top:20px;padding:16px 20px;background:var(--tint-amber);border-left:4px solid var(--amber);border-radius:0 10px 10px 0;font-size:14.8px;line-height:1.76}
+.fact-box .fb-head{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;letter-spacing:.08em;color:var(--amber);margin-bottom:6px}
+.fact-box p{margin:4px 0}
+.fact-box ul{margin:6px 0 0;padding-left:1.25em}
+.fact-box li{margin:5px 0}
+
+/* Final Assessment & Supplement Table */
+.review-sec{margin:40px 0 24px;padding:28px;background:var(--paper);border:1px solid var(--line);border-top:5px solid var(--accent);border-radius:12px}
+.review-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:18px 0 24px}
+.rev-card{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:16px}
+.rev-card h3{font-size:17px;color:var(--accent);margin-bottom:7px}
+.rev-card p{margin:0;font-size:14.5px;line-height:1.72}
+
+.errata-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--bg)}
+.errata-tbl{width:100%;border-collapse:collapse;font-size:14px;line-height:1.68;min-width:680px}
+.errata-tbl th{background:var(--panel);text-align:left;padding:10px 14px;font-family:"Noto Serif TC",serif;font-size:14.5px;border-bottom:2px solid var(--line)}
+.errata-tbl td{padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+.errata-tbl tr:last-child td{border-bottom:none}
+.errata-tbl td:first-child{font-weight:700;color:var(--rail);white-space:nowrap}
+.errata-tbl td:nth-child(2){color:var(--mute)}
+.errata-tbl td:nth-child(3) b{color:var(--accent)}
+
+footer{max-width:1120px;margin:20px auto 36px;padding:18px max(4vw,18px) 10px;border-top:1px solid var(--line);color:var(--mute);font-size:14px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 18px}
+
+/* Lightbox */
+#lb{position:fixed;inset:0;z-index:40;background:rgba(12,10,8,.94);display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px}
+#lb.on{display:flex}
+#lb img{max-width:100%;max-height:calc(100vh - 110px);object-fit:contain;border-radius:6px}
+#lb .bar{display:flex;gap:12px;align-items:center;color:#eee;margin-top:12px;font-size:15px;max-width:920px;text-align:center}
+#lb button{min-width:44px;min-height:44px;border-radius:22px;border:1px solid #555;background:#222;color:#fff;font-size:18px;cursor:pointer;flex:none}
+#lb button:hover{background:#333}
+
+@media(max-width:880px){
+  .clip-grid,.cmp-grid,.split-lr,.split-rl,.tri-notes,.diptych,.triptych,.era-grid,.review-grid{grid-template-columns:1fr;gap:18px}
+}
+@media print{
+  .top-bar,.rail-nav,#lb,.st-yt{display:none!important}
+  body{background:#fff;color:#111}
+  .station{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<nav class="top-bar" aria-label="頁面切換">
+  <a class="brand" href="index.html">臺中「火車路空旅行」・走讀筆記</a>
+  <div class="nav-pills">
+    <a class="pill" href="../taichung-rail-underpass-archive/index.html">檢索版・12 站完整逐字資料庫</a>
+    <a class="pill active" href="index.html" aria-current="page">敘事版・走讀筆記與文史點評</a>
+    <button class="pill" id="themeBtn" type="button" title="切換淺色／深色閱讀模式">☀／☾ 主題</button>
+    <button class="pill" type="button" onclick="window.print()">列印筆記</button>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="ph">
+    <img src="images/shot_26_32m28s.jpg" alt="2014 年仍行駛縱貫線列車的臺中路「火車路空」百年鐵橋全景">
+    <div class="tx">
+      <p class="kick">臺中舊城鐵道走讀筆記｜2014/11/30 實地紀錄 51:30・台中文史復興組合領路</p>
+      <h1>在鐵道高架化前夕，穿過臺中百年「火車路空」</h1>
+      <p>就在 2014 年九合一選舉隔天、臺中鐵路高架化通車兩年前的歷史轉折點，跟著台中文史復興組合從舊後站中南驛出發，走過大聲公抗議聲中的天外天劇場、埋在水泥下的糖鐵五分軌、待拆的桂花巷鐵路宿舍，最後鑽入百年鉚釘鋼梁下方，見證「綠空鐵道 1908」誕生的前夜。</p>
+    </div>
+  </div>
+</header>
+
+<div class="meta">
+  <span><b>原片連結</b> <a href="https://www.youtube.com/watch?v=oy77GKwicOo" target="_blank" rel="noopener">2014.11.30 台中文史復興組合 火車路空旅行 導覽行程</a>（51:30）</span>
+  <span><b>主辦與導覽</b> 台中文史復興組合（Taichu Renaissance Association）</span>
+  <span><b>實走日期</b> 2014 年 11 月 30 日（日）</span>
+  <span><b>走讀軸線</b> 臺中舊後站（中南驛） → 天外天劇場與吳家花園 → 振興路五分鐵與中華城大水坑 → 臺中糖廠中濁線大門 → 復興路文青果組合會社 → 桂花巷鐵路宿舍搶救區 → 盛香堂與產婆講習所舊址 → 臺中路火車路空與長春里松尾神社石燈籠座 → 福壽橋、長春社區棟札與復興鐵工廠 → 民生路鉚釘鐵橋、綠川賞鳥平台與正義街鐵橋</span>
+</div>
+
+<main class="wrap">
+  <section class="intro-band">
+    <p>2014 年 11 月 30 日——也就是臺中市長換人執政的九合一選舉隔天，臺中舊火車站上方的鐵路高架水泥橋墩早已一根根立起，距離 2016 年高架化通車只剩不到兩年。地面那道從 1908 年縱貫線全線通車以來就橫亙於市區的百年土堤與鐵橋，以及後站成群的鐵道宿舍、天外天劇場，全都站在「拆除或保存」的十字路口。</p>
+    <p>這天，<b>台中文史復興組合</b>帶著一群市民在臺中舊後火車站前高舉「不要拆人民記憶」「火車路空 鐵道保存計畫」布條拍完合照後，展開一場 51 分鐘的徒步踏查。十多年後的今天再重看這捲珍貴的歷史影像，許多當時岌岌可危的現場已有了截然不同的命運——<b>天外天劇場</b>終究在 2021 年走入歷史，<b>中華城大水坑</b>蛻變成湧泉公園星泉湖，<b>盛香堂老廠</b>變身富興工廠 1962，而這場走讀力爭的<b>「火車路空」與百年鐵橋</b>，則真的化作今日全臺獨一無二的空中步道<b>「綠空鐵道 1908」</b>。以下透過十個章節，帶你重返 2014 年的街頭現場，並逐站補上史實考證與今日帶團對照。</p>
+  </section>
+
+  <!-- THREE UNFORGETTABLE MOMENTS -->
+  <section class="fleeting" id="fleeting">
+    <div class="sec-head">
+      <h2>重返 2014 街頭，最令人難忘的三個現場瞬間</h2>
+      <p>有些風景已經消失，有些則因為當年那群人的奔走而奇蹟留存</p>
+    </div>
+    <div class="clip-grid">
+      <article class="clip r">
+        <span class="clip-tag">公民動員 · 12/25 新市長上任前夕</span>
+        <h3>在淨空待拆的桂花巷裡，急呼當天寫信搶救</h3>
+        <p>穿過飄著花香的老桂花樹，眼前 20 號倉庫後方的紅磚鐵路宿舍已全數釘上鐵皮封門。導覽員焦急地請大家抄下門牌，<b>「今天回去就寄市長信箱、文資處、文化局，週一再打 1999，至少撐到 12 月 25 號新市長上任！」</b>那種與怪手賽跑的臨場張力，是任何書本都寫不出來的公民史頁。</p>
+      </article>
+      <article class="clip g">
+        <span class="clip-tag">巷弄奇觀 · 倒置的皇權紋章</span>
+        <h3>長春里民宅外的花盆座，竟刻著「五七桐紋」</h3>
+        <p>在合作街轉角一戶民宅旁，一只看似普通的石製花盆座上，赫然浮雕著日本官方尊貴的<b>「五七桐紋」</b>。原來它是昔日<b>臺中酒廠松尾神社（京都分社）</b>的石燈籠座，戰後流落民間被居民上下倒置拿來種花，還曾讓媒體誤報成「日本貴族遺物散落民宅」。</p>
+      </article>
+      <article class="clip">
+        <span class="clip-tag">五感震撼 · 百年鉚釘下的轟鳴</span>
+        <h3>仰望失傳鉚釘鋼梁，火車從頭頂如地震呼嘯</h3>
+        <p>站在<b>民生路鐵橋</b>下細數臺鐵已裁撤技師的百年「鉚釘」接點，正說著「火車路空見證了機關車到電車、牛車到汽車」，一列縱貫線火車突然轟隆疾馳而過，震得眾人驚呼「像地震一樣！」。那聲巨響，成了地面縱貫線留給臺中人的最後原音。</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ROUTE COMPARISON -->
+  <section class="route-cmp" id="route-cmp">
+    <div class="sec-head">
+      <h2>昔日脈絡 vs. 今日實走動線對照</h2>
+      <p>十餘年間，臺中後站與舊鐵道軸線經歷了臺灣最劇烈的城市再生實驗</p>
+    </div>
+    <div class="cmp-grid">
+      <div class="compare-col actual">
+        <h3>2014/11/30 影片實走現場 <small>高架化通車前 2 年</small></h3>
+        <div class="route-flow">
+          <span class="rf-node hit">臺中舊後站（營運中）</span>
+          <span class="rf-node">天外天劇場（暫定古蹟）</span>
+          <span class="rf-node">振興路水泥埋五分鐵</span>
+          <span class="rf-node">中華城荒廢大水坑</span>
+          <span class="rf-node hit">桂花巷宿舍（淨空待拆）</span>
+          <span class="rf-node">盛香堂舊工廠</span>
+          <span class="rf-node hit">臺中路／民生路火車路空（地面列車通行）</span>
+          <span class="rf-node">綠川老舊賞鳥平台</span>
+        </div>
+        <p class="cmp-note">當時地面鐵道仍將前後站一分為二，高架水泥橋墩已緊貼老屋與鐵橋施工，文資保存處於高度焦慮與搶救期。</p>
+      </div>
+      <div class="compare-col planned">
+        <h3>2026 日後帶團建議動線 <small>綠空鐵道 × 湧泉公園</small></h3>
+        <div class="route-flow">
+          <span class="rf-node rail">臺中驛鐵道文化園區</span>
+          <span class="rf-node rail">帝國糖廠＆湧泉公園（星泉湖）</span>
+          <span class="rf-node">天外天原址（已拆・改以老照講解）</span>
+          <span class="rf-node rail">復興路文青果組合會社（歷史建築）</span>
+          <span class="rf-node rail">富興工廠 1962（盛香堂活化）</span>
+          <span class="rf-node rail">綠空鐵道 1908 空中步道</span>
+          <span class="rf-node rail">臺中路／民生路／正義街百年鐵橋</span>
+          <span class="rf-node rail">文化部文資園區（原臺中酒廠）</span>
+        </div>
+        <p class="cmp-note">建議改走「綠空鐵道 1908」高架舊軌步道居高臨下俯瞰各座百年鐵橋，再下切長春里與富興工廠 1962，動線更安全且免受車流干擾。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- STICKY NAV -->
+  <nav class="rail-nav" aria-label="章節快速導覽">
+    <span class="rn-lbl">章節導覽</span>
+    <a href="#ch01"><span>01</span>舊後站中南驛</a>
+    <a href="#ch02"><span>02</span>天外天與吳家花園</a>
+    <a href="#ch03"><span>03</span>五分鐵與中華城水坑</a>
+    <a href="#ch04"><span>04</span>綠川湧泉與中濁線</a>
+    <a href="#ch05"><span>05</span>文青果仿巴洛克街屋</a>
+    <a href="#ch06"><span>06</span>桂花巷宿舍搶救戰</a>
+    <a href="#ch07"><span>07</span>盛香堂、產婆與大三元</a>
+    <a href="#ch08"><span>08</span>火車路空與五七桐紋</a>
+    <a href="#ch09"><span>09</span>小京都、棟札與鐵工廠</a>
+    <a href="#ch10"><span>10</span>鉚釘鐵橋、白鷺鷥與老松町</a>
+    <a href="#review"><span>總評</span>史實核對表</a>
+  </nav>
+
+  <!-- CH 01 -->
+  <section class="station" id="ch01">
+    <div class="st-head">
+      <span class="st-num">01</span>
+      <span class="st-time">00:00 – 05:45</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=oy77GKwicOo&t=0s" target="_blank" rel="noopener">▶ 00:00 開場直連</a>
+      <span class="st-tag riv">臺中舊後火車站・新庄仔</span>
+    </div>
+    <h3>在「不要拆人民記憶」布條下出發：糖鐵中南驛與香蕉集散地</h3>
+    <div class="split-lr">
+      <div class="prose">
+        <p>集合點選在 2014 年仍在運作的<b>臺中舊後火車站</b>。學員們接過導覽地圖，展開「不要拆人民記憶」「鐵道軸線翻轉台中」「火車路空 鐵道保存計畫」的黑白布條，在藍底白字的後站牌匾下留下大合照。這不只是文史散步，更是一場溫柔的街頭倡議。</p>
+        <p>導覽員一開口便揭開後站的雙重身世：這裡昔日正是糖業鐵路<b>「中南站（中南驛）」</b>（地圖第 19 號）。一旁的 <b>20 號倉庫</b>周邊曾留有五分鐵軌道與停放機關車的倉庫，是老鄰居每天散步都能看見的風景；周邊還設有<b>「臺灣倉庫株式會社出張所」</b>（類似分公司對外營業單位）。</p>
+        <p>轉出站區，腳下騎樓與馬路間竟藏著一道淺溝——導覽員指著它說，這極可能是昔日手推「<b>臺車</b>」的軌槽。因為後站一帶舊稱<b>「新庄仔（今新庄里）」</b>，當年由中南線運進臺中的水果與外銷日本的一、二級香蕉，全在此地集貨交貨。</p>
+      </div>
+      <figure class="fig">
+        <button data-ph><img src="images/shot_02_03m32s.jpg" alt="學員在臺中舊後站前舉起火車路空鐵道保存計畫布條合影"></button>
+        <figcaption><b>03:32｜出發前的公民宣告</b>：全體學員在舊後站牌匾下高舉「不要拆人民記憶」「火車路空 鐵道保存計畫」布條合影，成為 2014 年綠空鐵道倡議的珍貴見證。</figcaption>
+      </figure>
+    </div>
+    <div class="diptych">
+      <figure class="fig">
+        <button data-ph><img src="images/shot_01_00m30s.jpg" alt="2014 年仍營運中的臺中舊後火車站"></button>
+        <figcaption><b>00:30｜舊臺中後站（原中南驛）</b>：1916 年隨中南線通車啟用，後改建為臺鐵後站入口，2016 年高架化後停用並保留為古蹟群一環。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button data-ph><img src="images/shot_04_05m02s.jpg" alt="復興路四段地面殘存疑似臺車軌道的溝槽"></button>
+        <figcaption><b>05:02｜腳下的線索</b>：新庄仔（復興路四段）地面殘留的金屬與水泥軌槽，見證昔日香蕉與貨物轉運的繁忙動線。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">走讀補註與點評</div>
+      <ul>
+        <li><b>年份補註</b>：帝國製糖株式會社「中南線（臺中—南投）」於 <b>1916 年（大正 5 年）</b>通車，臺中後站原即中南驛（臺中南停車場），戰後由臺鐵接管作為後站使用。</li>
+        <li><b>帶團建議</b>：今日舊後站已納入「<b>臺中驛鐵道文化園區</b>」，站體保存良好且周邊設有大智路貫通後的新廣場，建議集合點改約在舊站房廣場或鐵鹿大街，空間寬敞且無機車干擾。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CH 02 -->
+  <section class="station" id="ch02">
+    <div class="st-head">
+      <span class="st-num">02</span>
+      <span class="st-time">05:45 – 08:45</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=oy77GKwicOo&t=366s" target="_blank" rel="noopener">▶ 06:06 現場直連</a>
+      <span class="st-tag">天外天劇場・吳家花園</span>
+    </div>
+    <h3>大聲公警戒線外的天外天劇場，與吳子瑜變賣心血修築梅屋敷</h3>
+    <div class="split-rl">
+      <figure class="fig">
+        <button data-ph><img src="images/shot_05_06m30s.jpg" alt="復興路四段 Subway 對面望向天外天劇場方向"></button>
+        <figcaption><b>06:30｜不敢久留的對街</b>：2014 年走讀當下天外天劇場正列「暫定古蹟」，因地主反對並常以大聲公抗議，導覽團刻意加快腳步通過。</figcaption>
+      </figure>
+      <div class="prose">
+        <p>行經復興路四段 Subway 旁，導覽員急忙提醒：「我們超過了！對面就是<b>天外天劇場</b>（地圖 23 號）！」這座由清代富紳吳鸞旂之子<b>吳子瑜</b>興建的華麗劇場，在 2014 年底正處於「暫定古蹟」的緊張拉鋸——由於所有權人極力反對文資指定、只要有導覽團駐足就會拿大聲公抗議，眾人只能隔街遙望、匆匆走過。</p>
+        <p>緊鄰右側的<b>新時代購物中心</b>，原址正是吳鸞旂的私人宅邸「<b>吳家花園（怡園）</b>」。後來土地賣給國泰集團，一度盛傳要改建孔廟卻未成局，且據說昔日曾在吳家圍牆裡發現清代興建「臺灣省城」殘留的城牆痕跡。</p>
+        <p>導覽員還補上一段令人唏噓的家族史：戰後吳子瑜變賣了傾注心血的天外天劇場，把款項拿去修築臺北的<b>「梅屋敷」</b>（即今日臺北車站旁的國父史蹟紀念館），展現濃厚的家國情懷，卻也讓昔日首富吳家從此走向中落。</p>
+      </div>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">走讀補註與點評</div>
+      <ul>
+        <li><b>悲劇後續（2021 拆除）</b>：天外天劇場由總督府技師<b>齋藤辰次郎</b>設計，於 <b>1936 年</b>落成，擁有全臺罕見的圓頂鋼構桁架與現代折衷主義建築美學。歷經七年文資攻防後，於 <b>2021 年 2 月底</b>趁暫定古蹟撤銷空窗遭所有權人強行拆除夷平，成為臺中縣市合併後首起文資潛力建物遭強拆移送法辦的指標案例。</li>
+        <li><b>口音校正與帶團建議</b>：導覽員口述「梅芙屋」實為「<b>梅屋敷</b>」（孫文 1913 年下榻處，1946 年吳子瑜變賣劇場籌資整修）。如今帶團行經此處已無建築實體，務必自備 1936 年圓頂鋼架老照片對照講解。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CH 03 -->
+  <section class="station" id="ch03">
+    <div class="st-head">
+      <span class="st-num">03</span>
+      <span class="st-time">08:45 – 12:55</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=oy77GKwicOo&t=525s" target="_blank" rel="noopener">▶ 08:45 現場直連</a>
+      <span class="st-tag riv">振興路・五分鐵・中華城</span>
+    </div>
+    <h3>被水泥埋住的五分鐵軌，與威京中華城留下的大水坑</h3>
+    <div class="prose">
+      <p>左轉離開大馬路，巷弄兩側的建築瞬間切換回低矮的紅磚與木構尺度。導覽員指著右側這排鐵路宿舍說，前排約四棟是日治<b>鐵道部時期</b>興建、距 2014 年已近 80 年歷史的老宿舍，當時暫定古蹟審議未過、文史團體正在提訴願。往前經過<b>臺鐵工務段</b>，頭頂即是正在大興土木的鐵路高架水泥橋。</p>
+      <p>走到花圃旁，大家紛紛低頭尋寶：路面水泥下隱約露出一道狹窄軌槽，那就是被直接鋪上柏油水泥掩埋的糖鐵<b>「五分鐵」</b>（762mm 軌距）；最左側軌距較寬的則是後期<b>臺泥貨運線</b>，一旁花圃裡還散落著多根水泥枕木。這條糖鐵在 <b>1993 年</b>隨臺中糖廠關廠而停駛，近十年間周邊的糖廠宿舍、獨棟鐵道部官舍與小型平交道也幾乎拆光。</p>
+      <p>聊到糖廠後方那片積水大坑，導覽員脫口說成「2003 年威京集團金華城案，土挖一挖就落跑去中國，跟秋紅谷一樣」，一旁熟門熟路的學員立刻笑著糾正：「<b>中華城</b>那個啦！泡在那個大水坑的那個！」</p>
+    </div>
+    <div class="triptych">
+      <figure class="fig">
+        <button data-ph><img src="images/shot_06_09m02s.jpg" alt="復興路巷內紅磚與鐵皮屋頂的舊鐵路宿舍群"></button>
+        <figcaption><b>09:02｜鐵道部老宿舍群</b>：距今近八十年的紅磚宿舍，2014 年正處於審議未過與提訴願的拉鋸期。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button data-ph><img src="images/shot_09_11m02s.jpg" alt="路面水泥下方清晰可見被掩埋的糖鐵五分鐵軌道軌槽"></button>
+        <figcaption><b>11:02｜水泥下的五分鐵</b>：導覽員笑稱「挖起來還看得到」，五分軌只是被水泥覆蓋，仍默默躺在地底。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button data-ph><img src="images/shot_10_11m32s.jpg" alt="花圃中散落昔日臺鐵貨運線與糖鐵遺留的水泥枕木"></button>
+        <figcaption><b>11:32｜花圃裡的水泥枕木</b>：散落在綠意中的水泥枕木，依軌距寬窄可辨別是臺泥貨運線或糖鐵五分軌。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">走讀補註與點評</div>
+      <ul>
+        <li><b>年份與名稱核對</b>：臺中糖廠於 <b>1990 年</b>停止壓榨、<b>1993 年</b>正式關廠；威京集團投資案名為「<b>中華城</b>」（口述一度誤為金華城，學員當場糾正），實為 <b>1997 年</b>簽約、<b>2000 年</b>停工（非口述 2003 年）。</li>
+        <li><b>今日華麗轉身</b>：當年被戲稱「爛尾湖／秋紅谷 1.0」的大水坑，因地下水湧泉豐沛，市府採低衝擊開發轉型為生態滯洪池「<b>湧泉公園（星泉湖）</b>」，搭配 1935 年歷史建築「<b>帝國製糖廠臺中營業所</b>」修復與鄰近<b>三井 LaLaport</b> 開幕，已成東區最熱門的假日地標，帶團對比 2014 年荒涼照極具戲劇張力！</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CH 04 -->
+  <section class="station" id="ch04">
+    <div class="st-head">
+      <span class="st-num">04</span>
+      <span class="st-time">12:55 – 16:50</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=oy77GKwicOo&t=775s" target="_blank" rel="noopener">▶ 12:55 現場直連</a>
+      <span class="st-tag riv">綠川湧泉・糖鐵中濁線</span>
+    </div>
+    <h3>為什麼大水坑乾不了？從宮原武熊的綠川走到 30 分鐘直達南投的中濁線</h3>
+    <div class="split-lr">
+      <div class="prose">
+        <p>過完振興路斑馬線，導覽員揭曉「大水坑永遠抽不乾」的水文秘密：從這裡往北一路到臺中一中後方、臺體大一帶，自古便是地下水極為豐沛的<b>湧泉水源地</b>。臺中公園日月湖、臺中糖廠與臺中酒廠，全都是沿著<b>綠川</b>湧泉水脈選址。</p>
+        <p>他更勾勒出一幅優雅的日治日常畫面：現在寬闊的<b>雙十路</b>昔日就是綠川河道，後來因前站交通擁擠才加蓋。當年「宮原眼科」的<b>宮原武熊醫師</b>，每天就是從一中對面的宅邸沿著綠川散步或騎腳踏車去上班；而先前綠川市集淨川時，人們還在臺灣大道（中正路）底下發現昔日「<b>櫻橋</b>」的橋墩依然健在。</p>
+        <p>轉眼間，眾人來到<b>臺中糖廠第一工廠</b>的鐵門前。撥開雜草，裡面竟還橫臥著糖鐵<b>「中濁線」</b>的舊鐵橋與五分軌！這條線不只運甘蔗，更是昔日載客直達霧峰與南投的動脈——霧峰林家的<b>林獻堂</b>當年就常搭五分車往返，據《臺灣日日新報》記載，從臺中到南投只要 <b>30 分鐘</b>，直追今日高速公路！可惜後來跨溪鐵橋屢遭大雨沖斷而廢線，沿線碩果僅存的<b>太平車站</b>（長億六街與中南路口）也遭文資審議判定無保存價值。</p>
+      </div>
+      <figure class="fig">
+        <button data-ph><img src="images/shot_11_14m32s.jpg" alt="臺中糖廠第一工廠大門柱與雜草掩映的糖鐵中濁線入口"></button>
+        <figcaption><b>14:32｜中濁線的起點大門</b>：雜草掩映的臺中糖廠第一工廠大門內，仍靜靜保留著通往霧峰與南投的五分鐵橋遺構。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">走讀補註與點評</div>
+      <ul>
+        <li><b>史實勘誤（烏溪 vs. 濁水溪）</b>：導覽員口述中濁線係於「濁水溪」遭大雨沖斷，實則 <b>1959 年八七水災</b>沖毀的是跨越<b>烏溪（大肚溪）</b>的鐵橋，臺糖因修復經費龐大且公路興起，於 1961 年全面拆除廢線。另《臺灣日日新報》記載的 30 分鐘多指輕便軌道往返近郊或霧峰之效率，至南投全程實務上約需 1 至 1.5 小時。</li>
+        <li><b>現況補註</b>：2018 年臺中綠川開蓋整治工程中，「<b>櫻橋</b>」百年橋墩已正式出土並規劃為景觀展示點，帶團可串聯介紹！</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CH 05 -->
+  <section class="station" id="ch05">
+    <div class="st-head">
+      <span class="st-num">05</span>
+      <span class="st-time">16:50 – 22:25</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=oy77GKwicOo&t=1010s" target="_blank" rel="noopener">▶ 16:50 現場直連</a>
+      <span class="st-tag">文青果組合會社・仿巴洛克街屋</span>
+    </div>
+    <h3>全臺最豐富鐵道宿舍軸線，與「文」字山牆上的鳳梨與大船入港</h3>
+    <div class="prose">
+      <p>折返復興路四段，眼前成排的鐵道宿舍被導覽員形容為「全臺灣最豐富的鐵道宿舍區塊」，機能完整得宛如彰化鐵道宿舍村；建築師謝文泰甚至找到國寶級文學家的回憶文字，讚嘆當年住在此地十餘年是人生最感動、最深刻的歲月。沿途「一品香」「黃師傅燒臘」等街屋雖被鐵皮招牌遮蔽，仔細仰望仍能看見戰後延續日治美學的洗石子<b>女兒牆</b>。</p>
+      <p>走到大公街口，全場目光立刻被對街一棟保存極為精美的清水磚與洗石子<b>仿巴洛克街屋</b>吸住——這就是導覽地圖第 18 號<b>「文青果組合會社」</b>！不同於前站公家經營的青果組合，這是私營外銷日本一、二級香蕉的商行。高聳山牆中央鑲著一個「<b>文</b>」字，兩側點綴著象徵「旺來」的<b>鳳梨</b>、代表貿易興盛的<b>大船入港</b>、<b>蘭竹</b>、一對<b>中國獅</b>與大正時期最流行的花鳥浮雕。</p>
+      <p>導覽員指著左側的<b>華南銀行</b>補充對照：昔日華南銀行原址曾有三連棟、出自同一位匠師之手的同款立面，拆除改建後銀行特地以「意象式」立面試圖向老建築致敬。</p>
+    </div>
+    <div class="diptych">
+      <figure class="fig">
+        <button data-ph><img src="images/shot_15_20m02s.jpg" alt="文青果組合會社洗石子羅馬柱、拱窗與鳳梨、大船入港浮雕細節"></button>
+        <figcaption><b>20:02｜「文」字山牆細部</b>：臺基、羅馬柱、清水磚與洗石子山牆交織出大正街屋的華麗語彙，現由鄭傳對醫師後代珍視維護。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button data-ph><img src="images/shot_16_20m32s.jpg" alt="復興路街廓全景，左側華南銀行與右側文青果組合會社隔街相望"></button>
+        <figcaption><b>20:32｜街廓古今對照</b>：左側華南銀行原為同匠師打造的三連棟街屋，與右側僅存的文青果組合會社隔著大公街口遙遙相望。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">走讀補註與點評</div>
+      <ul>
+        <li><b>人名勘誤（陳文銘 vs. 陳明文）</b>：導覽員現場自承「陳明文先生我好像寫錯了」——經查證，起造人正確姓名為香蕉富商<b>陳文銘</b>（山牆「文」字即取自名字）。</li>
+        <li><b>鄭傳對醫師典故</b>：陳文銘後來將此棟街屋售予臺北帝國大學醫學博士<b>鄭傳對</b>作為「鄭外科」診所。鄭醫師仁心仁術、常免費義診貧戶，後應恩師<b>杜聰明</b>之邀赴高雄醫學院（今高醫大）任解剖學教授。此建築現已登錄為<b>臺中市歷史建築</b>，帶團務必停在對街安全騎樓處仰望山牆浮雕，切勿站於快車道拍照。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CH 06 -->
+  <section class="station" id="ch06">
+    <div class="st-head">
+      <span class="st-num">06</span>
+      <span class="st-time">22:25 – 28:30</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=oy77GKwicOo&t=1345s" target="_blank" rel="noopener">▶ 22:25 現場直連</a>
+      <span class="st-tag">桂花巷・鐵路宿舍搶救戰</span>
+    </div>
+    <h3>走進飄香的桂花巷，直擊 12/25 新市長上任前的暫定古蹟動員</h3>
+    <div class="split-rl">
+      <figure class="fig">
+        <button data-ph><img src="images/shot_19_25m00s.jpg" alt="20 號倉庫後方已釘上鐵皮封門、淨空待拆的紅磚鐵路宿舍群"></button>
+        <figcaption><b>25:00｜封門待拆的紅磚宿舍</b>：20 號倉庫後方一整排戰後鐵路宿舍已全部淨空、釘上鐵皮圍籬，隨時面臨怪手進場。</figcaption>
+      </figure>
+      <div class="prose">
+        <p>從文青果組合會社旁鑽進一條紅磚窄巷——「小心中間有黃金！」導覽員笑著提醒大家，這裡因轉角一棵老桂花樹每逢花季香氣撲鼻，在地人喚作<b>「桂花巷」</b>。巷內還豎立著罕見的<b>木造電線桿</b>，老宿舍之間巷弄四通八達、可以自由穿梭，是新式大樓社區絕無僅有的生活肌理。</p>
+        <p>然而走進 20 號倉庫後方，氣氛陡然凝重。整排宿舍已經人去樓空、門窗釘死。導覽員停下腳步，語氣誠懇而急迫地展開現場動員：</p>
+        <blockquote class="quote-box">
+          「這邊之後都會全部拆掉……想請大家記一下這裡的住址和門牌，今天回去就馬上寄市長信箱、文資處、文化局長跟文化部長信箱，希望立即『暫定古蹟』進入審查，週一再打 1999 確認！越多人去講，就可以先擋到 12 月 25 號新任市長上來才有辦法解決。」
+          <cite>—— 2014/11/30 23:25–24:15，桂花巷 20 號倉庫後方現場</cite>
+        </blockquote>
+        <p>他描繪出另一種城市的可能：與其把公有地賣給建商蓋「我們都買不起的大樓」破壞天際線，不如將這群宿舍與<b>天外天劇場、20 號倉庫</b>串聯起來，化作劇組工作坊、文創互動空間或青年公有住宅。</p>
+      </div>
+    </div>
+    <div class="diptych">
+      <figure class="fig">
+        <button data-ph><img src="images/shot_18_23m32s.jpg" alt="桂花巷紅磚牆與轉角老桂花樹"></button>
+        <figcaption><b>23:32｜桂花巷轉角</b>：紅磚矮牆與枝葉茂密的老桂花樹，曾是後站居民每日散步聞香的日常秘境。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button data-ph><img src="images/shot_22_28m02s.jpg" alt="面臨最先拆除命運的紅磚邊間宿舍與傾頹磚牆"></button>
+        <figcaption><b>28:02｜最先面臨拆除的邊間</b>：緊鄰高架施工圍籬、磚牆已部分傾頹的宿舍，見證 2014 年底搶救文資的急迫感。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">走讀補註與點評</div>
+      <ul>
+        <li><b>歷史脈絡補註</b>：2014 年 11 月 29 日臺中市長選舉由林佳龍勝出、將於 12 月 25 日就職，這正是導覽員反覆強調「先撐到 12/25」的政治時間窗。新市府上任後確實翻轉了原本「拆除舊鐵道土堤」的計畫，採納民間倡議拍板推動<b>「綠空鐵道 1908」</b>！</li>
+        <li><b>平衡觀點</b>：雖然舊站、20 號倉庫、新民街倉庫群與綠空鐵道獲得保存活化，但後站部分戰後鐵路宿舍仍因大智路打通工程與都市更新需求陸續拆除，顯示公共建設與老屋保存間的拉鋸至今未歇。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CH 07 -->
+  <section class="station" id="ch07">
+    <div class="st-head">
+      <span class="st-num">07</span>
+      <span class="st-time">28:30 – 32:10</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=oy77GKwicOo&t=1710s" target="_blank" rel="noopener">▶ 28:30 現場直連</a>
+      <span class="st-tag">盛香堂・產婆講習所・大三元</span>
+    </div>
+    <h3>雪芙蘭起家老廠、失落的產婆學校，與老輩搭糖鐵必吃的排骨飯</h3>
+    <div class="tri-notes">
+      <article class="note-card">
+        <h4>盛香堂工廠與旋轉樓梯老宅</h4>
+        <p>生產國民保養品<b>雪芙蘭、水平衡、上山採藥</b>的「盛香堂」舊工廠就藏身復興路巷內；不遠處的<b>盛香堂住宅</b>保留著昔日細膩的洗石子工法與雕琢鐵窗花，可惜一樓大廳原本氣派的大迴旋旋轉樓梯在易主後已遭改建。</p>
+      </article>
+      <article class="note-card">
+        <h4>產婆講習所與蔡阿信清信醫院</h4>
+        <p>路旁一塊長草空地，原是 921 地震半倒後拆除的<b>臺中產婆講習所</b>（吳泗輝、吳蔡綾絹醫師創辦）。導覽員也並提臺灣首位女醫師<b>蔡阿信「清信醫院」</b>的選址謎團：檔案指向建國路，口耳相傳卻多稱在自由路。</p>
+      </article>
+      <article class="note-card">
+        <h4>大三元飯店與仁慈醫院</h4>
+        <p>遙望對街<b>大三元飯店</b>舊址——無數老一輩搭糖鐵五分車進臺中城的味覺記憶，就是來這裡吃一盤招牌排骨飯！再往前經過筆電王國旁的<b>仁慈醫院</b>，前方就是聞名遐邇的臺中路火車路空。</p>
+      </article>
+    </div>
+    <div class="triptych">
+      <figure class="fig">
+        <button data-ph><img src="images/shot_23_29m02s.jpg" alt="復興路旁臺中產婆講習所舊址空地"></button>
+        <figcaption><b>29:02｜產婆講習所空地</b>：1936 年由吳泗輝、吳蔡綾絹夫婦創辦，為中南部培訓無數現代助產士，惜於 921 震後拆除。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button data-ph><img src="images/shot_24_30m02s.jpg" alt="盛香堂住宅細緻洗石子與鐵窗花"></button>
+        <figcaption><b>30:02｜盛香堂住宅立面</b>：洗石子肌理與傳統鐵窗花仍透露昔日大戶人家風華。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button data-ph><img src="images/shot_25_30m32s.jpg" alt="復興路對街大三元飯店舊址"></button>
+        <figcaption><b>30:32｜大三元飯店舊址</b>：當年糖鐵乘客踏進臺中市區的第一站味覺記憶。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">走讀補註與點評</div>
+      <ul>
+        <li><b>人名校正</b>：口述「吳思惠、吳蔡林娟」醫師，正史文獻正確姓名為<b>吳泗輝</b>（昭和醫專畢業，開設吳耳鼻喉科）與婦產科女醫師<b>吳蔡綾絹</b>，二人於 <b>1936 年 4 月 1 日</b>在櫻町創設私立「臺中產婆講習所」。至於蔡阿信的「清信醫院」則於 1926 年設於橘町（今民族路與自由路口附近）。</li>
+        <li><b>2026 必訪亮點</b>：當年低調隱身巷內的<b>盛香堂舊工廠</b>（復興路四段 37 巷），近年已成功活化轉型為獲獎無數的文創聚落<b>「富興工廠 1962」</b>（進駐咖啡、設計選物與獨立書店），帶團可安排在此中場休息、上洗手間並賞析老工廠結構！</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CH 08 -->
+  <section class="station" id="ch08">
+    <div class="st-head">
+      <span class="st-num">08</span>
+      <span class="st-time">32:10 – 35:15</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=oy77GKwicOo&t=1930s" target="_blank" rel="noopener">▶ 32:10 現場直連</a>
+      <span class="st-tag riv">臺中路火車路空・長春里</span>
+    </div>
+    <h3>穿過臺中路「火車路空」，在合作街轉角發現倒置的松尾神社五七桐紋</h3>
+    <figure class="fig pano-fig">
+      <button data-ph><img src="images/shot_26_32m28s.jpg" alt="臺中路火車路空百年鐵橋全景"></button>
+      <figcaption><b>32:28｜臺中人的「故鄉玄關」</b>：2014 年底仍肩負縱貫線運輸的臺中路鐵橋，黃黑相間的「高度限制」標誌是幾代臺中人的共同記憶。</figcaption>
+    </figure>
+    <div class="split-lr">
+      <div class="prose">
+        <p>從元祖麻糬右轉鑽進長春里合作街巷弄，空氣彷彿一下子安靜下來。導覽員在轉角停下，指著民宅牆邊一只種著盆栽的方柱石座要大家仔細看：「這上面刻著<b>五七桐紋</b>，其實它是顛倒過來的——它原本是石燈籠座！」</p>
+        <p>原來，戰後<b>臺中酒廠</b>內的<b>「松尾神社」</b>（日本京都酒神總本社「松尾大社」分社）遭到拆除，石燈籠構件四散在長春里各條巷弄，被居民順手倒過來當成花盆基座；過去甚至有新聞媒體誤以為是「日本貴族遺物散落民宅」而大肆報導。一旁老屋屋頂還留著完整的傳統黑瓦與星紋鬼瓦。</p>
+        <p>正當學員好奇發問手冊上的「<b>棟札</b>」是什麼（導覽員妙喻為「房子的身分證」），頭頂突然傳來轟隆列車聲——「那就是火車路空的聲音！」走進<b>臺中路二巷</b>，眼前老屋更曾是 1965 年李行經典電影<b>《養鴨人家》</b>在綠川畔取景的場景之一。</p>
+      </div>
+      <figure class="fig">
+        <button data-ph><img src="images/shot_27_33m30s.jpg" alt="合作街轉角民宅外原臺中酒廠松尾神社五七桐紋石燈籠座"></button>
+        <figcaption><b>33:30｜倒置的五七桐紋石座</b>：原屬臺中酒廠松尾神社的石燈籠座，戰後流落長春里巷口，上下顛倒成了最接地氣的民宅花盆座。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">走讀補註與點評</div>
+      <ul>
+        <li><b>文史補註（五七桐紋）</b>：「五七桐紋」（中七、兩側各五的泡桐花穗）自明治維新後即為<b>日本國政府與內閣官方紋章</b>，出現在臺灣總督府專賣局臺中酒工場附設的松尾神社燈座上，正彰顯其官營專賣機構的官方地位。</li>
+        <li><b>帶團禮儀提醒</b>：長春里與臺中路二巷屬安靜住宅區，石燈籠座位於私人門前，帶團觀賞時務必提醒學員放低音量、勿碰觸或移動居民盆栽。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CH 09 -->
+  <section class="station" id="ch09">
+    <div class="st-head">
+      <span class="st-num">09</span>
+      <span class="st-time">35:15 – 38:25</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=oy77GKwicOo&t=2115s" target="_blank" rel="noopener">▶ 35:15 現場直連</a>
+      <span class="st-tag amb">福壽橋・小京都・復興鐵工廠</span>
+    </div>
+    <h3>從福壽橋談「小京都」棋盤規劃，揭密昭和八年棟札與木構老鐵工廠</h3>
+    <div class="prose">
+      <p>沿著綠川下游走到建國路<b>「福壽橋」</b>（日治時期稱「<b>壽橋</b>」，地名福壽里由此而來），導覽員指著河岸新做的彩繪擋泥牆感嘆：昔日這裡本是一整排綠樹，樹梢站滿了夜鷺與白鷺鷥。走著走著，他順勢說起臺中<b>「小京都」</b>美名的都市計畫原點——1900 年代英國技師<b>巴爾頓</b>規劃臺中市區時，在「環形放射狀」與「棋盤式」之間毅然選擇後者，只因棋盤格最能讓家家戶戶分配到充足日照，且地下管線配置最省成本。</p>
+      <p>來到<b>長春社區工作坊（媽媽教室）</b>（地圖 12 號長春日式宿舍），導覽員分享最新發現：這棟老屋的屋架上仍掛著一塊用毛筆書寫的木板<b>「棟札」</b>，清楚記載著<b>「昭和八年（1933）」</b>上樑興建的身世！再往前幾步，一間仍有人居住、招牌寫著<b>「復興鐵工廠」</b>的紅磚老店映入眼簾——裡面竟然還保留著罕見的<b>木造天花板</b>與老式機具，導覽員甚至熱心喊話，若有志成立「鐵工廠博物館」者可以幫忙牽線聯絡屋主。</p>
+    </div>
+    <div class="triptych">
+      <figure class="fig">
+        <button data-ph><img src="images/shot_30_35m32s.jpg" alt="建國路福壽橋（原日治壽橋）涵洞下流淌的綠川下游"></button>
+        <figcaption><b>35:32｜福壽橋（原壽橋）</b>：橋面雖經拓寬改建，底下仍可能留存部分舊橋墩與綠川河道。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button data-ph><img src="images/shot_32_38m02s.jpg" alt="長春社區工作坊（長春日式宿舍）"></button>
+        <figcaption><b>38:02｜長春社區工作坊</b>：內部留存昭和八年（1933）上樑儀式懸掛的毛筆木板棟札，猶如老屋的身分證。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button data-ph><img src="images/shot_33_39m02s.jpg" alt="復興鐵工廠紅磚門面與內部老機具"></button>
+        <figcaption><b>39:02｜復興鐵工廠</b>：屋內保留極為罕見的傳統木造天花板與機械設備，是舊城黑手產業的活化石。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">走讀補註與點評</div>
+      <ul>
+        <li><b>都市計畫史實補充</b>：<b>1900 年（明治 33 年）</b>公告的「臺中市區改正計畫」是全臺最早的近代棋盤式都市計畫。英國技師<b>巴爾頓（W. K. Burton）</b>於 1899 年因病逝世，實際上臺中市區改正與衛生工程主要由其弟子<b>濱野彌四郎</b>承接規劃與執行，帶團時將師徒二人並提會更加精準。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CH 10 -->
+  <section class="station" id="ch10">
+    <div class="st-head">
+      <span class="st-num">10</span>
+      <span class="st-time">39:15 – 51:30</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=oy77GKwicOo&t=2355s" target="_blank" rel="noopener">▶ 39:15 現場直連</a>
+      <span class="st-tag riv">民生路鐵橋・白鷺鷥平台・老松町</span>
+    </div>
+    <h3>百年鉚釘鋼梁下的最後轟鳴：從「孔」與「空」走向正義街老松町</h3>
+    <div class="era-grid">
+      <div class="era-card">
+        <span>失傳工藝</span>
+        <h4>百年鉚釘鋼梁</h4>
+        <p>民生路鐵橋自縱貫線通車以來維持原構，採用現已失傳的<b>鉚釘</b>接合（臺鐵已裁撤相關技師，新橋皆改用螺栓），一旁還留有疑取自綠川整治土方的<b>卵石駁坎</b>。</p>
+      </div>
+      <div class="era-card g">
+        <span>四區交會</span>
+        <h4>「孔」與「空」的玄關</h4>
+        <p>臺中路鐵橋位處<b>中、西、東、南四區交會</b>，中區與西區地方誌分別記為「火車路孔」與「火車路空」，見證從蒸汽機關車到電車、馬車牛車到汽車的百年演變。</p>
+      </div>
+      <div class="era-card">
+        <span>綠川生態</span>
+        <h4>余如季與白鷺鷥平台</h4>
+        <p>昔日建國市場攤販將內臟棄入綠川，吸引滿樹白鷺鷥與夜鷺，攝影大師<b>余如季</b>曾在此拍片；後因衛生砍樹，木造賞鳥平台已老舊斑駁。</p>
+      </div>
+      <div class="era-card g">
+        <span>老松町尾聲</span>
+        <h4>齋藤事務所與老松町驛</h4>
+        <p>穿過臺中酒廠旁古綠川與「老屋老樹」，考據天外天建築師<b>齋藤辰次郎</b>事務所（老松町四丁目七番地），終點遙望<b>明治小學校（大同國小）</b>並穿越正義街鐵橋。</p>
+      </div>
+    </div>
+    <div class="triptych">
+      <figure class="fig">
+        <button data-ph><img src="images/shot_36_42m30s.jpg" alt="民生路鐵橋下方仰望百年縱貫線鉚釘鋼梁結構"></button>
+        <figcaption><b>42:30｜民生路鐵橋鉚釘鋼梁</b>：就在此處仰望講解時，列車轟然駛過頭頂，震撼如地震。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button data-ph><img src="images/shot_38_46m30s.jpg" alt="綠川岸邊已顯斑駁老舊的木造賞鳥平台"></button>
+        <figcaption><b>46:30｜綠川木造賞鳥平台</b>：見證余如季白鷺鷥紀錄片與昔日建國市場下游的獨特水岸生態。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button data-ph><img src="images/shot_39_48m30s.jpg" alt="老松町四丁目一帶獨棟木造老屋（老屋老樹空間）"></button>
+        <figcaption><b>48:30｜老松町木造老屋</b>：鄰近齋藤辰次郎事務所舊址與古綠川，學員補充為「老屋老樹」與「山書院」空間。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">走讀補註與點評</div>
+      <ul>
+        <li><b>老松町車站史實核對</b>：導覽員推測老松町車站係為鄰近戰車部隊「軍需」而設；經查鐵道史料，<b>老松町停車場（驛）</b>實設立於 <b>1931 年（昭和 6 年）8 月 1 日</b>，原為便利市郊通勤、僅停靠<b>汽油客車（汽油車）</b>的簡易招呼站，後因戰時汽油短缺於 <b>1942 年</b>廢止。</li>
+        <li><b>2026 保存成果</b>：2014 年這場「火車路空旅行」所力保的臺中路、民生路、正義街三座百年鉚釘鐵橋與卵石駁坎，如今已全數融入全長 1.6 公里的<b>「綠空鐵道 1908」</b>空中線型步道，沿線更設有「老松茶亭」呼應老松町驛記憶，成為臺灣最成功的公民鐵道保存典範之一！</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FINAL ASSESSMENT & ERRATA TABLE -->
+  <section class="review-sec" id="review">
+    <div class="sec-head">
+      <h2>走讀總評與口述史實核對表</h2>
+      <p>給日後實際帶團導覽的結構化備課總結（2014 現場 vs. 2026 現況）</p>
+    </div>
+    <div class="review-grid">
+      <div class="rev-card">
+        <h3>1. 不可複製的歷史現場感</h3>
+        <p>本片記錄了 2014/11/30 九合一選舉隔天、臺中鐵路高架化前兩年的關鍵切面：天外天劇場仍在、桂花巷宿舍待拆、地面列車正轟隆駛過火車路空，是講述臺中公民保存運動最真實的第一手教材。</p>
+      </div>
+      <div class="rev-card">
+        <h3>2. 多元視角與十年對照張力</h3>
+        <p>十年後重走此線，可串起「<b>保存成功</b>（綠空鐵道 1908、帝國糖廠湧泉公園、文青果會社、富興工廠 1962）」與「<b>永遠消逝</b>（天外天劇場 2021 遭拆、部分後站宿舍拆除）」的強烈對比，極富公共討論深度。</p>
+      </div>
+      <div class="rev-card">
+        <h3>3. 2026 實地帶團動線建議</h3>
+        <p>建議採「<b>高空＋地面雙層走法</b>」：從臺中驛鐵道園區→帝國糖廠湧泉公園→文青果會社→富興工廠 1962（中場休息），再登上<b>綠空鐵道 1908</b> 步道串聯臺中路、民生路、正義街百年鐵橋，終點收在文化部文資園區（原臺中酒廠），全程平緩好走且避開 2014 年的車流險境。</p>
+      </div>
+    </div>
+
+    <div class="errata-wrap">
+      <table class="errata-tbl">
+        <thead>
+          <tr>
+            <th>站點／主題</th>
+            <th>2014 影片口述內容</th>
+            <th>文史補註、勘誤與 2026 現況</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>01・糖鐵中南驛</td>
+            <td>指出舊臺中後站為糖鐵中南站，旁有 20 號倉庫與臺灣倉庫株式會社出張所。</td>
+            <td>可補上確切通車年份：<b>1916 年（大正 5 年）</b>帝國製糖中南線通車設站，2016 年高架化後現已納入「臺中驛鐵道文化園區」保存。</td>
+          </tr>
+          <tr>
+            <td>02・天外天劇場</td>
+            <td>吳子瑜興建、暫定古蹟中地主用大聲公抗議；變賣所得修築臺北「梅芙屋」。</td>
+            <td>正名為<b>「梅屋敷」</b>（1946 年整修，今國父史蹟館）；天外天於 1936 年落成（齋藤辰次郎設計），惜已於 <b>2021 年 2 月底</b>遭所有權人強拆夷平。</td>
+          </tr>
+          <tr>
+            <td>03・中華城大水坑</td>
+            <td>口述「2003 年威京集團金華城案」挖土停工（學員當場糾正為中華城）。</td>
+            <td>正確為 <b>1997 年簽約、2000 年停工</b>之威京「<b>中華城</b>」BOT 案；今已借地下水湧泉轉型為<b>湧泉公園（星泉湖）</b>與帝國糖廠歷史建築園區。</td>
+          </tr>
+          <tr>
+            <td>04・糖鐵中濁線</td>
+            <td>稱中濁線於「濁水溪」常被大雨沖斷而廢止；日日新報載到南投 30 分鐘。</td>
+            <td><b>1959 年八七水災</b>沖毀者實為跨越<b>烏溪（大肚溪）</b>鐵橋（1961 年全線拆除）；30 分鐘多指至霧峰近郊或輕便車段，至南投全程約 1 至 1.5 小時。</td>
+          </tr>
+          <tr>
+            <td>05・文青果組合會社</td>
+            <td>口述起造人為「陳明文先生」（導覽員自承可能寫錯），現屬鄭傳對醫師後代。</td>
+            <td>正確起造人為香蕉富商<b>陳文銘</b>（山牆「文」字取自名字）；後售予臺北帝大醫學博士<b>鄭傳對</b>（「鄭外科」），現已登錄為臺中市歷史建築。</td>
+          </tr>
+          <tr>
+            <td>06・桂花巷與鐵道保存</td>
+            <td>急呼學員當天寄信申請暫定古蹟，撐到 12/25 新任市長上任解決。</td>
+            <td>2014/12/25 新市府上任後採納民間倡議，催生全長 1.6 公里的<b>「綠空鐵道 1908」</b>；唯後站部分戰後宿舍仍因大智路貫通與都更陸續拆除。</td>
+          </tr>
+          <tr>
+            <td>07・盛香堂舊工廠</td>
+            <td>指出為生產水平衡、上山採藥（雪芙蘭）之舊工廠，住宅原具大旋轉樓梯。</td>
+            <td>1931 許鉗創立盛香齋、1950 年代遷至復興路四段 37 巷；現已成功活化為知名文創聚落<b>「富興工廠 1962」</b>，極適合帶團中場休憩。</td>
+          </tr>
+          <tr>
+            <td>07・產婆講習所</td>
+            <td>口述為「吳思惠、吳蔡林娟」醫師創辦，921 半倒拆除。</td>
+            <td>文獻正名為<b>吳泗輝</b>與<b>吳蔡綾絹</b>醫師夫婦，於 <b>1936 年 4 月 1 日</b>創設私立「臺中產婆講習所」；蔡阿信「清信醫院」則於 1926 年設於橘町（今民族自由路口）。</td>
+          </tr>
+          <tr>
+            <td>09・小京都棋盤規劃</td>
+            <td>提及 1900 年代英國技師巴爾頓於放射狀與棋盤式間選擇棋盤式。</td>
+            <td><b>1900 年</b>臺中市區改正為全臺最早棋盤都市計畫；巴爾頓於 1899 年病逝，後續實際規劃與衛生工程多由其弟子<b>濱野彌四郎</b>接手完成。</td>
+          </tr>
+          <tr>
+            <td>10・老松町車站</td>
+            <td>推測位於正義街鐵橋旁的老松町車站係為鄰近戰車部隊「軍需」而設。</td>
+            <td><b>老松町停車場（驛）</b>設於 <b>1931 年 8 月 1 日</b>，原為僅停靠<b>汽油客車</b>的通勤簡易站，1942 年因戰時汽油短缺廢止；今綠空鐵道設有「老松茶亭」紀念之。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span>根據台中文史復興組合《2014.11.30 火車路空旅行 導覽行程》（51:30）完整聽打改寫之走讀筆記與文史點評</span>
+  <span><a href="../taichung-rail-underpass-archive/index.html">切換至：12 站完整逐字檢索資料庫 →</a>　｜　<a href="#top">回到頁首 ↑</a></span>
+</footer>
+
+<div id="lb" role="dialog" aria-modal="true" aria-label="照片放大檢視">
+  <img id="lbi" alt="">
+  <div class="bar">
+    <button id="lbp" aria-label="上一張">‹</button>
+    <span id="lbc"></span>
+    <button id="lbn" aria-label="下一張">›</button>
+    <button id="lbx" aria-label="關閉">✕</button>
+  </div>
+</div>
+
+<script>
+{
+  // Theme toggle
+  const root = document.documentElement;
+  const themeBtn = document.getElementById('themeBtn');
+  themeBtn.addEventListener('click', () => {
+    const cur = root.getAttribute('data-theme');
+    const next = cur === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+  });
+
+  // Lightbox
+  const btns = [...document.querySelectorAll('main button[data-ph]')];
+  const items = btns.map((b, idx) => {
+    const img = b.querySelector('img');
+    const fig = b.closest('figure');
+    const cap = fig ? fig.querySelector('figcaption').textContent : img.alt;
+    b.dataset.idx = idx;
+    return { src: img.getAttribute('src'), alt: img.alt, cap };
+  });
+  const lb = document.getElementById('lb'), im = document.getElementById('lbi'), cp = document.getElementById('lbc');
+  let cur = 0;
+  const show = i => {
+    cur = (i + items.length) % items.length;
+    const x = items[cur];
+    im.src = x.src;
+    im.alt = x.alt;
+    cp.textContent = `${x.cap}　（${cur + 1}/${items.length}）`;
+  };
+  document.body.addEventListener('click', e => {
+    const b = e.target.closest('button[data-ph]');
+    if (b) { show(+b.dataset.idx); lb.classList.add('on'); document.getElementById('lbx').focus(); }
+  });
+  document.getElementById('lbp').onclick = () => show(cur - 1);
+  document.getElementById('lbn').onclick = () => show(cur + 1);
+  const close = () => lb.classList.remove('on');
+  document.getElementById('lbx').onclick = close;
+  lb.addEventListener('click', e => { if (e.target === lb) close(); });
+  document.addEventListener('keydown', e => {
+    if (!lb.classList.contains('on')) return;
+    if (e.key === 'Escape') close();
+    if (e.key === 'ArrowLeft') show(cur - 1);
+    if (e.key === 'ArrowRight') show(cur + 1);
+  });
+}
+</script>
+<script src="../../assets/site-data.js"></script>
+<script src="../../assets/site-nav.js"></script>
+</body>
+</html>

@@ -20,6 +20,38 @@ window.SITE_CONFIG = {
 
 window.SITE_SERIES = [
   {
+    id: "taichung-rail-underpass",
+    cat: "infra",
+    d: "2014-11-30",
+    wd: "日",
+    title: "在鐵道高架化前夕，穿過臺中百年「火車路空」：台中文史復興組合舊後站、糖鐵中濁線與綠空鐵道前夜走讀",
+    short: "臺中「火車路空旅行」導覽行程",
+    org: "台中文史復興組合（Taichu Renaissance Association）",
+    meta: "全片 51:30・2014 高架化前夕實地踏查＋2026 綠空鐵道對照",
+    thumb: "thumbs/taichung-rail-underpass.jpg",
+    summary: "就在 2014 九合一選舉隔天、臺中鐵路高架化通車兩年前，跟著台中文史復興組合從舊後站糖鐵中南驛舉布條出發，行經大聲公抗議聲中的天外天劇場、水泥下的糖鐵五分軌與中華城大水坑、中濁線大門鐵橋、陳文銘「文青果組合會社」仿巴洛克街屋、桂花巷 20 號倉庫後方宿舍搶救現場、盛香堂與產婆講習所舊址、長春里松尾神社倒置五七桐紋石燈籠座，最後鑽入臺中路與民生路百年鉚釘鐵橋下方，見證「綠空鐵道 1908」誕生的前夜。",
+    versions: [
+      {
+        k: "taichung-rail-underpass",
+        type: "narrative",
+        badge: "敘事筆記版",
+        title: "10 章節敘事筆記與文史點評",
+        desc: "以親身走讀筆調串聯 10 章節，附每站文史補註、10 項口述核對勘誤（含天外天 2021 拆除、烏溪八七水災、陳文銘與吳泗輝正名）及 2026 綠空鐵道帶團建議。",
+        n: 10,
+        p: 24
+      },
+      {
+        k: "taichung-rail-underpass-archive",
+        type: "archive",
+        badge: "逐字資料庫",
+        title: "12 站完整逐字檢索資料庫",
+        desc: "依原片音訊完整聽打精校 12 站導覽解說與現場學員提問，收錄 40 張高畫質實景截圖與 YouTube 秒數直連。",
+        n: 12,
+        p: 40
+      }
+    ]
+  },
+  {
     id: "kaohsiung-station-openhouse",
     cat: "infra",
     d: "2025-01-11",
