@@ -295,6 +295,15 @@ window.SITE_SERIES = [
         desc: "含分水嶺互動剖面圖、路線示意圖、可搜尋的時間索引與勘誤表，適合行前通讀與帶團備課。",
         n: 8,
         p: 3
+      },
+      {
+        k: "nangang-sanchongpu-pond-archive",
+        type: "archive",
+        badge: "逐字資料庫",
+        title: "8 站完整逐字檢索資料庫",
+        desc: "依原片音訊完整聽打精校 8 站李麗玲老師導覽解說、旁白與學員問答，收錄 39 張高畫質截圖、歷史地圖與 YouTube 秒數直連。",
+        n: 8,
+        p: 39
       }
     ]
   },

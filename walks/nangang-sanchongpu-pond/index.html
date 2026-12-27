@@ -32,7 +32,9 @@ button{font:inherit;cursor:pointer}
 <style>
 .top{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:10px max(4vw,18px);background:var(--paper);border-bottom:1px solid var(--line);font-size:14px}
 .top a{font-weight:800;color:var(--blue);text-decoration:none}.top a:hover{text-decoration:underline}
-.top button{margin-left:auto;min-height:36px;padding:4px 14px;border-radius:6px;border:1px solid var(--line);background:var(--bg);color:var(--mute);font-size:13px}.top button:hover{border-color:var(--blue);color:var(--blue)}
+.top .nav-pills{margin-left:auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.top .pill{display:inline-flex;align-items:center;min-height:34px;padding:4px 12px;border-radius:6px;border:1px solid var(--line);background:var(--bg);color:var(--mute);font-size:13px;font-weight:500;text-decoration:none}.top .pill:hover{border-color:var(--blue);color:var(--blue);text-decoration:none}.top .pill.active{background:var(--blue);border-color:var(--blue);color:#fff;font-weight:700}
+.top button{min-height:34px;padding:4px 12px;border-radius:6px;border:1px solid var(--line);background:var(--bg);color:var(--mute);font-size:13px}.top button:hover{border-color:var(--blue);color:var(--blue)}
 .hero{position:relative;background:#12233b;color:#f4f7fb;overflow:hidden}
 .hero svg{display:block;width:100%;height:clamp(420px,62vh,580px)}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,35,59,0) 30%,rgba(18,35,59,.93) 78%)}
@@ -42,7 +44,7 @@ button{font:inherit;cursor:pointer}
 .meta{display:flex;flex-wrap:wrap;gap:6px 24px;padding:14px max(4vw,18px);background:#1b365d;color:#e5eef9;border-bottom:3px solid #c84b31;font-size:14px}
 .meta b{color:#fff}.meta a{color:#ffd0c2;text-underline-offset:3px}
 </style>
-<nav class="top" aria-label="頁面工具"><a href="../../index.html">走讀導覽備課筆記</a><button id="theme" type="button">切換深淺色</button></nav>
+<nav class="top" aria-label="頁面工具"><a href="../../index.html">走讀導覽備課筆記</a><div class="nav-pills"><a class="pill active" href="index.html" aria-current="page">敘事版・8 站筆記與補註</a><a class="pill" href="../nangang-sanchongpu-pond-archive/index.html">檢索版・8 站完整逐字資料庫 →</a><button id="theme" type="button">切換深淺色</button></div></nav>
 
 <header class="hero" id="top">
 <!--ART--><svg viewBox="0 0 1600 620" preserveAspectRatio="xMidYMin slice" role="img" aria-label="插畫：左側是冒煙的南港工廠與鐵道，中央是有槍孔圍牆與崗哨的中南山稜線，右側山谷裡是三重埔埤的水面與白鷺">
