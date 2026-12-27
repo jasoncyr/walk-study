@@ -1,27 +1,27 @@
 // 全站走讀目錄資料（首頁與各分頁側欄共用同一份資料）
-// 以「一組影片（系列）」為單位，內含該組影片的不同閱讀版本（如敘事筆記版、完整逐字檢索版）。
-// 日後新增走讀筆記時，只需在 SITE_SERIES 陣列最上方新增一筆即可自動同步首頁與全站側欄！
+// 以「一組影片（系列）」為單位，每組僅歸屬「單一主題」（cat，不複選），內含該組影片的不同閱讀版本。
+// 日後新增走讀筆記時，只需在 SITE_SERIES 陣列新增一筆並指定單一 cat 代碼，即可自動同步首頁與全站側欄！
 window.SITE_CONFIG = {
   title: "走讀導覽備課筆記",
-  subtitle: "整理線上走讀影片與實地踏查紀錄，將老師的口述脈絡、老照片、歷史地圖與文史補註收進同一本線上冊子，作為日後走讀導覽的參考資料庫。每組影片提供不同閱讀版本，點選右側版本條即可開啟。",
+  subtitle: "整理線上走讀影片與實地踏查紀錄，將老師的口述脈絡、老照片、歷史地圖與文史補註收進同一本線上冊子，作為日後走讀導覽的參考資料庫。依主題分區收錄，每組影片點選右側版本條即可開啟。",
   footerNote: "走讀導覽備課筆記・供個人走讀導覽備課與查詢使用",
   categories: [
-    ["infra", "鐵道與基礎建設"],
-    ["craft", "產業與黑鄉記憶"],
-    ["street", "老街與都市變遷"],
-    ["heri", "文資古蹟與老屋"],
-    ["home", "校園與社區聚落"],
-    ["water", "水路與防災史"],
+    ["heri", "文資古蹟與修復活化"],
     ["arch", "建築、空間與景觀"],
-    ["rel", "宗教信仰與廟宇"],
-    ["rights", "公民、人權與族群"],
-    ["stage", "戲院、劇場與文化"]
+    ["street", "街區商業與城市變遷"],
+    ["craft", "藝文展演與產業工藝"],
+    ["infra", "基礎建設與工程技術"],
+    ["rel", "宗教信仰與廟宇教堂"],
+    ["rights", "人權民主與多元族群"],
+    ["home", "眷村、社宅與居住"],
+    ["water", "水路、河川與生態"]
   ]
 };
 
 window.SITE_SERIES = [
   {
     id: "kaohsiung-station-openhouse",
+    cat: "infra",
     d: "2025-01-11",
     wd: "六",
     title: "解鎖高雄新車站四大秘境：跟著張維舜段長直擊中央監控室、38 處隔震帝冠舊站、11 樓毛胚旅館與高鐵預留區",
@@ -30,7 +30,6 @@ window.SITE_SERIES = [
     meta: "全片 50:15・4K 秘境實景＋管制區首次曝光",
     thumb: "thumbs/kaohsiung-station-openhouse.jpg",
     summary: "就在高雄車站成圓天棚啟用、行政院拍板高鐵南延「高雄方案」兩週後，由鐵道局南工分局第二工務段張維舜段長領軍，實地開箱下沉式廣場中空透水地坪、669／999 格地下停車場、統管 10 座地下站與隧道排煙的中央監控室、38 處隔震滑軌與修復中的 1941 帝冠舊站（含 9 塊綠園道牆板身世）、G+3 天棚與 11 樓毛胚旅館高空鳥瞰，壓軸首度揭露 U2 層 180 公尺高鐵預留區與禁拍的台鐵月台連通門。",
-    c: ["infra", "arch", "heri", "street"],
     versions: [
       {
         k: "kaohsiung-station-openhouse",
@@ -54,6 +53,7 @@ window.SITE_SERIES = [
   },
   {
     id: "huashan-freight-station",
+    cat: "infra",
     d: "2013-10-12",
     wd: "六",
     title: "消失的臺北貨運心臟：跟著俞秋苓老師走進 1937 華山貨運站、黃色萬國牌卡車與酒廠支線",
@@ -62,7 +62,6 @@ window.SITE_SERIES = [
     meta: "全片 47:51・實地走讀＋老照片與紅牌實物對照",
     thumb: "thumbs/huashan-freight-station.jpg",
     summary: "由民國 55 至 75 年親歷華山貨運站最後二十年的俞秋苓老師領路，在 1937 年白色舊站房與殘存櫛形月台間，手捧信陽街 8 號總所、300 輛黃色萬國牌卡車與 4 號零擔月台老照片，細數 11 間倉庫、挑擔工會、青島東路軍法處深夜押送綠島、震驚政壇的盜賣黃豆弊案、紅色破損品車牌、阿宅 80 元理髮廳，最後實走大草原股道與原第一酒廠老煙囪。",
-    c: ["infra", "heri", "craft", "street", "rights"],
     versions: [
       {
         k: "huashan-freight-station",
@@ -86,6 +85,7 @@ window.SITE_SERIES = [
   },
   {
     id: "taipei-railway-workshop",
+    cat: "heri",
     d: "2017-06-17",
     wd: "六",
     title: "走進國定古蹟臺北機廠：跟著蘇允老師大雨實戰四大工區、1889 蒸汽錘與羅馬浴場",
@@ -94,7 +94,6 @@ window.SITE_SERIES = [
     meta: "全片 145:26・1080p 大雨全區實戰紀錄",
     thumb: "thumbs/taipei-railway-workshop.jpg",
     summary: "2017 年 7 月 19 日首波開放前夕的志工實戰培訓：前 27 分鐘由籌備處詳解第一波導覽菜單與 10–40 人預約辦法，後兩小時由蘇允先生以「病人就醫」妙喻四大工區，冒雨踏遍總辦公室拱廊與速水和彥銅像基座、20.6m 組立工場蒸汽鍋爐、納莉淹水線與牆上師傅黑板、1889 年英國蒸汽錘、美援新車工場、客車工場 EMU100 尾燈翻牌、東側露天移車臺與 1935 年員工浴室長木桿。",
-    c: ["infra", "heri", "craft", "arch", "rights"],
     versions: [
       {
         k: "taipei-railway-workshop",
@@ -118,6 +117,7 @@ window.SITE_SERIES = [
   },
   {
     id: "xindian-line-rail",
+    cat: "infra",
     d: "2016-02-28",
     wd: "日",
     title: "消失的台鐵新店線（萬新鐵路）：沿汀州路從公館走回古亭與紀州庵",
@@ -126,7 +126,6 @@ window.SITE_SERIES = [
     meta: "全片 121:23・4K 實景＋老圖講義對照",
     thumb: "thumbs/xindian-line-rail.jpg",
     summary: "由臺鐵文化志工蘇允先生領路，前 50 分鐘從明治私鐵浪潮、澤井市造屈尺輕便鐵道一路紙上行旅 10.4 公里 12 站，後 70 分鐘沿汀州路實地踏查公館蟾蜍山、高砂紡織廠（金石堂）、水源地僅存臺鐵宿舍、聖靈寺林口仙公廟、螢橋國中枕木圍牆與千分之九坡道、古亭庄百年老榕，終點於紀州庵重溫臺北大轟炸躲車底與逃票往事。",
-    c: ["infra", "heri", "street", "rel", "home", "rights"],
     versions: [
       {
         k: "xindian-line-rail",
@@ -150,6 +149,7 @@ window.SITE_SERIES = [
   },
   {
     id: "taipei-dome-backstage",
+    cat: "arch",
     d: "2024-08-25",
     wd: "日",
     title: "解鎖臺北大巨蛋五星級後場：跟著遠雄總經理李柏熹走進球員禁區與 33 年建蛋始末",
@@ -158,7 +158,6 @@ window.SITE_SERIES = [
     meta: "全片 54:47・4K 實景＋1對1技術深談",
     thumb: "thumbs/taipei-dome-backstage.jpg",
     summary: "由遠雄巨蛋總經理李柏熹親自領路，從 B1 戶外電梯潛入球員層禁區，揭密 1991 職棒二年選址角力、松菸 18 公頃拆帳、Populous 建築血統與搖滾區雙大門、洲際酒店地下高爾夫球車密道、38 座五星級更衣室與室內牛棚，終點踏上紅土草皮仰望近 5,000 公噸無柱菱格巨頂。",
-    c: ["arch", "infra", "street", "stage"],
     versions: [
       {
         k: "taipei-dome-backstage",
@@ -182,6 +181,7 @@ window.SITE_SERIES = [
   },
   {
     id: "sanzhangli-branch-rail",
+    cat: "infra",
     d: "2014-10-18",
     wd: "六",
     title: "藏在信義區繁華裡的軍用舊鐵道：台鐵三張犁支線走讀",
@@ -190,7 +190,6 @@ window.SITE_SERIES = [
     meta: "全片 69:14・1945 美軍地圖對照",
     thumb: "thumbs/sanzhangli-branch-rail.jpg",
     summary: "從修澤蘭設計的光復國小出發，展開 1945 年美軍解密地圖，實地踏查國父紀念館圍牆內唯一保留的 S 型三張犁支線步道、賞析王大閎建築與大廳巨畫王寵惠、穿越基隆路地下道與忠駝國宅（原四四西村），終點於四四南村草坡揭開日軍三張犁靶場與南北兩大陸軍倉庫的戰時身世。",
-    c: ["infra", "heri", "arch", "street", "home"],
     versions: [
       {
         k: "sanzhangli-branch-rail",
@@ -214,6 +213,7 @@ window.SITE_SERIES = [
   },
   {
     id: "songshan-nangang-pan-wenbin",
+    cat: "water",
     d: "2023-05-26",
     wd: "五",
     title: "從錫口走進南港：跟著潘文彬老師，沿水圳找到最後一支磚廠煙囪",
@@ -222,7 +222,6 @@ window.SITE_SERIES = [
     meta: "單集・58:30",
     thumb: "thumbs/songshan-nangang-pan-wenbin.jpg",
     summary: "從捷運松山站的祈福機械鐘與慈祐宮出發，走過草店尾老街、中坡北路下的三張犁截水圳與慈福宮，跨過長壽橋進入南港玉成里，在堤防上聽黑鄉由來，最後找到八卦窯遺跡與雜貨店裡的小學作業。",
-    c: ["water", "craft", "rel", "street", "heri", "home"],
     versions: [
       {
         k: "songshan-nangang-pan-wenbin",
@@ -246,6 +245,7 @@ window.SITE_SERIES = [
   },
   {
     id: "dadaocheng-yeh-lunhui",
+    cat: "street",
     d: "2023-05-12",
     wd: "五",
     title: "大稻埕逍遙遊：跟著葉倫會教授，從慈聖宮走到霞海城隍廟",
@@ -254,7 +254,6 @@ window.SITE_SERIES = [
     meta: "上下兩集・共 1:51:51",
     thumb: "thumbs/dadaocheng-yeh-lunhui.jpg",
     summary: "從慈聖宮的三大優勢講起，走過保安街老屋與第一唱片行、有記名茶焙籠間、天馬茶行二二八引爆地、法主公廟與黑美人，再沿西寧北路地下的河走進貴德街洋樓，最後停在霞海城隍廟。",
-    c: ["street", "heri", "craft", "water", "rel", "rights"],
     versions: [
       {
         k: "dadaocheng-yeh-lunhui",
@@ -278,6 +277,7 @@ window.SITE_SERIES = [
   },
   {
     id: "nangang-sanchongpu-pond",
+    cat: "water",
     d: "2026-10-24",
     wd: "六",
     title: "翻過中南山，找回三重埔埤：南港水田、黑鄉與軍事山谷走讀",
@@ -286,7 +286,6 @@ window.SITE_SERIES = [
     meta: "單集・49:04",
     thumb: "thumbs/nangang-sanchongpu-pond.jpg",
     summary: "從南興公園的五庄埤水利談起，走訪葫蘆洲吊橋、瓶蓋工廠的防空洞與碉堡、黑鄉工廠群和南興煤礦，再登上中南山看 202 兵工廠槍孔圍牆與三重埔埤山谷，最後抵達國家生技研究園區。",
-    c: ["water", "craft", "heri", "street"],
     versions: [
       {
         k: "nangang-sanchongpu-pond",
@@ -301,6 +300,7 @@ window.SITE_SERIES = [
   },
   {
     id: "nangang-east-rail",
+    cat: "infra",
     d: "2022-12-03",
     wd: "六",
     title: "黑鄉鐵道的最後餘溫：南港縱貫鐵路全線走讀",
@@ -309,7 +309,6 @@ window.SITE_SERIES = [
     meta: "上下兩集・共 90:29",
     thumb: "thumbs/nangang-east-rail.jpg",
     summary: "完整涵蓋西側篇（松山站行包、新新公園客車調車場、北流原貨運站與水泥月台、省糧食局）與東側篇（台肥側線、中南老街、啟業化工運煤軌、僑泰興 1067mm 實軌與調度場彩蛋）。",
-    c: ["infra", "craft", "street", "heri", "home", "water"],
     versions: [
       {
         k: "nangang-east-rail",
@@ -333,6 +332,7 @@ window.SITE_SERIES = [
   },
   {
     id: "dadaocheng-lihua",
+    cat: "heri",
     d: "2021-04-05",
     wd: "一",
     title: "大稻埕百年街屋與民主記憶：李麗華老師古蹟走讀",
@@ -341,7 +341,6 @@ window.SITE_SERIES = [
     meta: "全系列 7 支影片・02:06:19",
     thumb: "thumbs/dadaocheng-lihua.jpg",
     summary: "串聯全系列 7 支影片，從延平教會謝牧師口述民主先輩與二二八義舉、迪化街屈臣氏小藝埕與霞海城隍廟、1915 大稻埕禮拜堂、泰芳商會、北警署與波麗路，走到貴德街陳天來洋樓、大稻埕軼事座談與德利泰中藥鋪。",
-    c: ["heri", "street", "arch", "rel", "rights", "stage"],
     versions: [
       {
         k: "dadaocheng-lihua",
@@ -370,6 +369,7 @@ window.SITE_WALKS = window.SITE_SERIES.flatMap((series) =>
   series.versions.map((v) => ({
     k: v.k,
     seriesId: series.id,
+    cat: series.cat,
     type: v.type,
     badge: v.badge,
     d: series.d,
@@ -380,6 +380,6 @@ window.SITE_WALKS = window.SITE_SERIES.flatMap((series) =>
     n: v.n,
     p: v.p,
     s: v.desc,
-    c: series.c
+    c: [series.cat]
   }))
 );

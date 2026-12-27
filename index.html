@@ -223,6 +223,14 @@
     cursor: pointer;
     font-family: inherit;
     transition: all 0.14s;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+  .cat-pill-num {
+    font-size: 11.5px;
+    font-family: ui-monospace, Consolas, monospace;
+    opacity: 0.72;
   }
   .cat-pill:hover { border-color: var(--blue); color: var(--blue); }
   .cat-pill.active {
@@ -231,6 +239,7 @@
     color: #fff;
     font-weight: 700;
   }
+  .cat-pill.active .cat-pill-num { opacity: 0.92; }
   .count-label {
     margin-left: auto;
     font-size: 13px;
@@ -241,17 +250,34 @@
   main {
     padding: 28px max(5vw, 20px) 64px;
   }
-  .year-heading {
+  .topic-heading {
     display: flex;
     align-items: center;
-    gap: 12px;
-    margin: 28px 0 16px;
-    font-size: 18px;
+    gap: 10px;
+    margin: 34px 0 16px;
+    font-size: 19px;
     font-weight: 900;
     color: var(--blue);
   }
-  .year-heading:first-child { margin-top: 0; }
-  .year-heading::after {
+  .topic-heading:first-child { margin-top: 0; }
+  .topic-heading::before {
+    content: "";
+    width: 5px;
+    height: 20px;
+    border-radius: 2px;
+    background: var(--vermilion);
+    flex-shrink: 0;
+  }
+  .topic-heading-count {
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--blue);
+    background: var(--blue-light);
+    padding: 2px 9px;
+    border-radius: 999px;
+    font-family: ui-monospace, Consolas, monospace;
+  }
+  .topic-heading::after {
     content: "";
     flex: 1;
     height: 1px;
@@ -606,15 +632,23 @@
       root.setAttribute("data-theme", cur === "dark" ? "light" : "dark");
     });
 
-    // Categories
+    // Categories (single primary topic per series, no multi-select)
+    const catMap = Object.fromEntries(CATS);
+    const getCat = (s) => s.cat || (s.c && s.c[0]) || "other";
+    const catCounts = {};
+    S.forEach(s => {
+      const id = getCat(s);
+      catCounts[id] = (catCounts[id] || 0) + 1;
+    });
+
     const catBar = document.getElementById("catBar");
     const countLabel = document.getElementById("countLabel");
-    const usedCats = CATS.filter(([id]) => S.some(s => (s.c || []).includes(id)));
-    [["all", "全部主題"], ...usedCats].forEach(([id, label]) => {
+    const usedCats = CATS.filter(([id]) => catCounts[id] > 0);
+    [["all", "全部主題", S.length], ...usedCats.map(([id, label]) => [id, label, catCounts[id]])].forEach(([id, label, cnt]) => {
       const b = document.createElement("button");
       b.type = "button";
       b.className = "cat-pill" + (id === "all" ? " active" : "");
-      b.textContent = label;
+      b.innerHTML = `${label}<span class="cat-pill-num">${cnt}</span>`;
       b.addEventListener("click", () => {
         activeCat = id;
         catBar.querySelectorAll(".cat-pill").forEach(x => x.classList.remove("active"));
@@ -636,9 +670,11 @@
     function render() {
       const q = qInput.value.trim().toLowerCase();
       const filtered = S.filter(s => {
-        const catOk = activeCat === "all" || (s.c || []).includes(activeCat);
+        const sid = getCat(s);
+        const catOk = activeCat === "all" || sid === activeCat;
+        const catLabel = catMap[sid] || "";
         const verText = (s.versions || []).map(v => `${v.badge} ${v.title} ${v.desc}`).join(" ");
-        const qOk = !q || `${s.title} ${s.org} ${s.meta || ""} ${s.summary} ${s.d} ${verText}`.toLowerCase().includes(q);
+        const qOk = !q || `${s.title} ${s.org} ${s.meta || ""} ${s.summary} ${s.d} ${catLabel} ${verText}`.toLowerCase().includes(q);
         return catOk && qOk;
       });
       const shownVersions = filtered.reduce((acc, s) => acc + (s.versions || []).length, 0);
@@ -650,15 +686,23 @@
         return;
       }
 
-      const byYear = {};
-      filtered.forEach(s => { const yr = s.d.slice(0, 4); (byYear[yr] = byYear[yr] || []).push(s); });
-      const years = Object.keys(byYear).sort().reverse();
+      // Group by single primary topic (in SITE_CONFIG.categories order)
+      const byTopic = {};
+      filtered.forEach(s => {
+        const cid = getCat(s);
+        (byTopic[cid] = byTopic[cid] || []).push(s);
+      });
+      const topicOrder = CATS.map(([id]) => id).filter(id => byTopic[id] && byTopic[id].length);
+      Object.keys(byTopic).forEach(id => { if (!topicOrder.includes(id)) topicOrder.push(id); });
       const wrapClass = viewMode === "rows" ? "series-rows" : "series-grid";
 
-      catalog.innerHTML = years.map(yr => `
-        <h2 class="year-heading">${yr} 年紀錄</h2>
+      catalog.innerHTML = topicOrder.map(cid => {
+        const items = byTopic[cid].slice().sort((a, b) => (b.d || "").localeCompare(a.d || ""));
+        const label = catMap[cid] || "其他主題";
+        return `
+        <h2 class="topic-heading">${label}<span class="topic-heading-count">${items.length} 組</span></h2>
         <div class="${wrapClass}">
-          ${byYear[yr].map(s => {
+          ${items.map(s => {
             const primary = s.versions[0];
             return `
             <article class="series-card">
@@ -698,7 +742,8 @@
           `;
           }).join("")}
         </div>
-      `).join("");
+      `;
+      }).join("");
     }
 
     render();

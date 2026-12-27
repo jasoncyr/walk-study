@@ -148,13 +148,22 @@
       list-style: none;
       margin: 0;
     }
-    .ws-year-group {
+    .ws-topic-group {
       font-size: 11.5px;
       font-weight: 700;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.04em;
+      color: var(--ws-blue);
+      padding: 12px 8px 6px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+    .ws-topic-group span {
+      font-size: 11px;
       color: var(--ws-side-mute);
-      padding: 10px 8px 6px;
-      text-transform: uppercase;
+      font-family: ui-monospace, Consolas, monospace;
+      font-weight: 600;
     }
     .ws-series-group {
       margin-bottom: 10px;
@@ -285,25 +294,36 @@
 
   const homeUrl = `${rootPath}index.html`;
 
-  // Group series by Year
-  const byYear = {};
+  // Group series by single primary topic (in SITE_CONFIG.categories order)
+  const cats = (cfg && cfg.categories) || [];
+  const catMap = Object.fromEntries(cats);
+  const getCat = (s) => s.cat || (s.c && s.c[0]) || "other";
+  const byTopic = {};
   seriesList.forEach((s) => {
-    const yr = s.d.slice(0, 4);
-    (byYear[yr] = byYear[yr] || []).push(s);
+    const cid = getCat(s);
+    (byTopic[cid] = byTopic[cid] || []).push(s);
   });
-  const years = Object.keys(byYear).sort().reverse();
+  const topicOrder = cats.map(([id]) => id).filter((id) => byTopic[id] && byTopic[id].length);
+  Object.keys(byTopic).forEach((id) => {
+    if (!topicOrder.includes(id)) topicOrder.push(id);
+  });
+  topicOrder.forEach((cid) => {
+    byTopic[cid].sort((a, b) => (b.d || "").localeCompare(a.d || ""));
+  });
+  const orderedSeries = topicOrder.flatMap((cid) => byTopic[cid]);
 
   function renderSideItems(filterText) {
     const q = (filterText || "").trim().toLowerCase();
     let html = "";
-    years.forEach((yr) => {
-      const matched = byYear[yr].filter((s) => {
+    topicOrder.forEach((cid) => {
+      const label = catMap[cid] || "其他主題";
+      const matched = byTopic[cid].filter((s) => {
         if (!q) return true;
         const verText = (s.versions || []).map((v) => `${v.badge} ${v.title}`).join(" ");
-        return `${s.title} ${s.short} ${s.org} ${s.d} ${verText}`.toLowerCase().includes(q);
+        return `${s.title} ${s.short} ${s.org} ${s.d} ${label} ${verText}`.toLowerCase().includes(q);
       });
       if (!matched.length) return;
-      html += `<li class="ws-year-group">${yr} 年紀錄（${matched.length} 組）</li>`;
+      html += `<li class="ws-topic-group">${label}<span>${matched.length} 組</span></li>`;
       matched.forEach((s) => {
         const hasCurrent = s.versions.some((v) => v.k === currentKey);
         html += `
@@ -369,13 +389,13 @@
     sideList.innerHTML = renderSideItems(filterInput.value);
   });
 
-  // Footer Pager (sibling version switcher + prev/next series)
-  const sIdx = seriesList.findIndex((s) => s.versions.some((v) => v.k === currentKey));
+  // Footer Pager (sibling version switcher + prev/next series in topic order)
+  const sIdx = orderedSeries.findIndex((s) => s.versions.some((v) => v.k === currentKey));
   if (sIdx !== -1) {
-    const curSeries = seriesList[sIdx];
+    const curSeries = orderedSeries[sIdx];
     const siblings = curSeries.versions.filter((v) => v.k !== currentKey);
-    const prevSeries = sIdx > 0 ? seriesList[sIdx - 1] : null;
-    const nextSeries = sIdx < seriesList.length - 1 ? seriesList[sIdx + 1] : null;
+    const prevSeries = sIdx > 0 ? orderedSeries[sIdx - 1] : null;
+    const nextSeries = sIdx < orderedSeries.length - 1 ? orderedSeries[sIdx + 1] : null;
 
     const nav = document.createElement("nav");
     nav.className = "ws-pager";
@@ -386,13 +406,15 @@
     });
     if (prevSeries) {
       const pTarget = prevSeries.versions[0];
-      html += `<a href="${rootPath}walks/${pTarget.k}/index.html"><small>← 上一組影片・${prevSeries.d}</small>${prevSeries.short || prevSeries.title}</a>`;
+      const pCat = catMap[getCat(prevSeries)] || "";
+      html += `<a href="${rootPath}walks/${pTarget.k}/index.html"><small>← 上一組影片・${pCat}</small>${prevSeries.short || prevSeries.title}</a>`;
     } else if (nextSeries) {
       html += `<span></span>`;
     }
     if (nextSeries) {
       const nTarget = nextSeries.versions[0];
-      html += `<a class="ws-next" href="${rootPath}walks/${nTarget.k}/index.html"><small>下一組影片・${nextSeries.d} →</small>${nextSeries.short || nextSeries.title}</a>`;
+      const nCat = catMap[getCat(nextSeries)] || "";
+      html += `<a class="ws-next" href="${rootPath}walks/${nTarget.k}/index.html"><small>下一組影片・${nCat} →</small>${nextSeries.short || nextSeries.title}</a>`;
     }
     html += `<a class="ws-home-link" href="${homeUrl}">返回「${cfg.title}」首頁目錄</a>`;
     nav.innerHTML = html;
