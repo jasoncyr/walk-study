@@ -21,6 +21,38 @@ window.SITE_CONFIG = {
 
 window.SITE_SERIES = [
   {
+    id: "kaohsiung-station-openhouse",
+    d: "2025-01-11",
+    wd: "六",
+    title: "解鎖高雄新車站四大秘境：跟著張維舜段長直擊中央監控室、38 處隔震帝冠舊站、11 樓毛胚旅館與高鐵預留區",
+    short: "高雄車站 Open House 導覽安可場",
+    org: "交通部鐵道局南部工程分局・張維舜段長（第二工務段）",
+    meta: "全片 50:15・4K 秘境實景＋管制區首次曝光",
+    thumb: "thumbs/kaohsiung-station-openhouse.jpg",
+    summary: "就在高雄車站成圓天棚啟用、行政院拍板高鐵南延「高雄方案」兩週後，由鐵道局南工分局第二工務段張維舜段長領軍，實地開箱下沉式廣場中空透水地坪、669／999 格地下停車場、統管 10 座地下站與隧道排煙的中央監控室、38 處隔震滑軌與修復中的 1941 帝冠舊站（含 9 塊綠園道牆板身世）、G+3 天棚與 11 樓毛胚旅館高空鳥瞰，壓軸首度揭露 U2 層 180 公尺高鐵預留區與禁拍的台鐵月台連通門。",
+    c: ["infra", "arch", "heri", "street"],
+    versions: [
+      {
+        k: "kaohsiung-station-openhouse",
+        type: "narrative",
+        badge: "敘事筆記版",
+        title: "9 章節敘事筆記與文史點評",
+        desc: "以親身走讀筆調串聯 9 章節，附每站工程文史補註、9 項口述核對與 2025–2026 最新修復／招商進度及公開帶團動線。",
+        n: 9,
+        p: 27
+      },
+      {
+        k: "kaohsiung-station-openhouse-archive",
+        type: "archive",
+        badge: "逐字資料庫",
+        title: "9 站完整逐字檢索資料庫",
+        desc: "依 4K 原片音訊完整聽打精校 9 站張維舜段長與中央監控室同仁解說及現場問答，收錄 38 張高畫質截圖與 YouTube 秒數直連。",
+        n: 9,
+        p: 38
+      }
+    ]
+  },
+  {
     id: "huashan-freight-station",
     d: "2013-10-12",
     wd: "六",
