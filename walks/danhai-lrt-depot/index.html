@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-walk-key="danhai-lrt-depot" data-root-path="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open淡海機廠・走進輕軌的秘密：搭乘 1051 專列直擊空壓加砂、洗車秀與北台灣五級維修廠走讀筆記</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;800&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* walk-study 原創走讀筆記版型：普魯士藍圖 × 訊號磚紅 */
+:root{
+  color-scheme:light dark;
+  --bg:light-dark(#f4f6f9,#0f151d);
+  --paper:light-dark(#ffffff,#17202b);
+  --panel:light-dark(#e9eef5,#202c3b);
+  --ink:light-dark(#1a2433,#e5ecf4);
+  --mute:light-dark(#58667a,#94a3b8);
+  --accent:light-dark(#c84b31,#e87a61);
+  --rail:light-dark(#1b365d,#7aa7e0);
+  --amber:light-dark(#1b365d,#7aa7e0);
+  --tint-rail:light-dark(#e8eef6,#1b2a3d);
+  --tint-amber:light-dark(#eef3fa,#182436);
+  --tint-red:light-dark(#faeae6,#2d1d19);
+  --line:light-dark(#dce2ec,#263344);
+}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.85 "Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:"Noto Sans TC",sans-serif;font-weight:900;text-wrap:balance;margin:0}
+a{color:var(--rail)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+p b,p strong,li b,li strong,.prose b,.prose strong,.clip b,.compare-col b,.fact-box b,.note-card b{color:var(--rail);font-weight:700}
+
+/* Top Switcher Bar */
+.top-bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:10px max(4vw,18px);background:var(--paper);color:var(--ink);font-size:13.5px;border-bottom:1px solid var(--line)}
+.top-bar .brand{font-weight:800;letter-spacing:.02em;color:var(--rail);text-decoration:none}
+.top-bar .nav-pills{margin-left:auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.top-bar .pill{display:inline-flex;align-items:center;gap:5px;padding:4px 12px;border-radius:6px;font-size:13px;text-decoration:none;color:var(--mute);border:1px solid var(--line);transition:all .15s;background:var(--bg);cursor:pointer;font-family:inherit}
+.top-bar .pill:hover{border-color:var(--rail);color:var(--rail)}
+.top-bar .pill.active{background:var(--rail);border-color:var(--rail);color:#fff;font-weight:700}
+
+/* Hero */
+.hero{background:#12233b;color:#f4f7fb}
+.hero .ph{position:relative;height:clamp(280px,46vh,460px);overflow:hidden}
+.hero .ph img{width:100%;height:100%;object-fit:cover;object-position:center 46%;display:block}
+.hero .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,35,59,.22) 10%,rgba(18,35,59,.92) 95%)}
+.hero .tx{position:absolute;left:max(4vw,18px);right:max(4vw,18px);bottom:28px;z-index:1;max-width:1080px;margin:0 auto}
+.hero .kick{font-size:13px;letter-spacing:.08em;color:#f5b7a8;margin:0 0 8px;font-weight:700}
+.hero h1{font-size:clamp(26px,4.5vw,44px);line-height:1.18;font-weight:900}
+.hero p{margin:.55em 0 0;font-size:16px;max-width:68ch;opacity:.92}
+.meta{display:flex;flex-wrap:wrap;gap:8px 22px;padding:14px max(4vw,18px);font-size:13.5px;background:#1b365d;color:#e5eef9;border-bottom:3px solid var(--accent)}
+.meta span{display:inline-flex;flex-wrap:wrap;gap:5px}
+.meta b{color:#fff;font-weight:700}
+.meta a{color:#ffd0c2;text-decoration:underline;text-underline-offset:3px}
+
+/* Wrap */
+.wrap{max-width:1120px;margin:0 auto;padding:0 max(4vw,18px)}
+
+/* Opening Intro */
+.intro-band{padding:30px 0 24px;border-bottom:1px solid var(--line)}
+.intro-band p{margin:0 0 1em;font-size:16.5px;line-height:1.86;max-width:78ch}
+.intro-band p:last-child{margin-bottom:0}
+
+/* Section Headings */
+.sec-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 20px;margin-bottom:18px}
+.sec-head h2{font-size:clamp(22px,3vw,29px)}
+.sec-head p{margin:0;color:var(--mute);font-size:15px}
+
+/* Fleeting Clippings */
+.fleeting{padding:34px 0 26px;border-bottom:1px solid var(--line)}
+.clip-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.clip{background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--amber);border-radius:10px;padding:18px 18px 16px}
+.clip.r{border-top-color:var(--accent)}
+.clip.g{border-top-color:var(--rail)}
+.clip-tag{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.08em;padding:2px 8px;border-radius:4px;background:var(--tint-amber);color:var(--amber);margin-bottom:8px}
+.clip.r .clip-tag{background:var(--tint-red);color:var(--accent)}
+.clip.g .clip-tag{background:var(--tint-rail);color:var(--rail)}
+.clip h3{font-size:18px;line-height:1.38;margin-bottom:8px}
+.clip p{margin:0;font-size:14.5px;line-height:1.74;color:var(--mute)}
+
+/* Route Comparison */
+.route-cmp{padding:32px 0 22px}
+.cmp-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.compare-col{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 22px}
+.compare-col.actual{border-left:5px solid var(--accent)}
+.compare-col.planned{border-left:5px solid var(--rail)}
+.compare-col h3{font-size:18px;margin-bottom:10px;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.compare-col h3 small{font:700 12px "Noto Sans TC",sans-serif;color:var(--mute)}
+.route-flow{display:flex;flex-wrap:wrap;gap:6px 8px;margin-top:8px}
+.rf-node{font-size:13.5px;padding:4px 10px;border-radius:6px;background:var(--bg);border:1px solid var(--line)}
+.rf-node.hit{border-color:var(--accent);font-weight:500}
+.rf-node.rail{border-color:var(--rail);font-weight:500}
+.cmp-note{margin:12px 0 0;font-size:14px;color:var(--mute);line-height:1.68}
+
+/* Sticky Rail Nav */
+.rail-nav{position:sticky;top:8px;z-index:10;margin:14px 0 28px;padding:10px 14px;background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(8px);border:1px solid var(--line);border-left:4px solid var(--rail);border-radius:10px;box-shadow:0 8px 20px rgba(0,0,0,.06);display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.rn-lbl{font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--rail);margin-right:4px}
+.rail-nav a{display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);text-decoration:none;font-size:13px;transition:border-color .15s}
+.rail-nav a:hover{border-color:var(--accent)}
+.rail-nav a span{color:var(--accent);font-weight:700;font-size:12px}
+
+/* Figures */
+.fig{margin:0}
+.fig button{all:unset;cursor:pointer;display:block;width:100%;border-radius:8px;overflow:hidden;background:var(--panel);box-shadow:0 6px 20px rgba(0,0,0,.07)}
+.fig img{width:100%;display:block;object-fit:cover;transition:transform .35s ease}
+.fig button:hover img{transform:scale(1.02)}
+.fig figcaption{margin-top:8px;font-size:13.8px;line-height:1.62;color:var(--mute)}
+.fig figcaption b{color:var(--ink);font-weight:700}
+
+/* Station Modules */
+.station{padding:38px 0;border-bottom:1px solid var(--line)}
+.st-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-bottom:14px}
+.st-num{font-family:"Noto Serif TC",serif;font-weight:800;font-size:14px;padding:2px 10px;border-radius:4px;background:var(--ink);color:var(--bg)}
+.st-time{font-size:13.5px;font-weight:700;color:var(--rail)}
+.st-yt{font-size:12px;font-weight:700;padding:2px 9px;border-radius:999px;background:var(--tint-red);color:var(--accent);text-decoration:none;border:1px solid rgba(155,54,34,.22)}
+.st-yt:hover{background:var(--accent);color:#fff}
+.st-tag{font-size:12px;font-weight:700;padding:2px 8px;border-radius:4px;background:var(--tint-red);color:var(--accent)}
+.st-tag.riv{background:var(--tint-rail);color:var(--rail)}
+.st-tag.amb{background:var(--tint-amber);color:var(--amber)}
+.station h3{font-size:clamp(22px,2.9vw,29px);line-height:1.3;margin-bottom:14px}
+.prose p{margin:.78em 0}
+
+/* Layout Variants */
+.split-lr{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:start}
+.split-rl{display:grid;grid-template-columns:.95fr 1.05fr;gap:30px;align-items:start}
+.split-lr .fig img,.split-rl .fig img{aspect-ratio:16/10}
+
+.pano-fig{margin:18px 0 20px}
+.pano-fig img{aspect-ratio:16/9;max-height:520px;object-fit:cover}
+
+.tri-notes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:16px}
+.note-card{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:15px 16px}
+.note-card h4{font-size:16.5px;color:var(--rail);margin-bottom:6px}
+.note-card p{margin:0;font-size:14.5px;line-height:1.72}
+
+.diptych{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px}
+.diptych .fig img{aspect-ratio:16/9}
+.triptych{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:20px}
+.triptych .fig img{aspect-ratio:16/9}
+
+/* Quote Ribbon */
+.quote-box{margin:18px 0;padding:15px 20px;background:var(--paper);border-left:4px solid var(--rail);border-radius:0 10px 10px 0;font-size:15.2px;color:var(--ink)}
+.quote-box cite{display:block;margin-top:6px;font-style:normal;font-size:13px;color:var(--mute)}
+
+/* Fact Check / Supplement & Commentary Callout */
+.fact-box{margin-top:20px;padding:16px 20px;background:var(--tint-amber);border-left:4px solid var(--amber);border-radius:0 10px 10px 0;font-size:14.8px;line-height:1.76}
+.fact-box .fb-head{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;letter-spacing:.08em;color:var(--amber);margin-bottom:6px}
+.fact-box p{margin:4px 0}
+.fact-box ul{margin:6px 0 0;padding-left:1.25em}
+.fact-box li{margin:5px 0}
+
+/* Final Assessment & Supplement Table */
+.review-sec{margin:40px 0 24px;padding:28px;background:var(--paper);border:1px solid var(--line);border-top:5px solid var(--accent);border-radius:12px}
+.review-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:18px 0 24px}
+.rev-card{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:16px}
+.rev-card h3{font-size:17px;color:var(--accent);margin-bottom:7px}
+.rev-card p{margin:0;font-size:14.5px;line-height:1.72}
+
+.errata-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--bg)}
+.errata-tbl{width:100%;border-collapse:collapse;font-size:14px;line-height:1.68;min-width:680px}
+.errata-tbl th{background:var(--panel);text-align:left;padding:10px 14px;font-family:"Noto Serif TC",serif;font-size:14.5px;border-bottom:2px solid var(--line)}
+.errata-tbl td{padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+.errata-tbl tr:last-child td{border-bottom:none}
+.errata-tbl td:first-child{font-weight:700;color:var(--rail);white-space:nowrap}
+.errata-tbl td:nth-child(2){color:var(--mute)}
+.errata-tbl td:nth-child(3) b{color:var(--accent)}
+
+footer{max-width:1120px;margin:20px auto 36px;padding:18px max(4vw,18px) 10px;border-top:1px solid var(--line);color:var(--mute);font-size:14px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 18px}
+
+/* Lightbox */
+#lb{position:fixed;inset:0;z-index:40;background:rgba(12,10,8,.94);display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px}
+#lb.on{display:flex}
+#lb img{max-width:100%;max-height:calc(100vh - 110px);object-fit:contain;border-radius:6px}
+#lb .bar{display:flex;gap:12px;align-items:center;color:#eee;margin-top:12px;font-size:15px;max-width:920px;text-align:center}
+#lb button{min-width:44px;min-height:44px;border-radius:22px;border:1px solid #555;background:#222;color:#fff;font-size:18px;cursor:pointer;flex:none}
+#lb button:hover{background:#333}
+
+@media(max-width:880px){
+  .clip-grid,.cmp-grid,.split-lr,.split-rl,.tri-notes,.diptych,.triptych,.review-grid{grid-template-columns:1fr;gap:18px}
+}
+@media print{
+  .top-bar,.rail-nav,#lb,.st-yt{display:none!important}
+  body{background:#fff;color:#111}
+  .station{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<nav class="top-bar" aria-label="頁面切換">
+  <a class="brand" href="index.html">Open淡海機廠・走讀筆記</a>
+  <div class="nav-pills">
+    <a class="pill" href="../danhai-lrt-depot-archive/index.html">檢索版・9 站完整逐字資料庫</a>
+    <a class="pill active" href="index.html" aria-current="page">敘事版・走讀筆記與文史點評</a>
+    <button class="pill" id="themeBtn" type="button" title="切換淺色／深色閱讀模式">☀／☾ 主題</button>
+    <button class="pill" type="button" onclick="window.print()">列印筆記</button>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="ph">
+    <img src="images/shot_30_39m00s.jpg" alt="淡海機廠五級維修廠內並排停靠於雙軌檢修溝上的兩列小藍行武者號輕軌列車">
+    <div class="tx">
+      <p class="kick">新北淡海輕軌工業秘境走讀｜2025/05/17 活動實錄 63:22・新北捷運 × 旅學堂</p>
+      <h1>Open淡海機廠・走進輕軌的秘密：直擊空壓加砂、小藍洗車秀與北台灣五級維修廠</h1>
+      <p>從 V01 紅樹林站登上 LED 顯示「Not in service」的 1051 專列，穿越綠山線高架 A 路權與淡海平面 B 路權，直接開進平時嚴格管制的淡海機廠！在車上隔窗見證空壓加砂與大型藍色滾刷洗車秀，下車穿過「小藍的家」駐車廠與夢想教室，最後戴上安全帽深入營運中的五級維修廠，近距離拆解動力轉向架、移動式頂升機與造價三千萬卻「出動零次」的賓士軌陸兩用救援車。</p>
+    </div>
+  </div>
+</header>
+
+<div class="meta">
+  <span><b>原片連結</b> <a href="https://www.youtube.com/watch?v=2g9z5tNSQWY" target="_blank" rel="noopener">Open淡海機廠-走進輕軌的秘密 新北捷運 淡海輕軌 淡海機廠參觀導覽</a>（63:22）</span>
+  <span><b>主辦與導覽</b> 新北捷運公司 × 旅學堂工作室（導覽老師與維修廠資深人員接力解說）</span>
+  <span><b>活動日期</b> 2025 年 5 月 17 日（六）</span>
+  <span><b>走讀動線</b> V01 紅樹林站集合報到（一日票、帽子樹、1051 專列） → 綠山線高架 A 路權轉平面 B 路權 → 機廠空壓加砂線與自動洗車廠 → 駐車廠（道碴、蝴蝶扣、02／11 號車） → 行政大樓夢想教室（徽章 DIY、石英砂許願瓶、三環六線） → 五級維修廠（轉向架清洗室、F126 集電弓工場、動力轉向架與冷氣、高空平台、移動式頂升機、APVc 500、三千萬賓士救援車、第三棵樹點燈） → V11 崁頂站搭車轉藍海線返程</span>
+</div>
+
+<main class="wrap">
+  <section class="intro-band">
+    <p>對多數搭過淡海輕軌的旅人來說，這條路線的記憶往往停留在幾米繪本雕塑與漁人碼頭的夕陽——列車到了終點 <b>V11 崁頂站</b>折返，乘客也就跟著下車。然而就在崁頂站旁，座落著佔地約 <b>5.38 公頃</b>、北臺灣規模最完整的輕軌最高等級<b>「五級修護廠」——淡海機廠</b>。2025 年 4 月起，新北捷運公司攜手淡水在地團隊<b>旅學堂工作室</b>首度推出預約制<b>「Open淡海機廠」</b>，這才讓一般民眾有機會把「小藍（行武者號）」一路坐回牠真正的家。</p>
+    <p>這支攝於 2025 年 5 月 17 日（恰逢雙北世界壯年運動會開幕日！）的 63 分 22 秒 4K 全程實錄，忠實記錄了一場節奏極佳、兼顧親子趣味與軌道硬知識的官方導覽。前半段由導覽老師領軍，從車站基本功一路演到「車內直擊加砂與洗車秀」；後半段交棒給新北捷運維修廠資深職人，帶領大家戴上安全帽、沿著綠色安全動線解剖營運中的五級工場。以下透過九個章節重現現場脈絡，並在每站補齊工程規格、口述核對勘誤與未來帶團備課建議。</p>
+  </section>
+
+  <!-- THREE UNFORGETTABLE MOMENTS -->
+  <section class="fleeting" id="fleeting">
+    <div class="sec-head">
+      <h2>全片 63 分鐘，最令人難忘的三個現場亮點</h2>
+      <p>從車廂內歡呼聲不斷的洗車秀，到職人一句「零次」道破的鐵道安全哲學</p>
+    </div>
+    <div class="clip-grid">
+      <article class="clip r">
+        <span class="clip-tag">感官實境 · 坐車進洗車場</span>
+        <h3>滾刷貼窗而過，全車小朋友驚呼「媽媽咪呀！」</h3>
+        <p>平常每兩三天才洗一次澡的「小藍」，這天專為 1051 專列開啟完整洗車工序：先停在加砂柱看透明管線把石英砂吹進第 1、5 節車廂，接著直接開進自動洗車廠，看著強力水柱與大型藍色滾刷緊貼玻璃呼嘯而過，再駛進烘乾站，彷彿把整列輕軌開進放大十倍的遊樂設施。</p>
+      </article>
+      <article class="clip g">
+        <span class="clip-tag">硬派解剖 · 營運中的五級工場</span>
+        <h3>把集電弓比喻成「珍奶吸管」、把石英砂對比「蛤蜊砂」</h3>
+        <p>走進挑高寬敞的五級維修廠，沒有冷冰冰的簡報背誦，而是把拆下來的動力轉向架、扁平車頂冷氣、移動式頂升機直接攤在眼前。維修職人用最生活化的比喻，讓小學生和鐵道迷同時秒懂「鋼輪為什麼會打滑」、「為什麼輕軌座位有些比較高」。</p>
+      </article>
+      <article class="clip">
+        <span class="clip-tag">職人金句 · 三千萬救援車的「零次」</span>
+        <h3>「你覺得浪費我也覺得浪費，但安全設施不要用才安心！」</h3>
+        <p>全場最高潮落在造價 <b>3,000 萬元</b>的賓士 Unimog 軌陸兩用高架救援車前。小朋友從一萬猜到兩億終於猜中天價，下一題問「出動救援過幾次？」答案竟是<b>「零次」</b>！職人笑說備而不用看似浪費，卻正是乘客每天能安心搭車的最大底氣。</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ROUTE COMPARISON -->
+  <section class="route-cmp">
+    <div class="sec-head">
+      <h2>輕軌營運日常 vs. 今日「Open淡海機廠」專列動線對照</h2>
+      <p>一般乘客止步於 V11 崁頂站，本趟專列則完整串聯營運線、整備線與五級修護核心</p>
+    </div>
+    <div class="cmp-grid">
+      <div class="compare-col planned">
+        <h3>一般乘客營運路線 <small>日常公開搭乘範圍</small></h3>
+        <div class="route-flow">
+          <span class="rf-node rail">V01 紅樹林站（服務台）</span>
+          <span class="rf-node rail">V02–V07 高架 A 路權</span>
+          <span class="rf-node rail">V08–V11 平面 B 路權</span>
+          <span class="rf-node">V11 崁頂站折返</span>
+          <span class="rf-node rail">V09 轉乘藍海線→漁人碼頭</span>
+        </div>
+        <p class="cmp-note">一般旅客刷卡進出無人車站，僅能體驗營運正線；列車收班後如何補砂、洗車、過夜與五級拆解大修，平日完全隱身於崁頂站旁的管制圍牆內。</p>
+      </div>
+      <div class="compare-col actual">
+        <h3>今日 Open 機廠實走動線 <small>2025/05/17 預約專列全紀錄</small></h3>
+        <div class="route-flow">
+          <span class="rf-node hit">01 V01 報到登 1051 專列</span>
+          <span class="rf-node hit">02 專列直切機廠引道</span>
+          <span class="rf-node hit">03 空壓加砂＋洗車秀</span>
+          <span class="rf-node hit">04 駐車廠下車</span>
+          <span class="rf-node hit">05 行政大樓夢想教室</span>
+          <span class="rf-node hit">06–08 五級維修廠＋第三棵樹</span>
+          <span class="rf-node hit">09 V11 搭車＋藍海線返程</span>
+        </div>
+        <p class="cmp-note">透過官方預約行程，一次解鎖「專列直通機廠、車內洗車、駐車廠、夢想教室 DIY 與五級維修廠」五大體驗，最後再憑附贈一日票自由延伸至藍海線與淡水老街。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- STICKY NAV -->
+  <nav class="rail-nav" aria-label="章節快速導覽">
+    <span class="rn-lbl">章節跳轉</span>
+    <a href="#s01"><span>01</span>紅樹林站登專列</a>
+    <a href="#s02"><span>02</span>高架轉平面展望</a>
+    <a href="#s03"><span>03</span>加砂與洗車秀</a>
+    <a href="#s04"><span>04</span>駐車廠小藍的家</a>
+    <a href="#s05"><span>05</span>夢想教室與路權</a>
+    <a href="#s06"><span>06</span>維修廠清洗與轉向架</a>
+    <a href="#s07"><span>07</span>儲能貓道與頂升機</a>
+    <a href="#s08"><span>08</span>工程車與第三棵樹</a>
+    <a href="#s09"><span>09</span>崁頂與藍海線返程</a>
+    <a href="#review"><span>總評</span>核對表</a>
+  </nav>
+
+  <!-- STOP 01 -->
+  <section class="station" id="s01">
+    <div class="st-head">
+      <span class="st-num">站點 01</span>
+      <span class="st-time">00:00 – 07:49</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=2g9z5tNSQWY&t=0s" target="_blank" rel="noopener">▶ 00:00 觀看影片</a>
+      <span class="st-tag">車站與專列</span>
+      <span class="st-tag riv">幾米公共藝術</span>
+    </div>
+    <h3>V01 紅樹林站集合報到：先搞懂「機廠 vs. 機場」，登上 1051 專列</h3>
+    <div class="split-lr">
+      <div class="prose">
+        <p>週六早晨的 <b>V01 紅樹林站</b>陽光明媚，參加民眾報到後領到兩樣超有儀式感的裝備：背面蓋著「<b>114.5.17</b>」當日戳章的淡海輕軌一日票，以及印有「認識維修工具（輪徑尺、游標卡尺、扭力板手）」插畫圖鑑的紅色大探險摺頁。</p>
+        <p>導覽老師一開場就替小朋友破題：「我們今天去的是修理火車的<b>機廠（工廠的廠）</b>，不是搭飛機出國的機場喔！」接著邊走進站內邊建立輕軌基礎觀念：淡海輕軌採<b>無人車站</b>營運，全線只有起點<b>紅樹林</b>與終點<b>淡水漁人碼頭</b>設有服務台，平常靠月台藍色刷卡機自主感應。</p>
+        <p>走上月台，正好巧遇彩繪著「<b>2025 雙北世界壯年運動會</b>」的營運列車（當天正是世壯運開幕日！）。老師趁機指著車門黃色開門鈕提醒「要等綠燈亮了才能按」，再抬頭指認中間車廂頂端的<b>集電弓</b>與高架電車線，並解釋淡海輕軌共有 <b>15 列車</b>，每組車號都對應列車與車廂序號，緊急通報時至關重要。穿過幾米《閉上眼睛一下下》的飛翔帽子玻璃牆、掛滿夢想的「第一棵帽子樹」與兔子<b>「鐵蛋」</b>後，全員登上 LED 顯示 <code>Not in service</code> 的<b>第 05 號列車（1051）</b>專列，正式啟程！</p>
+      </div>
+      <figure class="fig">
+        <button type="button" data-ph><img src="images/shot_05_05m30s.jpg" alt="水藍色行武者號專列進站V01紅樹林站月台"></button>
+        <figcaption><b>05:30・水藍色「行武者號」專列進站</b>：外觀以淡水河與觀音山意象設計流線水藍波浪塗裝，本次活動包下第 05 號列車（1051）直通淡海機廠。</figcaption>
+      </figure>
+    </div>
+    <div class="triptych">
+      <figure class="fig">
+        <button type="button" data-ph><img src="images/shot_03_01m00s.jpg" alt="Open淡海機廠大探險摺頁與認識維修工具圖鑑"></button>
+        <figcaption><b>01:00・大探險摺頁</b>：出發前先預習輪徑尺等軌道維修工具，並附贈當日有效一日票。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button type="button" data-ph><img src="images/shot_04_03m30s.jpg" alt="紅樹林站巧遇2025雙北世界壯年運動會彩繪輕軌"></button>
+        <figcaption><b>03:30・世壯運開幕日限定彩繪車</b>：2025/05/17 當天剛好記錄下雙北世壯運主題彩繪列車。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button type="button" data-ph><img src="images/shot_06_06m30s.jpg" alt="紅樹林站幾米帽子樹藝術裝置"></button>
+        <figcaption><b>06:30・紅樹林站「第一棵帽子樹」</b>：埋下全場伏筆，最後將在機廠內點亮「第三棵樹」。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">走讀補註與點評｜站點 01</div>
+      <ul>
+        <li><b>車號編碼解密</b>：淡海輕軌第一期共採購 15 列「行武者號」（編號 101～115），每列為 5 節鉸接式車廂，車號末碼 1～5 代表車廂別（例如本次專列 <b>1051</b> 即為第 05 列車第 1 節駕駛車廂）。</li>
+        <li><b>活動背景補註</b>：「Open淡海機廠」由新北捷運公司與淡水在地走讀品牌「旅學堂工作室」於 <b>2025 年 4 月</b>首度推出，採線上預約制（參考票價約 499 元，含專列、導覽、DIY 與一日票），推出後即成熱門秒殺場次。</li>
+        <li><b>帶團提醒</b>：紅樹林站月台空間較狹長且仍有一般營運班車進出，帶團解說幾米雕塑與開門鈕時，務必引導團員退至黃線後方，並提前交代「專列會顯示 Not in service，勿誤上一般營運車」。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- STOP 02 -->
+  <section class="station" id="s02">
+    <div class="st-head">
+      <span class="st-num">站點 02</span>
+      <span class="st-time">07:49 – 13:21</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=2g9z5tNSQWY&t=469s" target="_blank" rel="noopener">▶ 07:49 觀看影片</a>
+      <span class="st-tag riv">路權與軌道</span>
+    </div>
+    <h3>專列前方展望：從綠山線高架 A 路權，一口氣滑進淡海平面 B 路權與機廠引道</h3>
+    <figure class="fig pano-fig">
+      <button type="button" data-ph><img src="images/shot_08_08m30s.jpg" alt="綠山線高架段A路權駕駛室前方展望"></button>
+      <figcaption><b>08:30・高架 A 路權前方展望</b>：專列自紅樹林爬升後行駛於完全獨立的高架橋上，無路口干擾，最高營運時速可達 70 公里。</figcaption>
+    </figure>
+    <div class="prose">
+      <p>07:49 專列自紅樹林發車後，原片貼心以高速縮時呈現完整的駕駛室後方展望（Cab View）。短短五分鐘的縮時裡，可以最直觀地看見淡海輕軌兩張截然不同的城市表情：前七站（<b>V01 紅樹林～V07 淡水行政中心</b>）一路高架跨越淡金路，雙軌在半空中筆直延伸、遠眺大屯山系；過了 V07 轉進濱海路後，軌道優雅地降回地面，鋪進翠綠草皮與十字路口黃網線之間，汽機車在兩側停等輕軌優先號誌通過。</p>
+      <p>最讓鐵道迷心跳加速的瞬間出現在 <b>11:30</b>：通過終點 <b>V11 崁頂站</b>旁的白色拱架後，一般營運列車得在這裡折返，唯獨 1051 專列頭也不回地筆直切進淡海機廠聯通軌，12:00 對準前方的綠色號誌燈，正式駛入管制區！</p>
+    </div>
+    <div class="diptych">
+      <figure class="fig">
+        <button type="button" data-ph><img src="images/shot_09_10m00s.jpg" alt="淡海新市鎮平面段B路權路口黃網線"></button>
+        <figcaption><b>10:00・平面 B 路權實景</b>：軌道嵌入淡海新市鎮平面道路，與汽機車共享路口並採輕軌優先號誌控制。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button type="button" data-ph><img src="images/shot_11_12m00s.jpg" alt="專列對準綠燈駛入淡海機廠加砂洗車線"></button>
+        <figcaption><b>12:00・綠燈放行入廠</b>：切入平時不對外開放的機廠聯通軌，緩緩對準加砂暨自動洗車廠房進場。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">走讀補註與點評｜站點 02</div>
+      <ul>
+        <li><b>速度與供電規格</b>：行武者號採直流 <b>DC 750V</b> 架空線供電，有架空線區段最高營運速度 <b>70 km/h</b>；無架空線路段（仰賴車頂儲能電池／超級電容）最高時速 <b>50 km/h</b>。</li>
+        <li><b>帶團解說切入點</b>：此段約 20 分鐘的實乘車程（影片縮時為 5 分鐘），極適合在車上預先講解「高架 A 路權 vs. 平面 B 路權」與「為何淡海輕軌草皮軌道能降噪透水」，等下到行政大樓看展板時團員會更有共鳴。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- STOP 03 -->
+  <section class="station" id="s03">
+    <div class="st-head">
+      <span class="st-num">站點 03</span>
+      <span class="st-time">13:21 – 19:55</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=2g9z5tNSQWY&t=801s" target="_blank" rel="noopener">▶ 13:21 觀看影片</a>
+      <span class="st-tag">加砂與洗車</span>
+      <span class="st-tag amb">機廠日常作業</span>
+    </div>
+    <h3>淡海機廠雙重實境秀：第 1、5 節空壓加砂作業與「小藍」自動洗車烘乾</h3>
+    <div class="split-rl">
+      <figure class="fig">
+        <button type="button" data-ph><img src="images/shot_13_14m30s.jpg" alt="工作人員手持空壓軟管為輕軌列車加砂"></button>
+        <figcaption><b>14:30・空壓加砂作業直擊</b>：工作人員戴著護目鏡與口罩，手持軟管將乾燥石英砂注入第 1、5 節車廂撒砂箱，滿量後自動停止。</figcaption>
+      </figure>
+      <div class="prose">
+        <p>13:21 列車停定、語速恢復正常，車廂內所有大小朋友立刻擠到窗邊——淡海機廠第一場實境秀<b>「空壓加砂」</b>開演！只見窗外工作人員從藍色加砂柱拉出軟管，把細緻的防滑砂透過空壓沿著透明管線吹進車廂底部的撒砂箱，一旦達到設定容量就會自動停止。</p>
+        <p>有學員好奇發問：「那它沿路是會一直噴砂嗎？」導覽老師與捷運人員立刻解答：平常行駛穩定時根本不會噴，只有在雨天、爬坡、鋼輪快要打滑空轉的瞬間，系統才會自動噴砂增加摩擦力，而且加砂口專門設在<b>第 1 節與第 5 節車廂</b>。</p>
+        <p>加完砂，老師語氣一轉問孩子們：「小藍回到家以後，是不是要洗澎澎？」不用下車，1051 專列直接開進自動洗車廠！先是強力水柱與洗車泡沫瞬間包覆整面擋風玻璃，接著兩側大型藍色滾刷轟隆貼窗刷過，全車孩童爆出「媽媽咪呀！刷過來了！」的歡呼，最後緩緩通過吹乾烘乾站。老師笑說平常小藍約<b>兩三天才洗一次澡</b>，今天是專程為專列開洗的限定福利！</p>
+      </div>
+    </div>
+    <div class="diptych">
+      <figure class="fig">
+        <button type="button" data-ph><img src="images/shot_14_16m00s.jpg" alt="自動洗車秀強力水霧包覆車頭擋風玻璃"></button>
+        <figcaption><b>16:00・車內視角直擊洗車秀</b>：強力水霧與泡沫包覆擋風玻璃，體驗放大版自動洗車機的震撼。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button type="button" data-ph><img src="images/shot_15_16m30s.jpg" alt="大型藍色圓柱滾刷貼近車體刷洗"></button>
+        <figcaption><b>16:30・「刷毛清洗」區段</b>：大型藍色圓柱滾刷緊貼水藍車身旋轉刷洗，隨後進入吹乾站。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">走讀補註與點評｜站點 03</div>
+      <ul>
+        <li><b>為何加砂口只在第 1、5 節？</b>：行武者號編組軸式為 <code>Bo' + 0' + 2' + 0' + Bo'</code>，僅前後兩端第 1、5 節車廂配備<b>動力轉向架</b>（第 3 節為無動力轉向架、第 2、4 節懸空），因此防滑撒砂箱精準配置於第 1、5 節動力鋼輪前方。</li>
+        <li><b>淡水氣候與石英砂的重要性</b>：淡水冬季東北季風強勁且多雨潮濕，加上紅樹林至淡江大學段具有明顯坡度，乾燥、粒徑均勻且不易結塊的<b>高純度石英砂</b>是維持鋼輪與鋼軌黏著力、確保煞車距離安全的關鍵耗材。</li>
+        <li><b>帶團提醒</b>：進洗車廠前可先提醒團員站穩拉好扶手、將手機貼近車窗防反光，並可預告駛離洗車廠（19:26）時記得回望右側「維修工廠區」全景。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- STOP 04 -->
+  <section class="station" id="s04">
+    <div class="st-head">
+      <span class="st-num">站點 04</span>
+      <span class="st-time">19:55 – 26:55</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=2g9z5tNSQWY&t=1195s" target="_blank" rel="noopener">▶ 19:55 觀看影片</a>
+      <span class="st-tag riv">路權與軌道</span>
+      <span class="st-tag amb">機廠日常作業</span>
+    </div>
+    <h3>駛入「小藍的家」駐車廠：道碴、蝴蝶扣解說與 02／11 號列車排隊停靠</h3>
+    <div class="split-lr">
+      <div class="prose">
+        <p>離開洗車區，專列沿著機廠彎道緩緩轉向<b>駐車廠（Stabling Yard）</b>。趁著低速調車的空檔，導覽老師要大家往窗外軌道看：鋪在軌枕底下、大小一致的碎石叫做<b>「道碴」</b>，除了分散重量固定軌道，還肩負大雨時快速排水的重任；夾在鋼軌兩側、像蝴蝶展開雙耳的金屬彈性夾具，則被親切地稱作<b>「蝴蝶扣」</b>。</p>
+        <p>22:30 專列切過分岔道岔，滑進遮風避雨的半室內駐車廠——這就是所有「小藍」收班回家睡覺的臥室！車廂內親子興奮地數起停在隔壁股道的鄰居：「那是 <b>02 號</b>！」「兩個 1 是 <b>11 號列車</b>！」由於駐車廠內沒有一般車站的高架月台，車門與地面之間有明顯的台階落差，老師與工作人員反覆提醒大家扶穩、注意最後微調定位的小煞車，下車後切勿停留，迅速穿過「駐車廠 Stabling Yard」牌匾步行前往綠白相間的行政大樓。</p>
+      </div>
+      <figure class="fig">
+        <button type="button" data-ph><img src="images/shot_19_24m30s.jpg" alt="淡海機廠駐車廠內部股道與黃色檢修步道"></button>
+        <figcaption><b>24:30・「小藍的家」駐車廠內部</b>：股道編號牌（P2-3／P2-4）與兩側黃色高空步道整齊排列，全廠最多可容納 16 列輕軌停駐。</figcaption>
+      </figure>
+    </div>
+    <div class="diptych">
+      <figure class="fig">
+        <button type="button" data-ph><img src="images/shot_17_20m00s.jpg" alt="機廠彎道碎石道碴與蝴蝶扣彈性扣件"></button>
+        <figcaption><b>20:00・道碴與蝴蝶扣實景</b>：機廠股道廣泛採用碎石道碴與彈性扣件，兼顧結構穩定與排水機能。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button type="button" data-ph><img src="images/shot_21_26m30s.jpg" alt="駐車廠Stabling Yard牌匾與行政大樓"></button>
+        <figcaption><b>26:30・步出駐車廠</b>：走過「駐車廠 Stabling Yard」標示，前方即為行政大樓與夢想教室。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">走讀補註與點評｜站點 04</div>
+      <ul>
+        <li><b>「蝴蝶扣」的專業名稱</b>：軌道工程界通稱為<b>彈性扣件</b>（如常見的英國 <b>Pandrol e-Clip / Fastclip</b> 或德國 <b>Vossloh</b> 系統），因扣夾彎折外型宛如蝴蝶雙翼而被導覽界暱稱為「蝴蝶扣」，能吸收列車通過時的震動並牢牢鎖定鋼軌軌距（1,435 mm 標準軌）。</li>
+        <li><b>駐車廠容量</b>：淡海機廠駐車廠規劃可容納多達 <b>16 列車</b>停駐，足以因應現行第一期 15 列車隊的夜間收班、日常清潔與清晨發車調度需求。</li>
+        <li><b>安全動線提醒</b>：此處是全場上下車落差最大的節點，帶長輩或推嬰兒車的親子團時，務必由兩位協助者於車門上下階梯處接應，並提醒「駐車廠內嚴禁離隊拍照」。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- STOP 05 -->
+  <section class="station" id="s05">
+    <div class="st-head">
+      <span class="st-num">站點 05</span>
+      <span class="st-time">26:55 – 33:03</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=2g9z5tNSQWY&t=1615s" target="_blank" rel="noopener">▶ 26:55 觀看影片</a>
+      <span class="st-tag">行政大樓與手作</span>
+      <span class="st-tag riv">路權與軌道</span>
+    </div>
+    <h3>行政大樓「夢想教室」：手作徽章 DIY、石英砂許願瓶與三環六線 A/B 路權導覽</h3>
+    <div class="prose">
+      <p>進入行政大樓，活動來到貼心的中場補給站——<b>「夢想教室」</b>。在這裡可以先上洗手間、裝飲用水，再花 35 分鐘彩繪並親手用兩台壓製機壓出專屬徽章（「白的地方不要太多，塗滿才會漂亮！一、二、壓！」）。大廳與展桌上更藏著不少鐵道迷的寶藏：精緻的 <b>V01 紅樹林站</b>與 <b>V09 濱海沙崙站</b>立體模型，以及把淡海機廠真實防滑石英砂裝進迷你玻璃瓶裡的<b>「Open 淡海機廠許願瓶」</b>！</p>
+      <p>手作告一段落，導覽老師在大廳<b>「新北捷運願景圖」</b>前把剛剛專列走過的路做了一次總複習：從第 1 站<b>紅樹林</b>到第 7 站<b>淡水行政中心</b>，軌道高架獨立、只有列車能走，屬於<b>「A 路權」</b>；進入平面車道後，輕軌雖然要看紅綠燈，但享有路口優先通行權，屬於<b>「B 路權」</b>。轉身看向願景圖，則勾勒出新北市「<b>三環六線</b>」的軌道藍圖——三環已陸續建置成型，六線目前有淡海與安坑兩線通車，另有四條路線正蓄勢待發。</p>
+    </div>
+    <div class="triptych">
+      <figure class="fig">
+        <button type="button" data-ph><img src="images/shot_23_28m30s.jpg" alt="夢想教室手作徽章DIY與兩台壓製機"></button>
+        <figcaption><b>28:30・夢想教室徽章 DIY</b>：提供兩台壓製機由老師協助親子輪流操作，成就感滿分。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button type="button" data-ph><img src="images/shot_24_31m00s.jpg" alt="Open淡海機廠防滑石英砂玻璃許願瓶"></button>
+        <figcaption><b>31:00・真實石英砂許願瓶</b>：把輕軌防滑用的石英砂變成文創紀念品，兼具科普與紀念價值。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button type="button" data-ph><img src="images/shot_26_33m00s.jpg" alt="新北捷運願景圖展板前解說三環六線與AB路權"></button>
+        <figcaption><b>33:00・新北捷運願景圖</b>：串聯剛才親身搭過的高架與平面路段，複習 A/B 路權與三環六線。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">走讀補註與點評｜站點 05</div>
+      <ul>
+        <li><b>路權三級制（A / B / C）小百科</b>：<b>A 路權</b>為完全獨立專用（如高架／地下捷運與高鐵）；<b>B 路權</b>為地面實體隔離、僅於路口與一般車輛交會並享號誌優先（如淡海輕軌平面段、高雄輕軌）；<b>C 路權</b>則為軌道直接嵌於馬路與汽車混流（如歐洲老城路面電車）。</li>
+        <li><b>三環六線現況補註</b>：影片 32:26 口述「三環已建立好，六線成立兩線、四條計畫中」，帶團時可精準補充：<b>三環</b>為環狀線、萬大中和樹林線＋中和新蘆線、三鶯線＋板南線等串聯；<b>六線</b>則包含已通車的淡海輕軌、安坑輕軌，施工／核定推進中的汐東線、五泰輕軌、深坑輕軌與八里輕軌。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- STOP 06 -->
+  <section class="station" id="s06">
+    <div class="st-head">
+      <span class="st-num">站點 06</span>
+      <span class="st-time">33:03 – 40:00</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=2g9z5tNSQWY&t=1983s" target="_blank" rel="noopener">▶ 33:03 觀看影片</a>
+      <span class="st-tag">五級維修廠</span>
+      <span class="st-tag riv">車輛構造與檢修</span>
+    </div>
+    <h3>深入五級維修廠（上）：戴安全帽走綠色動線、轉向架清洗室、集電弓與動力轉向架</h3>
+    <div class="split-rl">
+      <figure class="fig">
+        <button type="button" data-ph><img src="images/shot_27_35m30s.jpg" alt="淡海機廠五級維修廠挑高廠房與地面綠色安全動線"></button>
+        <figcaption><b>35:30・北台灣最大五級輕軌維修廠</b>：挑高寬闊的作業廠房正在營運中，參訪者全程須兩人併肩走在地面「兩條綠色線」之間。</figcaption>
+      </figure>
+      <div class="prose">
+        <p>步出行政大樓經過生態滯洪池，所有人來到維修廠大門口換戴經消毒的安全帽（導覽老師貼心叮嚀：頭圍較小的小朋友，先把自己的帽子戴著再套安全帽、旋緊後方旋鈕）。一踏進大門，導覽棒正式交給新北捷運資深男性維修人員，全場瞬間切換成最接地氣的「職人開講模式」：</p>
+        <div class="quote-box">
+          「各位知道這裡是哪裡？機場？欸，你們要出國了嗎？進來第一件事要戴安全帽，因為這是一個<b>正在營運中的工廠</b>，隨時都在進行維修作業！等一下跟著我，通通走在地上兩條綠色線中間！」
+          <cite>—— 35:18 新北捷運維修廠資深人員開場</cite>
+        </div>
+        <p>沿著綠色安全動線往廠房深處走，每個轉角都是平常看不見的硬核設備：右手邊拉著長簾的區域，被學員誤認成窗簾，其實是像浴室一樣、每隔 1 至 3 年把拆下來的轉向架推入沖洗的<b>「轉向架清洗室」</b>；左手邊標示 <code>F126 集電弓／車門工場</code>，職人把集電弓比喻成「喝珍珠奶茶的吸管」，專門從頭頂吸取電力；再往裡頭，拆下來的<b>車頂冷氣</b>扁平得像大型主機，旁邊則是兩顆不打氣的<b>「鋼輪」</b>中間夾著巨型電動馬達的<b>「動力轉向架」</b>——正是推動第 1、5 節駕駛車廂奔馳的心臟！</p>
+      </div>
+    </div>
+    <div class="diptych">
+      <figure class="fig">
+        <button type="button" data-ph><img src="images/shot_28_38m00s.jpg" alt="F126集電弓車門工場門牌"></button>
+        <figcaption><b>38:00・F126 集電弓／車門工場</b>：負責維護被比喻為「珍奶吸管」的取電集電弓與車門機構。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button type="button" data-ph><img src="images/shot_29_38m30s.jpg" alt="拆解展示中的動力轉向架鋼輪馬達與扁平冷氣模組"></button>
+        <figcaption><b>38:30・動力轉向架與車頂冷氣</b>：右側鋼輪與中央電動馬達合為動力轉向架；左側為扁平化車頂冷氣模組。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">走讀補註與點評｜站點 06（重要口述核對勘誤！）</div>
+      <ul>
+        <li><b>【勘誤核對】高雄輕軌 vs. 淡海輕軌與德國福伊特（Voith）</b>：38:22 維修人員口述「高雄輕軌是台灣的第一台列車，全部進口的，是德國一家叫福伊特（Voith）……」——此處口述將兩條輕軌的製造商混在一起了！實際史實為：<b>高雄輕軌</b>第一階段由西班牙 <b>CAF（Urbos 3）</b>製造、第二階段為法國 <b>Alstom（Citadis 305）</b>；而與<b>德國福伊特（Voith Engineering Services）</b>跨國技術合作、由<b>台灣車輛（TRSC）</b>於新竹湖口組裝打造出台灣首列「國車國造」輕軌的，正是<b>淡海輕軌「行武者號」</b>（並取得德國南德 TÜV 驗證）。日後帶團務必精準區分！</li>
+        <li><b>帶團安全守則</b>：五級維修廠屬動態作業環境，帶團時須由領隊壓尾確保無人跨越綠線或觸摸堆高機、木箱備品區。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- STOP 07 -->
+  <section class="station" id="s07">
+    <div class="st-head">
+      <span class="st-num">站點 07</span>
+      <span class="st-time">40:00 – 45:37</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=2g9z5tNSQWY&t=2400s" target="_blank" rel="noopener">▶ 40:00 觀看影片</a>
+      <span class="st-tag">五級維修廠</span>
+      <span class="st-tag riv">車輛構造與檢修</span>
+    </div>
+    <h3>深入五級維修廠（中）：儲能電池、高空平台與檢修溝、石英砂觸摸與移動式頂升機</h3>
+    <div class="tri-notes">
+      <div class="note-card">
+        <h4>立體檢修分工：高空平台 × 地下溝</h4>
+        <p>兩列「小藍」並排停在檢修軌上：上方黃色<b>高空平台（貓道）</b>專門檢修冷氣、集電弓、儲能電池與噴砂空壓設備；下方<b>地下檢修溝</b>則專攻轉向架、煞車與車底設備。</p>
+      </div>
+      <div class="note-card">
+        <h4>觸摸石英砂＆座位高低之謎</h4>
+        <p>職人拿出防滑石英砂讓孩子親手摸：「跟家裡吃蛤蜊看到的沙有什麼不同？」並順勢賣關子——看完車底轉向架，下次搭輕軌就能向朋友解釋<b>「為何部分座位比較高」</b>！</p>
+      </div>
+      <div class="note-card">
+        <h4>定檢、大修班與移動式頂升機</h4>
+        <p>輕軌分<b>定檢</b>（如每 1 萬公里、半年）與 3～5 年以上的<b>大修班</b>；左側小房間分門別類修零件，右側一整排帶輪子的黃色<b>移動式頂升機</b>，能把整列輕軌平穩舉起！</p>
+      </div>
+    </div>
+    <div class="diptych">
+      <figure class="fig">
+        <button type="button" data-ph><img src="images/shot_31_41m00s.jpg" alt="黃色高空檢修平台階梯與OCEAN HOLIDAY彩繪輕軌"></button>
+        <figcaption><b>41:00・高空檢修平台階梯</b>：近距離仰望車頂檢修貓道與停在檢修溝上的「OCEAN HOLIDAY」彩繪車廂。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button type="button" data-ph><img src="images/shot_32_45m30s.jpg" alt="成排黃色移動式頂升機"></button>
+        <figcaption><b>45:30・移動式頂升機列隊</b>：與汽車修配廠固定式頂高機不同，輕軌頂升機底座配有輪子可靈活移動定位。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">走讀補註與點評｜站點 07</div>
+      <ul>
+        <li><b>揭曉 42:45 職人賣的關子：「100% 低底盤為何部分座位較高？」</b>：行武者號走道雖全線平坦無階梯（100% 低底盤，方便輪椅與嬰兒車），但第 1、3、5 節車廂下方必須容納轉向架（鋼輪、馬達與懸吊），設計師遂將轉向架正上方的輪拱空間巧妙包覆為較高的橫向座椅，而無轉向架的第 2、4 節車廂座位則較低平。</li>
+        <li><b>五級修護等級補註</b>：軌道車輛保養通常分一至五級——一、二級為日檢與週／月檢，三級為定期檢修（定檢），四、五級則為重大組件翻修與全車拆解大修；淡海機廠具備最高<b>五級修護</b>能量，無須將車輛外送他廠。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- STOP 08 -->
+  <section class="station" id="s08">
+    <div class="st-head">
+      <span class="st-num">站點 08</span>
+      <span class="st-time">45:37 – 52:31</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=2g9z5tNSQWY&t=2737s" target="_blank" rel="noopener">▶ 45:37 觀看影片</a>
+      <span class="st-tag">工程車與救援</span>
+      <span class="st-tag riv">幾米公共藝術</span>
+    </div>
+    <h3>深入五級維修廠（下）：APVc 500 工程車、三千萬賓士救援車與「第三棵樹」點燈</h3>
+    <div class="split-lr">
+      <div class="prose">
+        <p>走到維修廠最深處，重裝工程車軍團一字排開！首先是高大醒目的黃色 <b>APVc 500 高空作業工程車</b>，車頂配有可升高的作業平台，專責戶外高架電車線更換與搶修；左手邊大房間則是<b>噴漆塗裝工廠</b>。行至廠房後端所有軌道匯聚的開闊出口，職人笑說這裡宛如淡海版的<b>「彰化扇形車庫」</b>，是拍小藍與多股道交會的最佳取景點。</p>
+        <p>緊接著迎來全場氣氛最高潮——右手邊停著一台掛著三芒星標誌的黃色<b>賓士（Unimog）軌陸兩用高架救援車</b>！職人拋出猜車價遊戲，小朋友從「一萬」一路喊到「兩億」，最後由現場學員猜中驚人的<b>「三千萬」</b>！它除了橡膠輪胎能在馬路跑，車底還藏著可降下的導軌鋼輪，專供淡海與安坑輕軌高架段發生拋錨（雕車）時載人載裝備搶修。當職人再問「出動救援過幾次？」、小朋友大聲喊中<b>「零次！」</b>時，職人的一席話讓全場會心拍手：「所有安全設施都不要用到最好，這樣搭起來才安心！」</p>
+        <p>離開前，職人再揭曉一個細節：<b>維修廠內部刻意不架設高架電車線</b>，免得維修人員觸電；列車都由拖動車拖入定位，再改插地下坑道裡的專用插座供電。最後全場移步至壓軸彩蛋<b>「第三棵樹」</b>幾米彩繪牆（呼應紅樹林站與崁頂站），齊聲倒數「三、二、一」點亮許願燈飾並合影留念，溫馨滿分！</p>
+      </div>
+      <figure class="fig">
+        <button type="button" data-ph><img src="images/shot_34_47m30s.jpg" alt="造價三千萬的賓士Unimog軌陸兩用高架救援車"></button>
+        <figcaption><b>47:30・三千萬賓士 Unimog 軌陸兩用救援車</b>：車頭下方配備可降下的導軌鋼輪，兼顧公路行駛與高架軌道搶修，迄今出動紀錄維持「零次」。</figcaption>
+      </figure>
+    </div>
+    <div class="diptych">
+      <figure class="fig">
+        <button type="button" data-ph><img src="images/shot_33_46m00s.jpg" alt="黃色APVc 500高空作業電車線維修車"></button>
+        <figcaption><b>46:00・APVc 500 電車線維修車</b>：具可升高的高架工作平台，負責全線架空電車線巡檢與搶修。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button type="button" data-ph><img src="images/shot_35_51m00s.jpg" alt="機廠內第三棵樹幾米彩繪牆許願點燈儀式"></button>
+        <figcaption><b>51:00・壓軸「第三棵樹」點燈</b>：呼應紅樹林與崁頂站的幾米故事線，全場倒數點亮許願樹大合照。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">走讀補註與點評｜站點 08</div>
+      <ul>
+        <li><b>【技術平衡補註】賓士 Unimog 到底能不能拖車？</b>：48:35 學員提問「它可以拖車嗎？」，職人回應「拖不動，只能當高架救援車」，但在 50:21 又提到維修廠內無架空線須由拖動車拖進來。帶團時可精準區分兩者情境：賓士 <b>Unimog（如 U423/U400 軌陸兩用型）</b>在平地機廠內確實具備強大低速牽引調車能力；但在<b>營運正線高架段</b>面對長坡度、整列輕軌約 40 餘噸自重與軔機聯控安全規範時，實務上以載運技師與機具上線搶修為主，線上故障列車多改由另一列輕軌連掛救援。</li>
+        <li><b>情感收尾設計</b>：把硬核工業廠房的終點收在幾米「第三棵樹」點燈儀式，前後呼應紅樹林站開場的帽子樹，是極高明的導覽敘事閉環，非常值得作為日後帶團設計「頭尾呼應」的示範教材。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- STOP 09 -->
+  <section class="station" id="s09">
+    <div class="st-head">
+      <span class="st-num">站點 09</span>
+      <span class="st-time">52:31 – 63:22</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=2g9z5tNSQWY&t=3151s" target="_blank" rel="noopener">▶ 52:31 觀看影片</a>
+      <span class="st-tag">車站與專列</span>
+      <span class="st-tag riv">幾米公共藝術</span>
+    </div>
+    <h3>步出機廠與藍海線彩蛋返程：V11 崁頂站登車、V09 轉乘藍海線與藍海橋展望</h3>
+    <div class="prose">
+      <p>52:31 機廠導覽圓滿落幕，眾人歸還識別證掛牌（工作人員不忘溫馨提醒：「活動贈送的一日票在袋子裡喔！」），沿行政大樓旁人行便道步行約 3 分鐘即可抵達緊鄰的 <b>V11 崁頂站</b>。路旁草地上，幾米《閉上眼睛一下下》的小女孩正仰躺望著藍天，恰好為這趟充滿童心的軌道探險送行。</p>
+      <p>影片最後 9 分鐘送上一份超棒的返程彩蛋：攝影者直接活用附贈的淡海輕軌一日票，從 V11 崁頂站搭至 <b>V09 濱海沙崙站</b>，無縫轉乘<b>藍海線</b>往淡水漁人碼頭方向！伴隨著國、英、台、客四語溫柔播報，列車依序駛過 V28 台北海洋大學站、跨越公司田溪出海口的白色斜張<b>「藍海橋」</b>與 V27 沙崙站，最後再搭上往紅樹林方向列車，為這趟 63 分鐘的淡海輕軌深度巡禮畫下完美句點。</p>
+    </div>
+    <div class="diptych">
+      <figure class="fig">
+        <button type="button" data-ph><img src="images/shot_36_54m00s.jpg" alt="V11崁頂站旁草地幾米小女孩雕塑"></button>
+        <figcaption><b>54:00・V11 崁頂站幾米小女孩</b>：從機廠步行至崁頂站僅需 3 分鐘，可順遊綠山線終點站雕塑。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button type="button" data-ph><img src="images/shot_37_60m30s.jpg" alt="藍海線列車前方展望跨越白色斜張藍海橋"></button>
+        <figcaption><b>60:30・藍海橋前方展望</b>：善用附贈一日票於 V09 濱海沙崙站轉乘藍海線，順遊漁人碼頭與公司田溪口景觀。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">走讀補註與點評｜站點 09</div>
+      <ul>
+        <li><b>一日票延伸帶團建議</b>：上午場「Open淡海機廠」約於中午 12:00 結束，最適合銜接「V11 崁頂 → V09 濱海沙崙轉藍海線 → V26 淡水漁人碼頭」半日延伸走讀，順道探訪<b>清法戰爭滬尾古戰場城岸遺跡</b>（位於 V28 台北海洋大學～V27 沙崙之間，藍海橋即為保護古戰場遺址而採跨河設計）與漁人碼頭午餐！</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FINAL ASSESSMENT & ERRATA TABLE -->
+  <section class="review-sec" id="review">
+    <div class="sec-head">
+      <h2>走讀總評與口述內容核對表</h2>
+      <p>供日後規劃「淡海輕軌與機廠工業走讀」備課與勘誤參考</p>
+    </div>
+    <div class="review-grid">
+      <div class="rev-card">
+        <h3>1. 敘事結構與體驗層次</h3>
+        <p>從 V01 紅樹林站破題「機廠 vs. 機場」開始，依序遞進為「專列直入管制區 → 車內洗車加砂 → 夢想教室中場緩衝 → 戴安全帽深入五級工場 → 第三棵樹點燈閉環」，動靜交替流暢，是極高水準的軌道科普走讀典範。</p>
+      </div>
+      <div class="rev-card">
+        <h3>2. 雙軌講者互補優勢</h3>
+        <p>前半段由旅學堂／導覽老師掌握交通路權、幾米故事與親子節奏；後半段由新北捷運第一線維修人員以「珍奶吸管、蛤蜊砂、三千萬零次」等生活化金句破除工程術語門檻，專業度與親和力兼備。</p>
+      </div>
+      <div class="rev-card">
+        <h3>3. 帶團備課必補核心</h3>
+        <p>現場口述因考量親子受眾省略部分年份規格，且 38:22 誤將德國 Voith 歸為高雄輕軌廠商。日後帶團前可善用下表補齊「行武者號國車國造規格、5.38 公頃五級廠、藍海橋與清法戰爭遺址」三大加分亮點。</p>
+      </div>
+    </div>
+
+    <div class="errata-wrap">
+      <table class="errata-tbl">
+        <thead>
+          <tr>
+            <th>站點／主題</th>
+            <th>影片現場口述或自動字幕常見誤植</th>
+            <th>文史工程考證補註與正名</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>01・前 13 分鐘遺漏</td>
+            <td>本機原自動字幕（.srt）自 13:38 才開始，完全漏掉紅樹林站集合、幾米帽子樹與 1051 專列登車。</td>
+            <td>本筆記已依 4K 原片 7 段音訊完整補聽還原 <b>00:00–13:38</b> 全段，補齊「機廠 vs. 機場」、無人車站、15 列車編碼與 <b>2025 雙北世壯運</b>彩繪車實景。</td>
+          </tr>
+          <tr>
+            <td>01・列車編號 1051</td>
+            <td>口述「淡海輕軌共 15 列車、我們坐第五號列車」，未細說四碼編號邏輯。</td>
+            <td>第一期 15 列<b>行武者號</b>編號 101～115，末碼 1～5 表 5 節車廂；<b>1051</b> 即第 05 列車第 1 節駕駛車廂，總長 34.45 公尺、載客 265 人。</td>
+          </tr>
+          <tr>
+            <td>03・小藍與洗車廠</td>
+            <td>自動字幕將「小藍列車」「洗澎澎」「駐車廠」誤植為「小蘭／小燃烈車」「洗口袍」「路車場／停套車」。</td>
+            <td>正名為<b>「小藍（行武者號）」</b>、<b>「自動洗車廠」</b>與<b>「駐車廠（Stabling Yard）」</b>；另加砂口設於具動力轉向架的第 1、5 節（軸式 <code>Bo'+0'+2'+0'+Bo'</code>）。</td>
+          </tr>
+          <tr>
+            <td>04・道碴與蝴蝶扣</td>
+            <td>自動字幕誤植為「稻渣」「蝴蝶套／蝴蝶頭」，口述未提及扣件專業名稱與駐車廠容量。</td>
+            <td>正名為<b>「道碴（Ballast）」</b>與<b>「彈性扣件（如 Pandrol 系統，俗稱蝴蝶扣）」</b>；淡海機廠佔地 <b>5.38 公頃</b>，駐車廠最多可停駐 <b>16 列車</b>。</td>
+          </tr>
+          <tr>
+            <td>05・三環六線現況</td>
+            <td>口述「三環已建立好，六線目前成立兩線、四條還在計畫中」。</td>
+            <td>截至 2025 年 5 月，六線中<b>淡海輕軌、安坑輕軌</b>已通車，其餘汐東線、五泰、深坑、八里輕軌正處施工或核定推進階段，三環亦隨三鶯線與萬大線推進逐步閉合。</td>
+          </tr>
+          <tr>
+            <td>06・高雄輕軌 vs. Voith</td>
+            <td>38:22 口述「高雄輕軌是台灣第一台，全部進口的，是德國一家叫福伊特（Voith）……」。</td>
+            <td><b>重要勘誤：</b>高雄輕軌一階為西班牙 <b>CAF</b>、二階為法國 <b>Alstom</b>；與<b>德國福伊特（Voith）</b>技術合作、由<b>台灣車輛（TRSC）</b>實踐「國車國造」的是<b>淡海輕軌行武者號</b>。</td>
+          </tr>
+          <tr>
+            <td>06・集電弓與鋼輪</td>
+            <td>自動字幕將「集電弓」「轉向架」「儲能裝置」誤植為「極電工／起電空」「轉向下」「廚人裝置」。</td>
+            <td>正名為<b>「集電弓（Pantograph）」</b>（F126 工場維修）、<b>「動力轉向架（Motor Bogie）」</b>與車頂<b>「儲能裝置（電池／超級電容）」</b>。</td>
+          </tr>
+          <tr>
+            <td>07・座位高低秘密</td>
+            <td>42:45 職人賣關子「下次搭輕軌就能告訴朋友座位為何那麼高」，未在片中明講。</td>
+            <td>行武者號為 100% 低底盤（走道平坦），但第 1、3、5 節車廂下方須容納轉向架與輪拱，故轉向架上方規劃為較高座位，第 2、4 節則較低平。</td>
+          </tr>
+          <tr>
+            <td>08・賓士救援車拖曳</td>
+            <td>48:35 稱「拖不動只能當高架救援車」，50:21 另稱廠內由拖動車把列車拖進無架空線維修廠。</td>
+            <td><b>情境區分：</b>賓士 <b>Unimog</b> 軌陸兩用車在平地機廠具調車拖曳能力，但於營運正線高架段受限坡度與軔機規範，主要載人載具搶修，線上拖救多由另列輕軌連掛執行。</td>
+          </tr>
+          <tr>
+            <td>09・藍海橋與古戰場</td>
+            <td>片尾持一日票轉乘藍海線經藍海橋與沙崙，純為實景收錄無旁白解說。</td>
+            <td>白色斜張<b>「藍海橋」</b>跨越公司田溪出海口，當年為避開並保護 1884 年<b>清法戰爭滬尾古戰場城岸遺跡</b>而改採高架跨河設計，極適合延伸帶團。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span>根據《2025.5.17 Open淡海機廠-走進輕軌的秘密 新北捷運 淡海輕軌 淡海機廠參觀導覽》（63:22）完整聽打改寫之走讀筆記與文史點評</span>
+  <span><a href="../danhai-lrt-depot-archive/index.html">切換至：9 站完整逐字檢索資料庫 →</a>　｜　<a href="#top">回到頁首 ↑</a></span>
+</footer>
+
+<div id="lb" role="dialog" aria-modal="true" aria-label="照片放大檢視">
+  <img id="lbi" alt="">
+  <div class="bar">
+    <button id="lbp" aria-label="上一張">‹</button>
+    <span id="lbc"></span>
+    <button id="lbn" aria-label="下一張">›</button>
+    <button id="lbx" aria-label="關閉">✕</button>
+  </div>
+</div>
+
+<script>
+{
+  const root = document.documentElement;
+  const themeBtn = document.getElementById('themeBtn');
+  themeBtn.addEventListener('click', () => {
+    const cur = root.getAttribute('data-theme');
+    const next = cur === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+  });
+
+  const btns = [...document.querySelectorAll('main button[data-ph]')];
+  const items = btns.map((b, idx) => {
+    const img = b.querySelector('img');
+    const fig = b.closest('figure');
+    const cap = fig ? fig.querySelector('figcaption').textContent : img.alt;
+    b.dataset.idx = idx;
+    return { src: img.getAttribute('src'), alt: img.alt, cap };
+  });
+  const lb = document.getElementById('lb'), im = document.getElementById('lbi'), cp = document.getElementById('lbc');
+  let cur = 0;
+  const show = i => {
+    cur = (i + items.length) % items.length;
+    const x = items[cur];
+    im.src = x.src;
+    im.alt = x.alt;
+    cp.textContent = `${x.cap}　（${cur + 1}/${items.length}）`;
+  };
+  document.body.addEventListener('click', e => {
+    const b = e.target.closest('button[data-ph]');
+    if (b) { show(+b.dataset.idx); lb.classList.add('on'); document.getElementById('lbx').focus(); }
+  });
+  document.getElementById('lbp').onclick = () => show(cur - 1);
+  document.getElementById('lbn').onclick = () => show(cur + 1);
+  const close = () => lb.classList.remove('on');
+  document.getElementById('lbx').onclick = close;
+  lb.addEventListener('click', e => { if (e.target === lb) close(); });
+  document.addEventListener('keydown', e => {
+    if (!lb.classList.contains('on')) return;
+    if (e.key === 'Escape') close();
+    if (e.key === 'ArrowLeft') show(cur - 1);
+    if (e.key === 'ArrowRight') show(cur + 1);
+  });
+}
+</script>
+<script src="../../assets/site-data.js"></script>
+<script src="../../assets/site-nav.js"></script>
+</body>
+</html>
