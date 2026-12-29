@@ -20,6 +20,38 @@ window.SITE_CONFIG = {
 
 window.SITE_SERIES = [
   {
+    id: "takao-north-signal-box",
+    cat: "infra",
+    d: "2023-09-02",
+    wd: "六",
+    title: "解鎖百年高雄港站北號誌樓：搭乘 3CK2109 守車、古庭維館長拆解機械連鎖盤與實境調車展演",
+    short: "舊打狗驛北號誌樓導覽與調車展演",
+    org: "舊打狗驛故事館・古庭維館長（台灣交通文化資產保存學會）",
+    meta: "全片 51:39・4K 活動列車＋機械連鎖盤拆解＋走廊實境調車",
+    thumb: "thumbs/takao-north-signal-box.jpg",
+    summary: "2023 年 9 月 2 日 L02、L03 柴油機車與 P35H22019 煤斗車產權捐贈典禮實錄：從舊打狗驛貨運月台登上 3CK2109 守車動態運轉，穿過 DT609 與草地股道直抵浴火重生的高雄港站北號誌樓，聽古庭維館長取出實體金屬卡榫「犯規破解」百年連鎖盤、看俞秋苓會長與退休老站長接力扳通最長「33 號出發號誌」，再到二樓木走廊直擊淨空驚魂、機械轉轍連動與高雄輕軌跨世紀同框。",
+    versions: [
+      {
+        k: "takao-north-signal-box",
+        type: "narrative",
+        badge: "敘事筆記版",
+        title: "9 章節敘事筆記與文史點評",
+        desc: "以親身走讀筆調串聯 9 章節，附每站機械聯鎖補註、10 項口述與字幕核對勘誤（含沙古斯比福瑪系統、60/90/30 秒規章與 2024 哈瑪星號進度）及帶團建議。",
+        n: 9,
+        p: 28
+      },
+      {
+        k: "takao-north-signal-box-archive",
+        type: "archive",
+        badge: "逐字資料庫",
+        title: "9 站完整逐字檢索資料庫",
+        desc: "依 4K 原片音訊完整聽打精校 9 站古庭維館長導覽、無線電通聯與現場對話，收錄 36 張高畫質實景截圖與 YouTube 秒數直連。",
+        n: 9,
+        p: 36
+      }
+    ]
+  },
+  {
     id: "taichung-rail-underpass",
     cat: "infra",
     d: "2014-11-30",

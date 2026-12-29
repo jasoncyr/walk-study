@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-walk-key="takao-north-signal-box" data-root-path="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>解鎖百年高雄港站北號誌樓：搭乘 3CK2109 守車、古庭維館長拆解機械連鎖盤與實境調車走讀筆記</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;800&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* walk-study 原創走讀筆記版型：普魯士藍圖 × 訊號磚紅 */
+:root{
+  color-scheme:light dark;
+  --bg:light-dark(#f4f6f9,#0f151d);
+  --paper:light-dark(#ffffff,#17202b);
+  --panel:light-dark(#e9eef5,#202c3b);
+  --ink:light-dark(#1a2433,#e5ecf4);
+  --mute:light-dark(#58667a,#94a3b8);
+  --accent:light-dark(#c84b31,#e87a61);
+  --rail:light-dark(#1b365d,#7aa7e0);
+  --amber:light-dark(#1b365d,#7aa7e0);
+  --tint-rail:light-dark(#e8eef6,#1b2a3d);
+  --tint-amber:light-dark(#eef3fa,#182436);
+  --tint-red:light-dark(#faeae6,#2d1d19);
+  --line:light-dark(#dce2ec,#263344);
+}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.85 "Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:"Noto Sans TC",sans-serif;font-weight:900;text-wrap:balance;margin:0}
+a{color:var(--rail)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+p b,p strong,li b,li strong,.prose b,.prose strong,.clip b,.compare-col b,.fact-box b,.note-card b{color:var(--rail);font-weight:700}
+
+/* Top Switcher Bar */
+.top-bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:10px max(4vw,18px);background:var(--paper);color:var(--ink);font-size:13.5px;border-bottom:1px solid var(--line)}
+.top-bar .brand{font-weight:800;letter-spacing:.02em;color:var(--rail);text-decoration:none}
+.top-bar .nav-pills{margin-left:auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.top-bar .pill{display:inline-flex;align-items:center;gap:5px;padding:4px 12px;border-radius:6px;font-size:13px;text-decoration:none;color:var(--mute);border:1px solid var(--line);transition:all .15s;background:var(--bg);cursor:pointer;font-family:inherit}
+.top-bar .pill:hover{border-color:var(--rail);color:var(--rail)}
+.top-bar .pill.active{background:var(--rail);border-color:var(--rail);color:#fff;font-weight:700}
+
+/* Hero */
+.hero{background:#12233b;color:#f4f7fb}
+.hero .ph{position:relative;height:clamp(280px,46vh,460px);overflow:hidden}
+.hero .ph img{width:100%;height:100%;object-fit:cover;object-position:center 48%;display:block}
+.hero .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,35,59,.22) 10%,rgba(18,35,59,.92) 95%)}
+.hero .tx{position:absolute;left:max(4vw,18px);right:max(4vw,18px);bottom:28px;z-index:1;max-width:1080px;margin:0 auto}
+.hero .kick{font-size:13px;letter-spacing:.08em;color:#f5b7a8;margin:0 0 8px;font-weight:700}
+.hero h1{font-size:clamp(26px,4.5vw,44px);line-height:1.18;font-weight:900}
+.hero p{margin:.55em 0 0;font-size:16px;max-width:68ch;opacity:.92}
+.meta{display:flex;flex-wrap:wrap;gap:8px 22px;padding:14px max(4vw,18px);font-size:13.5px;background:#1b365d;color:#e5eef9;border-bottom:3px solid var(--accent)}
+.meta span{display:inline-flex;flex-wrap:wrap;gap:5px}
+.meta b{color:#fff;font-weight:700}
+.meta a{color:#ffd0c2;text-decoration:underline;text-underline-offset:3px}
+
+/* Wrap */
+.wrap{max-width:1120px;margin:0 auto;padding:0 max(4vw,18px)}
+
+/* Opening Intro */
+.intro-band{padding:30px 0 24px;border-bottom:1px solid var(--line)}
+.intro-band p{margin:0 0 1em;font-size:16.5px;line-height:1.86;max-width:78ch}
+.intro-band p:last-child{margin-bottom:0}
+
+/* Section Headings */
+.sec-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 20px;margin-bottom:18px}
+.sec-head h2{font-size:clamp(22px,3vw,29px)}
+.sec-head p{margin:0;color:var(--mute);font-size:15px}
+
+/* Fleeting Clippings */
+.fleeting{padding:34px 0 26px;border-bottom:1px solid var(--line)}
+.clip-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.clip{background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--amber);border-radius:10px;padding:18px 18px 16px}
+.clip.r{border-top-color:var(--accent)}
+.clip.g{border-top-color:var(--rail)}
+.clip-tag{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.08em;padding:2px 8px;border-radius:4px;background:var(--tint-amber);color:var(--amber);margin-bottom:8px}
+.clip.r .clip-tag{background:var(--tint-red);color:var(--accent)}
+.clip.g .clip-tag{background:var(--tint-rail);color:var(--rail)}
+.clip h3{font-size:18px;line-height:1.38;margin-bottom:8px}
+.clip p{margin:0;font-size:14.5px;line-height:1.74;color:var(--mute)}
+
+/* Route Comparison */
+.route-cmp{padding:32px 0 22px}
+.cmp-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.compare-col{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 22px}
+.compare-col.actual{border-left:5px solid var(--accent)}
+.compare-col.planned{border-left:5px solid var(--rail)}
+.compare-col h3{font-size:18px;margin-bottom:10px;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.compare-col h3 small{font:700 12px "Noto Sans TC",sans-serif;color:var(--mute)}
+.route-flow{display:flex;flex-wrap:wrap;gap:6px 8px;margin-top:8px}
+.rf-node{font-size:13.5px;padding:4px 10px;border-radius:6px;background:var(--bg);border:1px solid var(--line)}
+.rf-node.hit{border-color:var(--accent);font-weight:500}
+.rf-node.rail{border-color:var(--rail);font-weight:500}
+.cmp-note{margin:12px 0 0;font-size:14px;color:var(--mute);line-height:1.68}
+
+/* Sticky Rail Nav */
+.rail-nav{position:sticky;top:8px;z-index:10;margin:14px 0 28px;padding:10px 14px;background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(8px);border:1px solid var(--line);border-left:4px solid var(--rail);border-radius:10px;box-shadow:0 8px 20px rgba(0,0,0,.06);display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.rn-lbl{font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--rail);margin-right:4px}
+.rail-nav a{display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);text-decoration:none;font-size:13px;transition:border-color .15s}
+.rail-nav a:hover{border-color:var(--accent)}
+.rail-nav a span{color:var(--accent);font-weight:700;font-size:12px}
+
+/* Figures */
+.fig{margin:0}
+.fig button{all:unset;cursor:pointer;display:block;width:100%;border-radius:8px;overflow:hidden;background:var(--panel);box-shadow:0 6px 20px rgba(0,0,0,.07)}
+.fig img{width:100%;display:block;object-fit:cover;transition:transform .35s ease}
+.fig button:hover img{transform:scale(1.02)}
+.fig figcaption{margin-top:8px;font-size:13.8px;line-height:1.62;color:var(--mute)}
+.fig figcaption b{color:var(--ink);font-weight:700}
+
+/* Station Modules */
+.station{padding:38px 0;border-bottom:1px solid var(--line)}
+.st-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-bottom:14px}
+.st-num{font-family:"Noto Serif TC",serif;font-weight:800;font-size:14px;padding:2px 10px;border-radius:4px;background:var(--ink);color:var(--bg)}
+.st-time{font-size:13.5px;font-weight:700;color:var(--rail)}
+.st-yt{font-size:12px;font-weight:700;padding:2px 9px;border-radius:999px;background:var(--tint-red);color:var(--accent);text-decoration:none;border:1px solid rgba(155,54,34,.22)}
+.st-yt:hover{background:var(--accent);color:#fff}
+.st-tag{font-size:12px;font-weight:700;padding:2px 8px;border-radius:4px;background:var(--tint-red);color:var(--accent)}
+.st-tag.riv{background:var(--tint-rail);color:var(--rail)}
+.st-tag.amb{background:var(--tint-amber);color:var(--amber)}
+.station h3{font-size:clamp(22px,2.9vw,29px);line-height:1.3;margin-bottom:14px}
+.prose p{margin:.78em 0}
+
+/* Layout Variants */
+.split-lr{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:start}
+.split-rl{display:grid;grid-template-columns:.95fr 1.05fr;gap:30px;align-items:start}
+.split-lr .fig img,.split-rl .fig img{aspect-ratio:16/10}
+
+.pano-fig{margin:18px 0 20px}
+.pano-fig img{aspect-ratio:16/9;max-height:520px;object-fit:cover}
+
+.tri-notes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:16px}
+.note-card{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:15px 16px}
+.note-card h4{font-size:16.5px;color:var(--rail);margin-bottom:6px}
+.note-card p{margin:0;font-size:14.5px;line-height:1.72}
+
+.diptych{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px}
+.diptych .fig img{aspect-ratio:16/9}
+.triptych{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:20px}
+.triptych .fig img{aspect-ratio:16/9}
+
+.era-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:18px 0}
+.era-card{background:var(--paper);border:1px solid var(--line);border-bottom:4px solid var(--accent);border-radius:8px;padding:14px 15px}
+.era-card.g{border-bottom-color:var(--rail)}
+.era-card span{font-size:11.5px;font-weight:700;letter-spacing:.08em;color:var(--accent)}
+.era-card.g span{color:var(--rail)}
+.era-card h4{font-size:16.5px;margin:3px 0 6px}
+.era-card p{margin:0;font-size:13.8px;line-height:1.66;color:var(--mute)}
+
+/* Quote Ribbon */
+.quote-box{margin:18px 0;padding:15px 20px;background:var(--paper);border-left:4px solid var(--rail);border-radius:0 10px 10px 0;font-size:15.2px;color:var(--ink)}
+.quote-box cite{display:block;margin-top:6px;font-style:normal;font-size:13px;color:var(--mute)}
+
+/* Fact Check / Supplement & Commentary Callout */
+.fact-box{margin-top:20px;padding:16px 20px;background:var(--tint-amber);border-left:4px solid var(--amber);border-radius:0 10px 10px 0;font-size:14.8px;line-height:1.76}
+.fact-box .fb-head{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;letter-spacing:.08em;color:var(--amber);margin-bottom:6px}
+.fact-box p{margin:4px 0}
+.fact-box ul{margin:6px 0 0;padding-left:1.25em}
+.fact-box li{margin:5px 0}
+
+/* Final Assessment & Supplement Table */
+.review-sec{margin:40px 0 24px;padding:28px;background:var(--paper);border:1px solid var(--line);border-top:5px solid var(--accent);border-radius:12px}
+.review-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:18px 0 24px}
+.rev-card{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:16px}
+.rev-card h3{font-size:17px;color:var(--accent);margin-bottom:7px}
+.rev-card p{margin:0;font-size:14.5px;line-height:1.72}
+
+.errata-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--bg)}
+.errata-tbl{width:100%;border-collapse:collapse;font-size:14px;line-height:1.68;min-width:680px}
+.errata-tbl th{background:var(--panel);text-align:left;padding:10px 14px;font-family:"Noto Serif TC",serif;font-size:14.5px;border-bottom:2px solid var(--line)}
+.errata-tbl td{padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+.errata-tbl tr:last-child td{border-bottom:none}
+.errata-tbl td:first-child{font-weight:700;color:var(--rail);white-space:nowrap}
+.errata-tbl td:nth-child(2){color:var(--mute)}
+.errata-tbl td:nth-child(3) b{color:var(--accent)}
+
+footer{max-width:1120px;margin:20px auto 36px;padding:18px max(4vw,18px) 10px;border-top:1px solid var(--line);color:var(--mute);font-size:14px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 18px}
+
+/* Lightbox */
+#lb{position:fixed;inset:0;z-index:40;background:rgba(12,10,8,.94);display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px}
+#lb.on{display:flex}
+#lb img{max-width:100%;max-height:calc(100vh - 110px);object-fit:contain;border-radius:6px}
+#lb .bar{display:flex;gap:12px;align-items:center;color:#eee;margin-top:12px;font-size:15px;max-width:920px;text-align:center}
+#lb button{min-width:44px;min-height:44px;border-radius:22px;border:1px solid #555;background:#222;color:#fff;font-size:18px;cursor:pointer;flex:none}
+#lb button:hover{background:#333}
+
+@media(max-width:880px){
+  .clip-grid,.cmp-grid,.split-lr,.split-rl,.tri-notes,.diptych,.triptych,.era-grid,.review-grid{grid-template-columns:1fr;gap:18px}
+}
+@media print{
+  .top-bar,.rail-nav,#lb,.st-yt{display:none!important}
+  body{background:#fff;color:#111}
+  .station{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<nav class="top-bar" aria-label="頁面切換">
+  <a class="brand" href="index.html">舊打狗驛北號誌樓・走讀筆記</a>
+  <div class="nav-pills">
+    <a class="pill" href="../takao-north-signal-box-archive/index.html">檢索版・9 站完整逐字資料庫</a>
+    <a class="pill active" href="index.html" aria-current="page">敘事版・走讀筆記與文史點評</a>
+    <button class="pill" id="themeBtn" type="button" title="切換淺色／深色閱讀模式">☀／☾ 主題</button>
+    <button class="pill" type="button" onclick="window.print()">列印筆記</button>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="ph">
+    <img src="images/shot_10_08m35s.jpg" alt="一樓磚造、二樓淺綠木造的高雄港站北號誌樓全景">
+    <div class="tx">
+      <p class="kick">高雄哈瑪星鐵道走讀筆記｜2023/09/02 活動實錄 51:39・古庭維館長領路</p>
+      <h1>解鎖百年高雄港站北號誌樓：搭乘 3CK2109 守車、拆解機械連鎖盤與實境調車</h1>
+      <p>2023 年 9 月 2 日，舊打狗驛故事館迎來 L02、L03 柴油機車與 P35H22019 煤斗車的世代產權交接。跟著活動列車坐上二軸 3CK2109 守車穿越哈瑪星草地股道，登上歷經浴火重生的北號誌樓，聽古庭維館長拆解 19 世紀英國式機械連鎖盤、看俞秋苓會長與退休老站長接力扳通最長「33 號出發號誌」，再到二樓木走廊直擊機械道岔連動與高雄輕軌的跨世紀同框。</p>
+    </div>
+  </div>
+</header>
+
+<div class="meta">
+  <span><b>原片連結</b> <a href="https://www.youtube.com/watch?v=wWy4-99xoa8" target="_blank" rel="noopener">舊打狗驛故事館 L02、L03 柴油機車暨 P35H22019 煤斗車捐贈典禮活動列車・北號誌樓導覽與調車展演</a>（51:39）</span>
+  <span><b>導覽主講</b> 舊打狗驛故事館・古庭維館長（台灣交通文化資產保存學會理事長）</span>
+  <span><b>活動日期</b> 2023 年 9 月 2 日（六）</span>
+  <span><b>走讀動線</b> 舊打狗驛貨運月台（L02、3CK2109、P35H22019） → 守車動態運轉穿越股道（DT609、LED 燈條） → 高雄港站北號誌樓一樓曲軸模型 → 二樓機械電氣式連鎖盤導覽與卡榫拆解 → 33 號出發號誌全員接力扳轉 → 復刻純銅電鎖踏板與上發條解鎖器 → 二樓木走廊實境調車展演（15/16/26/27 號連動、高雄輕軌同框） → 天空雲台與 3CK2109 守車返程歸站</span>
+</div>
+
+<main class="wrap">
+  <section class="intro-band">
+    <p>在臺灣鐵道保存史上，把老火車漆亮後擺在公園裡當「靜態標本」並不稀奇，但要把整套 <b>19 世紀英國「沙古斯比・福瑪型（Saxby &amp; Farmer）」機械聯鎖系統</b>原地修到能真的拉動戶外鐵管、切換道岔，再讓老調車機拉著守車從二樓陽台正下方轟隆隆開過去——全臺灣只有<b>高雄港站北號誌樓（舊打狗驛故事館／哈瑪星鐵道文化園區）</b>做到了。</p>
+    <p>2023 年 9 月 2 日這天，原屬台電林口線、2014 年轉交中華民國鐵道文化協會保存的 <b>L02、L03 柴油機車</b>與 <b>P35H22019 煤斗車</b>，正式舉行產權捐贈移轉典禮，交棒給接手營運的台灣交通文化資產保存學會。這支長達 51 分 39 秒的 4K 現場實錄，不只完整保留了<b>古庭維館長</b>深入淺出、幽默滿點的北號誌樓機械原理課，更捕捉到中華民國鐵道文化協會<b>俞秋苓會長</b>、高雄港站<b>退休老站長</b>同台接力扳動閘柄的動人時刻，以及走廊調車展演時的「淨空驚魂」與返程「降旗號角」彩蛋。以下透過九個章節，帶你重溫這場硬派又溫暖的鐵道實境課，並補齊每站文史考證與日後帶團備課要點。</p>
+  </section>
+
+  <!-- THREE UNFORGETTABLE MOMENTS -->
+  <section class="fleeting" id="fleeting">
+    <div class="sec-head">
+      <h2>全片 51 分鐘，最令人難忘的三個現場瞬間</h2>
+      <p>從實體卡榫的機械美學，到老站長出手解卡的世代傳承</p>
+    </div>
+    <div class="clip-grid">
+      <article class="clip r">
+        <span class="clip-tag">機械解密 · 拆蓋「犯規」破防</span>
+        <h3>拿出一塊斜口鐵塊，就「破解」了百年防呆系統</h3>
+        <p>當 18 號閘柄鎖死 20 號時，古庭維館長直接從「烤肉架」連鎖盤裡抽出一塊帶著平口與斜口的實體金屬<b>卡榫</b>，笑著示範「犯規一下」——少了這塊小鐵片，原本紋風不動的 20 號瞬間就能扳動！純物理的精密邏輯，比看十張圖解都更令人拍案叫絕。</p>
+      </article>
+      <article class="clip g">
+        <span class="clip-tag">世代傳承 · 老站長親手解卡</span>
+        <h3>全場最沉重的 14 號閘柄，老站長一出手就到位</h3>
+        <p>接力扳通最長「33 號出發號誌」進路時，輪到實際連通戶外、最為沉重卡頓的 <b>14 號閘柄</b>。退休老站長親自上陣，熟練使出「前後搖拉」的老職人絕活，清脆一聲鎖入定位，還以台語笑補「愈遠愈歹搝（越遠越難拉）」，讓原本緊張的古館長與全場響起熱烈掌聲。</p>
+      </article>
+      <article class="clip">
+        <span class="clip-tag">安全實戰 · 走廊淨空驚魂</span>
+        <h3>「桌子在淨空裡面！」最真實的鐵道安全課</h3>
+        <p>二樓木走廊正準備迎接臺鐵局徽橘色貨車移動機進場，眼尖的觀眾突然驚呼軌道旁一張折疊桌侵入列車<b>淨空</b>，現場立刻喊停、地面人員火速將桌子立起撤離。這段沒有彩排的插曲，完美示範了動態鐵道營運對「淨空零容忍」的最高原則。</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ROUTE COMPARISON -->
+  <section class="route-cmp" id="route-cmp">
+    <div class="sec-head">
+      <h2>昔日貨運心臟 vs. 今日帶團實走動線對照</h2>
+      <p>從 1900 年縱貫線起點大調車場，到今日結合輕軌與動態「濱線啟程」的遺產鐵道</p>
+    </div>
+    <div class="cmp-grid">
+      <div class="compare-col planned">
+        <h3>昔日高雄港站（打狗驛）營運脈絡 <small>1900–2008 百年海陸樞紐</small></h3>
+        <div class="route-flow">
+          <span class="rf-node rail">1900 縱貫線南端起點「打狗驛」</span>
+          <span class="rf-node rail">海陸聯運 38 股道巨型貨運站場</span>
+          <span class="rf-node rail">苓雅寮線／臨港線／鼓山縱貫線匯流</span>
+          <span class="rf-node rail">北號誌樓機械電氣式聯鎖集中控管</span>
+          <span class="rf-node rail">2008 廢站停駛・2010 登錄歷史建築</span>
+        </div>
+        <p class="cmp-note">高雄港站曾是全臺規模數一數二的貨運編組樞紐，東接苓雅寮與臨港線碼頭、西通縱貫線往基隆，北號誌樓正是守護這座龐大股道網不致擠軌相撞的「機械大腦」。</p>
+      </div>
+      <div class="compare-col actual">
+        <h3>今日實地帶團建議動線 <small>2023 實錄＋現行園區開放參考</small></h3>
+        <div class="route-flow">
+          <span class="rf-node hit">捷運西子灣／輕軌 C14 哈瑪星站集合</span>
+          <span class="rf-node hit">舊打狗驛故事館與貨運月台（DT609／L02）</span>
+          <span class="rf-node hit">草地股道步道＋「哈瑪星號」觀光列車體驗</span>
+          <span class="rf-node hit">北號誌樓一樓曲軸展區與二樓連鎖盤導覽</span>
+          <span class="rf-node hit">二樓木走廊俯瞰股道＋天空雲台全景收尾</span>
+        </div>
+        <p class="cmp-note">一般散客與走讀團體平時可免費步行穿越草地股道，搭配預約北號誌樓定時導覽及假日「哈瑪星號（濱線啟程）」動態觀光列車，一次串聯靜態展示與動態乘車體驗。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- STICKY RAIL NAV -->
+  <nav class="rail-nav" aria-label="章節快速導覽">
+    <span class="rn-lbl">章節跳轉</span>
+    <a href="#st01"><span>01</span>貨運月台與守車</a>
+    <a href="#st02"><span>02</span>守車動態運轉</a>
+    <a href="#st03"><span>03</span>北號誌樓開場</a>
+    <a href="#st04"><span>04</span>閘柄與連鎖盤</a>
+    <a href="#st05"><span>05</span>實體卡榫破解</a>
+    <a href="#st06"><span>06</span>33號最長進路</a>
+    <a href="#st07"><span>07</span>銅踏板與解鎖器</a>
+    <a href="#st08"><span>08</span>走廊調車展演</a>
+    <a href="#st09"><span>09</span>天空雲台與返程</a>
+    <a href="#review"><span>總評</span>對照表</a>
+  </nav>
+
+  <!-- STATION 01 -->
+  <section class="station" id="st01">
+    <div class="st-head">
+      <span class="st-num">01</span>
+      <span class="st-time">00:00 – 04:45</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=wWy4-99xoa8&t=0s" target="_blank" rel="noopener">▶ YouTube 00:00</a>
+      <span class="st-tag">車輛與動態運轉</span>
+      <span class="st-tag riv">產權交接典禮</span>
+    </div>
+    <h3>舊打狗驛貨運月台：L02（原中油 D-3）、P35H22019 煤斗車與 3CK2109 守車登車</h3>
+    <div class="split-lr">
+      <div class="prose">
+        <p>鏡頭在<b>舊打狗驛故事館</b>熟悉的弧形鋼構貨運月台拉開序幕。2023 年 9 月 2 日這天，月台旁停放著一字排開的典禮主角：駕駛室側面還清晰留著原中油<b>「D-3」</b>編號、車身掛著<b>「L02、L03 柴油機車暨 P35H22019 煤斗車捐贈典禮」</b>布條的橘色 L02 柴油機車，後方緊跟著黑色 <b>3CK2109 守車</b>與灰色 <b>P35H22019 煤斗車</b>。</p>
+        <p>典禮活動列車特別安排貴賓與鐵道迷登上 <b>3CK2109 守車</b>。走進車廂內部，保留了昔日臺鐵貨列隨車長的工作空間：木製格狀置物櫃、靠窗辦公桌與長條木椅。正當大夥兒興奮回味「以前環島列車就是坐這台守車！」時，緊鄰月台的<b>高雄輕軌 C14 哈瑪星站</b>剛好滑進一列水藍色「喵車」彩繪列車，古董調車機與現代輕軌僅隔幾步之遙同框，讓車上鐵道迷忍不住連聲驚呼。發車前，調車志工忙著確認連掛、左右「壓車（押車）」分工與路線淨空，一聲響亮的「扶穩喔！All right！」伴隨鳴笛，活動列車正式啟程。</p>
+      </div>
+      <figure class="fig">
+        <button data-ph><img src="images/shot_01_00m05s.jpg" alt="舊打狗驛貨運月台與 L02 柴油機車、3CK2109 守車與 P35H22019 煤斗車"></button>
+        <figcaption><b>00:05｜貨運月台典禮陣容</b> 右側橘色 L02 柴油機車側身可見原中油「D-3」編號與捐贈典禮布條，後方為 3CK2109 守車與 P35H22019 煤斗車。</figcaption>
+      </figure>
+    </div>
+    <div class="triptych">
+      <figure class="fig">
+        <button data-ph><img src="images/shot_02_01m05s.jpg" alt="3CK2109 守車內部木造空間"></button>
+        <figcaption><b>01:05｜守車內裝開箱</b> 3CK2109 保留原汁原味的木製置物櫃、車長辦公桌與長條椅。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button data-ph><img src="images/shot_03_01m30s.jpg" alt="停靠月台的 3CK2109 守車全貌"></button>
+        <figcaption><b>01:30｜黑色 3CK2109 守車</b> 昔日掛於貨運列車尾端，負責車長勤務與手軔機輔助制動。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button data-ph><img src="images/shot_04_02m35s.jpg" alt="橘色柴油調車機與高雄輕軌彩繪列車同框"></button>
+        <figcaption><b>02:35｜古今雙軌同框</b> 活動列車本務調車機緩緩駛近連掛，左側正好是進站的高雄輕軌彩繪列車。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">📌 走讀補註與帶團點評</div>
+      <ul>
+        <li><b>三輛捐贈主角身世補齊</b>：L02（日立製，前身為中油高雄煉油廠 D-3 調車機）、L03（德國 SCHÖMA 製關節式柴油機車）與 P35H22019（1996 年臺機製自備煤斗車），原皆服役於<b>台電林口發電廠（桃林鐵路）</b>。2012 年底林口線廢線後，2014 年初由台電捐贈予<b>中華民國鐵道文化協會</b>安置於打狗驛；2023 年 9 月 2 日則再由協會（俞秋苓會長代表）正式移轉產權予接手維運的<b>台灣交通文化資產保存學會</b>（古庭維理事長代表）。</li>
+        <li><b>帶團講解亮點</b>：帶團在舊打狗驛月台開場時，可利用「左手邊現代輕軌 C14 站、右手邊百年高雄港站月台」的空間張力，一分鐘建立「1900 年海陸貨運起點 → 2008 停駛 → 輕軌與遺產鐵道共生」的時代縱深。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- STATION 02 -->
+  <section class="station" id="st02">
+    <div class="st-head">
+      <span class="st-num">02</span>
+      <span class="st-time">04:45 – 08:25</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=wWy4-99xoa8&t=285s" target="_blank" rel="noopener">▶ YouTube 04:45</a>
+      <span class="st-tag">車輛與動態運轉</span>
+      <span class="st-tag amb">園區議題</span>
+    </div>
+    <h3>動態運轉啟程：二軸守車彈跳往事、DT609 與軌道「RGB 電競燈條」爭議</h3>
+    <div class="split-rl">
+      <figure class="fig">
+        <button data-ph><img src="images/shot_07_06m05s.jpg" alt="守車端面俯瞰 DT609 蒸汽機車與廣闊草地股道"></button>
+        <figcaption><b>06:05｜守車端面視野</b> 駛離月台經過 DT609 蒸汽機車，眼前展開的是哈瑪星鐵道文化園區最壯闊的扇形股道草地。</figcaption>
+      </figure>
+      <div class="prose">
+        <p>列車緩緩滑離月台，經過停駐一旁的國寶級 <b>DT609 蒸汽機車</b>後，視線豁然開朗。站在 <b>3CK2109 守車</b>開放式端面上，微風拂面、輪緣與鋼軌摩擦發出清脆聲響。車上幾位資深鐵道迷聊起「守車體感」：因為是<b>二軸貨車（僅前後兩根車軸、軸距短）</b>，跑起來特別晃，「以前跑正線過平交道還會彈起來、彈到外面再落回軌道上！」也正因車體小巧，昔日集集線等隧道淨空較窄的支線它都能輕鬆進出。</p>
+        <p>當來賓好奇詢問這段股道未來是否會成為「常態收費動態運轉路線」時，隨車志工謙稱平常是志工前往北號誌樓工作通勤使用，常態營運須待館長揭曉。緊接著大家目光落到軌道兩側裝設的白色條狀物——志工笑稱那是市政府裝的<b>「LED 燈條」</b>，「晚上這邊會變 RGB 電競鐵軌！」乘客打趣問車子壓過會不會弄壞，志工竟幽默回一句<b>「影響到最好！」</b>，引來一陣會心大笑。</p>
+      </div>
+    </div>
+    <div class="diptych">
+      <figure class="fig">
+        <button data-ph><img src="images/shot_06_05m05s.jpg" alt="列車駛離月台經過 DT609"></button>
+        <figcaption><b>05:05｜擦身 DT609</b> 1929 年出廠、素有「貨運蒸汽機車之王」美譽的 DT609 靜置於月台旁股道。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button data-ph><img src="images/shot_08_06m45s.jpg" alt="哈瑪星股道展開與白色 LED 燈條"></button>
+        <figcaption><b>06:45｜股道與 LED 燈條</b> 軌旁可見為夜間光環境設置的白色燈條，引發車上對原真鐵道景觀的熱議。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">📌 走讀補註與帶團點評</div>
+      <ul>
+        <li><b>2024–2026 後續圓夢進度</b>：影片中 2023 年來賓問到的「常態化收費動態運轉路線」，已於 <b>2024 年 11 月底</b>隨高雄市政府與園區推動的<b>「濱線啟程・哈瑪星號」</b>正式成真！現今週末假日皆有固定班次發車，一般遊客無須等特殊典禮就能購票搭乘復古列車穿越股道。</li>
+        <li><b>平衡觀點（LED 燈條之爭）</b>：鐵道文化界與志工偏向追求「原真工業風貌」，認為夜間彩色燈條略顯多餘；但對市府公園管理方而言，哈瑪星鐵道文化園區同時是市民夜間散步與觀光場域，燈光兼具照明安全與打卡吸睛效果。帶團時可拋出這個「文資原真性 vs. 公共公園景觀化」的開放題讓團員思考。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- STATION 03 -->
+  <section class="station" id="st03">
+    <div class="st-head">
+      <span class="st-num">03</span>
+      <span class="st-time">08:25 – 12:35</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=wWy4-99xoa8&t=505s" target="_blank" rel="noopener">▶ YouTube 08:25</a>
+      <span class="st-tag riv">北號誌樓建築</span>
+      <span class="st-tag">機械聯鎖原理</span>
+    </div>
+    <h3>抵達高雄港站北號誌樓：一樓曲軸模型與「機場塔台」導覽開場</h3>
+    <figure class="fig pano-fig">
+      <button data-ph><img src="images/shot_10_08m35s.jpg" alt="高雄港站北號誌樓外觀全景"></button>
+      <figcaption><b>08:35｜高雄港站北號誌樓</b> 一樓磚造承重、二樓淺綠木造大面積開窗以利瞭望全場股道，是標準的工業時代機能主義建築。</figcaption>
+    </figure>
+    <div class="prose">
+      <p>列車停靠在淺綠色木造二樓的<b>高雄港站北號誌樓</b>旁。穿過入口牌匾，一樓展示櫃率先以透明壓克力罩呈現實體<b>「調整曲軸（Adjusting crank）」</b>與鐵管連桿結構，讓還沒上樓的訪客先看懂「二樓拉桿的力量如何轉九十度傳送到戶外鐵軌」。踏上木梯來到二樓，迎面而來的是整排漆著粉藍色的機械閘柄，以及站在最前方的<b>古庭維館長</b>。</p>
+      <p>古館長一開場就拋出最精準的比喻：<b>「號誌樓就像是飛機場的塔台，是一個車站的行控中心。」</b>今天臺鐵全線都能集中到臺北車站四樓行控中心由電腦統一調度，但早期沒有電腦，只能靠機械鐵管與電路，把單一車站的「號誌」與「轉轍器」集中到這棟<b>「機械電氣式號誌樓」</b>。這麼做只為了兩件事：第一是<b>「增加效率」</b>，免得調車工在龐大站場裡疲於奔命跑去現場扳道岔；第二是<b>「增進安全」</b>——集中在一起後就能對它「動手腳」，透過閘柄後方宛如<b>「烤肉架」</b>的<b>「連鎖盤（Interlocking）」</b>，用物理邏輯把所有潛在的撞車風險徹底鎖死。</p>
+    </div>
+    <div class="triptych">
+      <figure class="fig">
+        <button data-ph><img src="images/shot_12_09m30s.jpg" alt="一樓調整曲軸與連桿展示模型"></button>
+        <figcaption><b>09:30｜一樓調整曲軸展示</b> 完整呈現垂直拉動如何透過曲軸轉換為戶外水平推拉。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button data-ph><img src="images/shot_14_10m30s.jpg" alt="古庭維館長於二樓閘柄前開場"></button>
+        <figcaption><b>10:30｜古庭維館長開場</b> 以「機場塔台」破題，讓非鐵道迷也能秒懂號誌樓的運作角色。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button data-ph><img src="images/shot_15_12m00s.jpg" alt="介紹連鎖盤構造"></button>
+        <figcaption><b>12:00｜效率與安全</b> 閘柄只是操作介面，真正的大腦是後方狀似烤肉架的「連鎖盤」。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">📌 走讀補註與帶團點評</div>
+      <ul>
+        <li><b>歷史年份與浴火重生</b>：高雄港站北號誌樓前身為日治時期「高雄駅信號所」，戰後沿用至 2008 年停駛、2010 年登錄為高雄市歷史建築。館內保存的為 19 世紀英國<b>「沙古斯比・福瑪型（Saxby &amp; Farmer）」</b>機械聯鎖裝置。2020 年修復期間不幸遭遇火災（二樓木造受損），經團隊全力搶修後於 <b>2022 年 7 月 30 日</b>重新啟用，成為全臺極罕見「原地、原功能復原」的動態號誌樓。</li>
+        <li><b>帶團動線建議</b>：北號誌樓二樓空間有限且為木地板古蹟，帶團參觀前務必提醒團員先在一樓花 2 分鐘看懂「調整曲軸」，上樓後更能瞬間連結「樓上拉、樓下轉、戶外動」的立體空間感。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- STATION 04 -->
+  <section class="station" id="st04">
+    <div class="st-head">
+      <span class="st-num">04</span>
+      <span class="st-time">12:35 – 16:25</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=wWy4-99xoa8&t=755s" target="_blank" rel="noopener">▶ YouTube 12:35</a>
+      <span class="st-tag">機械聯鎖原理</span>
+      <span class="st-tag riv">路線圖實演</span>
+    </div>
+    <h3>機械閘柄與「烤肉架」連鎖盤：雙階段把手動作與 22 號道岔邏輯</h3>
+    <div class="split-lr">
+      <div class="prose">
+        <p>什麼叫做「連鎖（Interlocking）」？古館長拿大家每天都會遇到的<b>十字路口紅綠燈</b>舉例：我這邊綠燈、對向就必然紅燈，這就是連鎖。套用到鐵路上，共有三種連鎖關係：<b>「轉轍器與轉轍器」</b>、<b>「轉轍器與號誌」</b>、<b>「號誌與號誌」</b>。</p>
+        <p>接著他示範拉動閘柄的「雙階段動作」：必須先把閘柄後方的小把手合起來，此時注意看後方的鐵盤——<b>連鎖盤會先左右移動！</b>這一步其實是在「詢問機械邏輯」：如果沒有卡榫擋住，代表安全無虞，才能把閘柄拉下來；拉到底放開小把手便再次卡緊。抬頭望向天花板，原本懸掛著實體軌道表示面盤，惜於 2020 年火災燒毀，館方改以大型電視螢幕顯示高雄港站路線圖。古館長隨手以 <b>22 號道岔</b>示範：當 22 號開通進路時，相鄰會干擾行車的 <b>19 號</b>與 <b>23 號</b>便會被連鎖盤自動鎖死——「靠嘴巴交代一定會忘記、一定會出錯，靠連鎖盤就能徹底防呆！」</p>
+        <div class="quote-box">
+          「喔，我這馬足緊張的，因為站長佇遮！我細漢的時陣攏是站長佇遮幫阮解說！」
+          <cite>—— 古庭維館長講解到一半發現高雄港站退休老站長就在人群中，脫口而出的台語笑場（16:06）</cite>
+        </div>
+      </div>
+      <div class="prose">
+        <figure class="fig" style="margin-bottom:16px">
+          <button data-ph><img src="images/shot_16_13m35s.jpg" alt="示範合起小把手觀察連鎖盤位移"></button>
+          <figcaption><b>13:35｜雙階段動作</b> 合起小把手的瞬間，後方連鎖盤鐵條會先行左右位移檢查條件。</figcaption>
+        </figure>
+        <figure class="fig">
+          <button data-ph><img src="images/shot_17_15m05s.jpg" alt="電視螢幕顯示高雄港站路線圖"></button>
+          <figcaption><b>15:05｜替代火災原面盤的路線圖</b> 2020 年火災燒毀原始表示盤後，現以電視呈現完整股道與道岔編號。</figcaption>
+        </figure>
+      </div>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">📌 走讀補註與帶團點評</div>
+      <ul>
+        <li><b>專業術語對照</b>：在臺灣鐵道工程文獻中，「連鎖（鎖定）」與「聯鎖」常混用（館內展板即標示為「電氣機械聯鎖裝置」，對應英文 Interlocking）。閘柄操作時「先握小把手即先行鎖定敵對進路」的特性，正是 19 世紀「先動鎖（Preliminary Latch Locking）」的經典發明，確保號誌員連「扳一半」的風險都不會發生。</li>
+        <li><b>帶團故事切入點</b>：記得向團員點出「上方電視其實是 2020 年火災的歷史傷痕」，並分享古庭維館長與老站長的師徒情誼——這座號誌樓之所以能活下來，靠的不只是建築修復，更是老臺鐵人把操作技藝一代代口傳下來的熱血。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- STATION 05 -->
+  <section class="station" id="st05">
+    <div class="st-head">
+      <span class="st-num">05</span>
+      <span class="st-time">16:25 – 18:10</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=wWy4-99xoa8&t=985s" target="_blank" rel="noopener">▶ YouTube 16:25</a>
+      <span class="st-tag">機械聯鎖原理</span>
+      <span class="st-tag amb">物理防呆解密</span>
+    </div>
+    <h3>拆解連鎖盤秘密：取出實體金屬卡榫與「犯規破解」示範</h3>
+    <div class="split-rl">
+      <figure class="fig">
+        <button data-ph><img src="images/shot_20_17m25s.jpg" alt="古庭維館長取出實體金屬卡榫展示"></button>
+        <figcaption><b>17:25｜百年防呆的靈魂</b> 古館長直接從連鎖盤取出金屬卡榫，平口與斜口的幾何設計就是整座車站的安全密碼。</figcaption>
+      </figure>
+      <div class="prose">
+        <p>為了讓大家親眼見證「連鎖盤到底怎麼鎖住閘柄」，古館長請館方同仁<b>中哲</b>將 <b>18 號閘柄</b>扳至反位，此時與之互斥的 <b>20 號閘柄</b>瞬間紋風不動。接著最精彩的一幕來了——古館長直接伸手從已掀開蓋板的連鎖盤裡，抽出一塊實心金屬<b>「卡榫（鎖塊）」</b>舉給全場看！</p>
+        <p>仔細端詳這塊金屬塊，上頭同時刻著<b>「平的」</b>與<b>「斜的」</b>兩種缺口：當橫向連桿推到斜面時，會順勢將它推開；但只要另一支斜口剛好插進凹槽，整個機構就被物理卡死。接著古館長故意不放回卡榫，「犯規一下」再次去拉原本鎖死的 20 號閘柄——結果竟然輕鬆拉動了！館長連忙強調：<b>「平常這個蓋子是嚴格封閉禁止打開的，今天完全是為了教學示範給大家看！」</b>短短兩分鐘，把高深的鐵道聯鎖原理講得像樂高積木一樣透徹。</p>
+      </div>
+    </div>
+    <div class="diptych">
+      <figure class="fig">
+        <button data-ph><img src="images/shot_18_16m00s.jpg" alt="閘柄編號與連鎖盤特寫"></button>
+        <figcaption><b>16:00｜縱橫交錯的機械矩陣</b> 每一支閘柄對應一條縱向鎖桿，與橫向鎖軸共同構成實體邏輯電路。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button data-ph><img src="images/shot_19_16m35s.jpg" alt="同仁中哲扳動 18 號閘柄"></button>
+        <figcaption><b>16:35｜18 號與 20 號互斥實演</b> 18 號扳至反位後，連鎖盤隨即以金屬卡榫鎖死 20 號。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">📌 走讀補註與帶團點評</div>
+      <ul>
+        <li><b>從機械卡榫到現代電腦</b>：這套 19 世紀的純機械縱橫卡榫，其實就是現代數位電腦裡 <code>AND / OR / NOT</code> 邏輯閘的物理原型！過去每逢車站改建增減股道，號誌段技師就得像程式設計師一樣，重新設計「聯鎖圖表」並手工銼修每一塊金屬卡榫。</li>
+        <li><b>帶團提醒</b>：一般導覽未必都會掀開連鎖盤蓋板取出卡榫，但若遇到館方人員教學示範，務必提醒團員「只看不觸碰」，避免夾手或造成歷史金屬構件移位。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- STATION 06 -->
+  <section class="station" id="st06">
+    <div class="st-head">
+      <span class="st-num">06</span>
+      <span class="st-time">18:10 – 25:05</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=wWy4-99xoa8&t=1090s" target="_blank" rel="noopener">▶ YouTube 18:10</a>
+      <span class="st-tag">全員實作</span>
+      <span class="st-tag riv">33 號最長進路</span>
+    </div>
+    <h3>實戰最長進路「33 號出發號誌」：苓雅寮往基隆全員接力扳道岔</h3>
+    <div class="prose">
+      <p>理解了轉轍器之間的鎖定，古館長緊接著出了一道終極考題——<b>「33 號出發號誌機」</b>！這條從站場最東側<b>「苓雅寮方」</b>出發、一路斜切到最西側<b>「基隆方」</b>的進路，是全高雄港站拐彎最多、條件最嚴苛的路線：必須依序通過 <b>105、104、103、102、101</b>（昔由已拆除的高雄港站運轉室扳動，北號誌樓僅亮燈確認），再經過北號誌樓管轄的 <b>21B/A、17B/A、14B/A、13B/A、11B/A</b> 共五組橫渡線道岔，全數到位才能點亮 33 號綠燈！</p>
+      <p>古館長邀請全場貴賓接力挑戰：第一棒由中華民國鐵道文化協會<b>俞秋苓會長</b>（沒錯，正是本網站《華山貨運站走讀》的主講老師！）笑喊「我不會喔」仍帥氣拉下 <b>21 號</b>；第二棒男賓客扳動 <b>17 號</b>（館長順道科普：編號後的 A、B 代表橫渡線兩端同步連動）；重頭戲來到最沉重卡頓的 <b>14 號</b>，全場推舉<b>退休老站長</b>出馬——因 14 號實際連通戶外零件且距離遠，老站長邊念「卡住了啦、要前後拉！」邊熟練前後搖動拉桿，清脆卡入定位時全場歡聲雷動，老站長還以台語笑補一句<b>「愈遠愈歹搝（越遠越難拉），所以 11A、B 是最遠的！」</b>最後由貴賓推開鎖桿、依序扳完 <b>11、13 號</b>並將鎖桿鎖回，再扳下 <b>33 號出發號誌開關</b>——「開通！開通！」滿室掌聲為這場跨世代接力喝采。</p>
+    </div>
+    <div class="triptych">
+      <figure class="fig">
+        <button data-ph><img src="images/shot_22_20m15s.jpg" alt="俞秋苓會長扳動 21 號閘柄"></button>
+        <figcaption><b>20:15｜第一棒 21 號</b> 中華民國鐵道文化協會俞秋苓會長親自上場體驗，笑稱「簡單但要很用力」。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button data-ph><img src="images/shot_24_22m30s.jpg" alt="退休老站長前後搖拉 14 號閘柄"></button>
+        <figcaption><b>22:30｜老站長解卡 14 號</b> 面對實際連通戶外、最沉重卡頓的 14 號，老站長使出前後搖拉絕活成功到位。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button data-ph><img src="images/shot_25_24m10s.jpg" alt="扳下 33 號出發號誌開關宣告開通"></button>
+        <figcaption><b>24:10｜33 號開通！</b> 完成所有橫渡線道岔與鎖桿鎖回後，終於順利解鎖 33 號出發號誌開關。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">📌 走讀補註與帶團點評</div>
+      <ul>
+        <li><b>地名脈絡（「苓雅寮」與「往基隆」）</b>：昔日高雄港站東側銜接「臨港線」通往苓雅寮、前鎮儲運場與高雄港各碼頭，西側則沿壽山腳下經鼓山、左營北上縱貫線，臺鐵慣以北端終點「基隆」代表北上方向，因此形成「苓雅寮往基隆」這條最具代表性的海陸聯運大對角線進路。</li>
+        <li><b>橫渡線 A/B 與鎖桿概念</b>：一組「橫渡線（Crossover）」包含兩副成對道岔（A 與 B），必須同時在定位或同時在反位才不會讓列車擠岔；而長距離道岔還須搭配「鎖桿（FPL, Facing Point Lock）」在扳轉完成後機械鎖緊尖軌，避免高速列車通過時道岔震開。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- STATION 07 -->
+  <section class="station" id="st07">
+    <div class="st-head">
+      <span class="st-num">07</span>
+      <span class="st-time">25:05 – 27:45</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=wWy4-99xoa8&t=1505s" target="_blank" rel="noopener">▶ YouTube 25:05</a>
+      <span class="st-tag">鐵道安全制度</span>
+      <span class="st-tag riv">古蹟修復秘辛</span>
+    </div>
+    <h3>復刻銅製電鎖踏板與「烤麵包機」上發條解鎖器</h3>
+    <div class="split-lr">
+      <div class="prose">
+        <p>扳完 33 號閘柄後，古館長把眾人視線引向腳邊——地板上竟嵌著一排閃亮的新銅圓形按鈕！原來這排<b>「電鎖解鎖踏板」</b>是機械電氣式號誌樓的精髓：平常必須腳踩按鈕通電，後方電鎖才會解鎖讓你扳動閘柄；一旦號誌閘柄扳下、進路開通，系統便會立刻<b>全區斷電</b>，防止號誌員在列車駛來途中任意反悔更改道岔！</p>
+        <p>那萬一真的非得取消號誌怎麼辦？在沒有電腦的年代，就得去轉動牆邊的<b>「機械上發條解鎖器」</b>——古館長生動模仿它宛如烤麵包機般「噠噠噠噠……叮！」倒數計時完畢才恢復電力。他當場向退休老站長核對臺鐵行車規章秒數，老站長不假思索脫口而出：<b>「進站 90 秒、出發 60 秒、調車 30 秒！」</b>——這套為了確保接近中的列車已完全停妥才允許變更進路的時間鎖（Time Locking），直到今日最新式的電子聯鎖系統仍一秒不差地沿用著。</p>
+        <p>古館長也苦笑爆出一段修復插曲：這排原件銅製踏板在古蹟修復工程時，竟被營造廠沒先詢問就全數拆丟！館方為了還原真實機能，硬是花了<b>三十幾萬元</b>以純銅重新訂製與原始造型、功能完全一致的踏板（踩起來還很療癒），並立下 flag 預告 2023 年 11 月初接回真實電路。</p>
+      </div>
+      <div class="prose">
+        <figure class="fig" style="margin-bottom:16px">
+          <button data-ph><img src="images/shot_26_25m30s.jpg" alt="古庭維館長講解地上復刻純銅電鎖踏板"></button>
+          <figcaption><b>25:30｜三十萬純銅復刻</b> 遭營造廠誤拆後重新依原貌打造的電鎖踏板，踩下可聯動後方電鎖。</figcaption>
+        </figure>
+        <figure class="fig">
+          <button data-ph><img src="images/shot_27_26m30s.jpg" alt="閘柄與地面一字排開的銅製踏板"></button>
+          <figcaption><b>26:30｜電氣＋機械雙重防護</b> 結合軌道電路、電鎖踏板與上發條時間鎖，構築滴水不漏的安全網。</figcaption>
+        </figure>
+      </div>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">📌 走讀補註與帶團點評</div>
+      <ul>
+        <li><b>60／90／30 秒規章驗證</b>：老站長當場補全的秒數完全符合臺鐵《行車實施要點》與聯鎖裝置技術規範——進站號誌因列車高速逼近，取消需最長的 <b>90 秒</b>（確保煞停）；出發號誌為 <b>60 秒</b>；站內低速調車號誌則為 <b>30 秒</b>。</li>
+        <li><b>文資修復的現場教訓</b>：這段「營造廠什麼都問、唯獨沒問就把銅踏板拆了」的真實故事，非常適合帶團時用來說明「工業文化資產修復不能只靠傳統建築營造，必須有懂機械運作的專家全程監造」。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- STATION 08 -->
+  <section class="station" id="st08">
+    <div class="st-head">
+      <span class="st-num">08</span>
+      <span class="st-time">27:45 – 42:45</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=wWy4-99xoa8&t=1665s" target="_blank" rel="noopener">▶ YouTube 27:45</a>
+      <span class="st-tag">調車實境展演</span>
+      <span class="st-tag riv">古今同框</span>
+    </div>
+    <h3>二樓木走廊實境調車展演：淨空驚魂、機械轉轍連動與輕軌同框</h3>
+    <figure class="fig pano-fig">
+      <button data-ph><img src="images/shot_30_31m15s.jpg" alt="印有臺鐵局徽的橘色 10 噸級貨車移動機駛入北號誌樓正下方"></button>
+      <figcaption><b>31:15｜二樓走廊俯瞰視角</b> 臺鐵局徽橘色 10 噸級貨車移動機駛抵北號誌樓正下方，左側可見整排延伸至戶外的黑色機械連動鐵管。</figcaption>
+    </figure>
+    <div class="prose">
+      <p>室內理論課結束，古館長宣布：「我們現在實際連出去有作用的有 <b>27、26、16、15 號</b>，請大家到走廊親眼看它變化！」眾人魚貫步出二樓淺綠色戶外木走廊，遠方一輛印有白色臺鐵局徽的橘色 <b>10 噸級貨車移動機（DL-1101）</b>正轟隆發動駛近。</p>
+      <p>就在列車逼近前夕（29:30），走廊上眼尖的觀眾突然大喊：<b>「那個桌子會不會在淨空裡面？會撞到喔！」</b>現場氣氛瞬間緊繃，工作人員立即呼叫暫停，地面同仁箭步衝上前將貼近軌道的折疊桌立起並迅速撤離，確認淨空完全無虞後才放行。緊接著，戴著黃色安全帽的調車員揮舞綠旗引導調車機緩緩滑入二樓正下方；34:05，一列紅色彩繪<b>高雄輕軌</b>正好悄然駛過百年高雄港站股道背景，構成全片最具象徵意義的古今交會。隨後北號誌樓內扳動 15 號閘柄，戶外鐵管發出清脆沉重的金屬滑動聲推動尖軌，搭配無線電「15 號定位 All right！」完成多趟折返調車展演。</p>
+    </div>
+    <div class="triptych">
+      <figure class="fig">
+        <button data-ph><img src="images/shot_29_30m15s.jpg" alt="工作人員緊急排除侵入淨空的折疊桌"></button>
+        <figcaption><b>30:15｜淨空零容忍實戰</b> 列車進場前緊急排除侵入淨空的折疊桌，是極具教育意義的現場安全教材。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button data-ph><img src="images/shot_32_34m05s.jpg" alt="高雄輕軌紅色彩繪列車橫越百年股道背景"></button>
+        <figcaption><b>34:05｜百年雙軌交會</b> 紅色彩繪高雄輕軌滑過百年高雄港站股道，見證港都交通世代更迭。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button data-ph><img src="images/shot_33_36m05s.jpg" alt="戶外機械式轉轍器與連通鐵管特寫"></button>
+        <figcaption><b>36:05｜真的在動的機械道岔</b> 15、16、26、27 號道岔由二樓人力拉動鐵管實時切換，非純擺設。</figcaption>
+      </figure>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">📌 走讀補註與帶團點評</div>
+      <ul>
+        <li><b>什麼是「建築界限（淨空）」？</b>：鐵道術語中的「淨空（Clearance）」指列車行駛時周圍絕對不得有任何固定或臨時障礙物侵入的安全空間。29:30 的折疊桌插曲正好讓帶團講者能向團員強調：在開放式草地鐵道園區拍照時，千萬別在列車運轉日將腳架、背包或椅子擺放在軌道旁。</li>
+        <li><b>走廊拍攝與安全提醒</b>：北號誌樓二樓木走廊為歷史木構，帶團登樓觀景時應分批控管人數，並提醒團員切勿將相機或身體探出欄杆過遠。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- STATION 09 -->
+  <section class="station" id="st09">
+    <div class="st-head">
+      <span class="st-num">09</span>
+      <span class="st-time">42:45 – 51:39</span>
+      <a class="st-yt" href="https://www.youtube.com/watch?v=wWy4-99xoa8&t=2565s" target="_blank" rel="noopener">▶ YouTube 42:45</a>
+      <span class="st-tag">車輛與動態運轉</span>
+      <span class="st-tag amb">返程彩蛋</span>
+    </div>
+    <h3>穿過天空雲台搭乘 3CK2109 返程：降旗號角彩蛋與圓滿歸站</h3>
+    <div class="split-lr">
+      <div class="prose">
+        <p>帶著滿滿的機械聯鎖收穫步下北號誌樓，眾人穿過醒目的紅色鋼構<b>「天空雲台（原公園陸橋改建）」</b>下方，回到停靠草地股道的活動列車旁，再度登上車身清楚噴塗著<b>「形式 2100」「3CK 2109」</b>（自重 15 噸、載重 12 噸）的黑色守車。</p>
+        <p>無線電傳來「1101 鑰匙在哪？」與「手軔鬆了嗎？鬆了！」的發車確認程序。正當眾人等待沉穩的柴油鳴笛時，46:18 車頭竟意外響起一段清亮激昂的軍樂<b>「降旗號角」</b>旋律！全車鐵道迷瞬間笑翻，紛紛起鬨追問「怎麼會有這個？！這是降旗嗎？握手把（司機）是誰？」笑聲中，列車平緩加速，再次與 DT609 蒸汽機車擦身而過，49:35 穩穩停回舊打狗驛貨運月台並「上手軔」制動，為這場結合車輛捐贈、百年號誌解鎖與實境調車的鐵道盛會畫下最歡樂的句點。</p>
+      </div>
+      <div class="prose">
+        <figure class="fig" style="margin-bottom:16px">
+          <button data-ph><img src="images/shot_35_44m30s.jpg" alt="穿過天空雲台登上形式 2100 的 3CK2109 守車"></button>
+          <figcaption><b>44:30｜再度登車返程</b> 穿過紅色天空雲台，眾人依序登上「形式 2100」3CK2109 守車。</figcaption>
+        </figure>
+        <figure class="fig">
+          <button data-ph><img src="images/shot_36_49m45s.jpg" alt="3CK2109 守車車身標記特寫"></button>
+          <figcaption><b>49:45｜圓滿歸站</b> 3CK2109 守車標記（自重 15 噸、載重 12 噸）特寫，全車人員順利返抵舊打狗驛月台。</figcaption>
+        </figure>
+      </div>
+    </div>
+    <div class="fact-box">
+      <div class="fb-head">📌 走讀補註與帶團點評</div>
+      <ul>
+        <li><b>天空雲台的前世今生</b>：返程經過的紅色鋼橋原為 1976 年興建、跨越高雄港站 38 條股道的「公園陸橋」。高雄港站停駛後，高雄市政府於 2013 年保留部分橋體改建為無障礙景觀橋「天空雲台」，是帶團收尾俯瞰整個扇形股道與北號誌樓全景的最佳制高點！</li>
+        <li><b>3CK2100 型守車小檔案</b>：車號開頭 <b>3</b> 代表三軸或早期噸位編碼（此處「形式 2100」屬臺鐵 3CK2100 型二軸蓬守車，<code>C</code> 為蓬車、<code>K</code> 為守車，自重 15 噸、載重 12 噸），昔日除供車長押車外，亦兼具零擔行李與小件貨物載運功能。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FINAL REVIEW & ERRATA TABLE -->
+  <section class="review-sec" id="review">
+    <div class="sec-head">
+      <h2>走讀總評與口述文史補註對照表</h2>
+      <p>給日後帶團領隊與鐵道走讀愛好者的備課精華</p>
+    </div>
+    <div class="review-grid">
+      <div class="rev-card">
+        <h3>導覽教學結構典範</h3>
+        <p>古庭維館長短短 17 分鐘內，從「機場塔台」生活比喻 → 閘柄雙階段動作 → 抽出實體卡榫破防 → 全員接力 33 號最長進路 → 地上純銅踏板與上發條倒數，層層遞進，堪稱臺灣工業遺產導覽的教科書級示範。</p>
+      </div>
+      <div class="rev-card">
+        <h3>動態保存的最高境界</h3>
+        <p>相較於僅供打卡的靜態車廂公園，舊打狗驛與北號誌樓讓「人、號誌、道岔、調車機、守車」重新連成活生生的系統。從 2023 年產權移轉到 2024 年底「濱線啟程・哈瑪星號」常態營運，見證民間志工十餘年深耕開花結果。</p>
+      </div>
+      <div class="rev-card">
+        <h3>實地帶團三大提醒</h3>
+        <p>① 先確認北號誌樓導覽梯次與「哈瑪星號」發車時刻；② 開放股道區嚴禁跨越運轉中軌道或於淨空內放置物品；③ 強烈建議將「天空雲台制高點俯瞰」排入收尾，一次收齊輕軌、百年股道與北號誌樓全景。</p>
+      </div>
+    </div>
+
+    <div class="errata-wrap">
+      <table class="errata-tbl">
+        <thead>
+          <tr>
+            <th>站點／主題</th>
+            <th>影片現場口述或自動字幕常見誤植</th>
+            <th>文史考證補註與正名</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>01・捐贈典禮背景</td>
+            <td>影片直接從月台登車開場，未口述三輛車移轉雙方單位名稱。</td>
+            <td>2023/09/02 由<b>中華民國鐵道文化協會（俞秋苓會長）</b>將原台電林口線 <b>L02（原中油 D-3）、L03（SCHÖMA）、P35H22019 煤斗車</b>產權正式捐贈移轉予<b>台灣交通文化資產保存學會（古庭維理事長）</b>。</td>
+          </tr>
+          <tr>
+            <td>02・常態動態運轉</td>
+            <td>志工回應 2023 年時此段僅供志工通勤北號誌樓，常態收費路線須問館長。</td>
+            <td>2024 年 11 月底園區已正式推出常態觀光動態列車<b>「濱線啟程・哈瑪星號」</b>，週末假日開放一般民眾購票搭乘體驗。</td>
+          </tr>
+          <tr>
+            <td>02・軌道 LED 燈條</td>
+            <td>車上打趣為「市政府裝的 RGB 電競鐵軌、多餘的東西」。</td>
+            <td>帶團宜採平衡視角：文資界重視工業原真風貌，市府則兼顧公園夜間安全照明與觀光景觀，兩者定位不同。</td>
+          </tr>
+          <tr>
+            <td>03・北號誌樓身世</td>
+            <td>口述為機械電氣式號誌樓，未細述系統名稱與重啟年份。</td>
+            <td>系統為 19 世紀英國<b>「沙古斯比・福瑪型（Saxby &amp; Farmer）」</b>機械聯鎖裝置；2010 年登錄歷史建築，2020 年修復期間遇火災，<b>2022 年 7 月 30 日</b>重啟開放。</td>
+          </tr>
+          <tr>
+            <td>04・火災燒毀面盤</td>
+            <td>口述原本上方有一個面盤，在「我們的火災的時候」不幸燒毀。</td>
+            <td>指 <b>2020 年修復工程期間</b>北號誌樓二樓木造火災意外；現以大型電視螢幕替代呈現高雄港站股道與道岔編號圖。</td>
+          </tr>
+          <tr>
+            <td>06・俞會長與老站長</td>
+            <td>古館長稱「俞會長」「站長」，自動字幕誤植為「漁會長」「園園站長」。</td>
+            <td>「俞會長」即中華民國鐵道文化協會<b>俞秋苓會長</b>（亦曾任臺鐵貨運服務總所資深員工）；「站長」為高雄港站退休資深老站長。</td>
+          </tr>
+          <tr>
+            <td>06・33 號最長進路</td>
+            <td>自動字幕將「苓雅寮」「橫渡線」「道岔」誤植為「林亞遼」「橫度線」「倒叉」。</td>
+            <td>正名為<b>苓雅寮方</b>往<b>基隆方</b>，經 105–101 及北號誌樓 21、17、14、13、11 號<b>橫渡線道岔</b>，全數定位始可開通 33 號出發號誌。</td>
+          </tr>
+          <tr>
+            <td>07・號誌取消倒數</td>
+            <td>古館長先問出發 60 秒，老站長當場補全並校正各類號誌秒數。</td>
+            <td>核對臺鐵現行規章完全正確：<b>進站號誌 90 秒、出發號誌 60 秒、調車號誌 30 秒</b>，避免列車逼近時誤改進路。</td>
+          </tr>
+          <tr>
+            <td>08・貨車移動機</td>
+            <td>走廊展演與無線電提及「1101」，車頭可見白色臺鐵局徽。</td>
+            <td>為臺鐵 10 噸級貨車移動機（<b>DL-1101</b>），與北號誌樓實際連通戶外的 <b>15、16、26、27 號</b>機械道岔配合完成實境調車展演。</td>
+          </tr>
+          <tr>
+            <td>09・3CK2109 守車</td>
+            <td>自動字幕全片將「守車」誤植為「手車／手扯」，並未交代車型意義。</td>
+            <td>正名為<b>「守車（Brake Van）」</b>，編號 <b>3CK2109（形式 2100）</b>屬二軸蓬守車（自重 15 噸、載重 12 噸），車內保留車長辦公空間與手軔機。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span>根據《2023.9.2 舊打狗驛故事館捐贈典禮活動列車・北號誌樓導覽與調車展演》（51:39）完整聽打改寫之走讀筆記與文史點評</span>
+  <span><a href="../takao-north-signal-box-archive/index.html">切換至：9 站完整逐字檢索資料庫 →</a>　｜　<a href="#top">回到頁首 ↑</a></span>
+</footer>
+
+<div id="lb" role="dialog" aria-modal="true" aria-label="照片放大檢視">
+  <img id="lbi" alt="">
+  <div class="bar">
+    <button id="lbp" aria-label="上一張">‹</button>
+    <span id="lbc"></span>
+    <button id="lbn" aria-label="下一張">›</button>
+    <button id="lbx" aria-label="關閉">✕</button>
+  </div>
+</div>
+
+<script>
+{
+  const root = document.documentElement;
+  const themeBtn = document.getElementById('themeBtn');
+  themeBtn.addEventListener('click', () => {
+    const cur = root.getAttribute('data-theme');
+    const next = cur === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+  });
+
+  const btns = [...document.querySelectorAll('main button[data-ph]')];
+  const items = btns.map((b, idx) => {
+    const img = b.querySelector('img');
+    const fig = b.closest('figure');
+    const cap = fig ? fig.querySelector('figcaption').textContent : img.alt;
+    b.dataset.idx = idx;
+    return { src: img.getAttribute('src'), alt: img.alt, cap };
+  });
+  const lb = document.getElementById('lb'), im = document.getElementById('lbi'), cp = document.getElementById('lbc');
+  let cur = 0;
+  const show = i => {
+    cur = (i + items.length) % items.length;
+    const x = items[cur];
+    im.src = x.src;
+    im.alt = x.alt;
+    cp.textContent = `${x.cap}　（${cur + 1}/${items.length}）`;
+  };
+  document.body.addEventListener('click', e => {
+    const b = e.target.closest('button[data-ph]');
+    if (b) { show(+b.dataset.idx); lb.classList.add('on'); document.getElementById('lbx').focus(); }
+  });
+  document.getElementById('lbp').onclick = () => show(cur - 1);
+  document.getElementById('lbn').onclick = () => show(cur + 1);
+  const close = () => lb.classList.remove('on');
+  document.getElementById('lbx').onclick = close;
+  lb.addEventListener('click', e => { if (e.target === lb) close(); });
+  document.addEventListener('keydown', e => {
+    if (!lb.classList.contains('on')) return;
+    if (e.key === 'Escape') close();
+    if (e.key === 'ArrowLeft') show(cur - 1);
+    if (e.key === 'ArrowRight') show(cur + 1);
+  });
+}
+</script>
+<script src="../../assets/site-data.js"></script>
+<script src="../../assets/site-nav.js"></script>
+</body>
+</html>
